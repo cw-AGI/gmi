@@ -1,6 +1,6 @@
 {
   "market": "cn",
-  "updated_at": "2026-12-01T05:07:34+08:00",
+  "updated_at": "2026-12-01T11:17:23+08:00",
   "indices": [
     {
       "name_zh": "上证指数",
@@ -872,88 +872,87 @@
   ],
   "boards": [
     {
-      "name": "存储芯片",
-      "change_pct": 13.55,
+      "name": "生物质能发电",
+      "change_pct": 0.54,
+      "sectors": [
+        "bio"
+      ]
+    },
+    {
+      "name": "合成生物",
+      "change_pct": 0.47,
+      "sectors": [
+        "bio"
+      ]
+    },
+    {
+      "name": "量子科技",
+      "change_pct": 0.37,
       "sectors": [
         "tech"
       ]
     },
     {
-      "name": "AI芯片",
-      "change_pct": 13.21,
+      "name": "工业大麻",
+      "change_pct": 0.22,
       "sectors": [
-        "tech"
-      ]
-    },
-    {
-      "name": "光通信模块",
-      "change_pct": 12.56,
-      "sectors": [
-        "comm"
-      ]
-    },
-    {
-      "name": "MCU芯片",
-      "change_pct": 12.21,
-      "sectors": [
-        "tech"
-      ]
-    },
-    {
-      "name": "科技风格",
-      "change_pct": 12.15,
-      "sectors": [
-        "tech"
-      ]
-    },
-    {
-      "name": "第四代半导体",
-      "change_pct": 12.04,
-      "sectors": [
-        "tech"
-      ]
-    },
-    {
-      "name": "半导体概念",
-      "change_pct": 12.03,
-      "sectors": [
-        "tech"
-      ]
-    },
-    {
-      "name": "汽车芯片",
-      "change_pct": 11.97,
-      "sectors": [
-        "tech",
         "industry"
       ]
     },
     {
-      "name": "英伟达概念",
-      "change_pct": 11.74,
+      "name": "白酒",
+      "change_pct": 0.17,
       "sectors": [
-        "ai"
+        "consumer"
       ]
     },
     {
-      "name": "第三代半导体",
-      "change_pct": 11.34,
+      "name": "熔盐储能",
+      "change_pct": 0.17,
       "sectors": [
-        "tech"
+        "energy"
       ]
     },
     {
-      "name": "算力租赁",
-      "change_pct": 11.32,
+      "name": "氟化工概念",
+      "change_pct": 0.16,
       "sectors": [
-        "ai"
+        "industry"
       ]
     },
     {
-      "name": "芯片概念",
-      "change_pct": 11.21,
+      "name": "生物疫苗",
+      "change_pct": 0.12,
       "sectors": [
-        "tech"
+        "bio"
+      ]
+    },
+    {
+      "name": "保险重仓",
+      "change_pct": 0.09,
+      "sectors": [
+        "finance"
+      ]
+    },
+    {
+      "name": "参股银行",
+      "change_pct": -0.07,
+      "sectors": [
+        "finance"
+      ]
+    },
+    {
+      "name": "信托重仓",
+      "change_pct": -0.1,
+      "sectors": [
+        "finance"
+      ]
+    },
+    {
+      "name": "油气资源",
+      "change_pct": -0.11,
+      "sectors": [
+        "energy"
       ]
     }
   ]
