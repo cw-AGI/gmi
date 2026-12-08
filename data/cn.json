@@ -1,6 +1,6 @@
 {
   "market": "cn",
-  "updated_at": "2026-12-08T10:39:44+08:00",
+  "updated_at": "2026-12-09T03:41:33+08:00",
   "indices": [
     {
       "name_zh": "上证指数",
@@ -336,22 +336,22 @@
     },
     {
       "tag": "分红",
-      "title_zh": "兰州银行(001227) 分红方案: 实施分配 · 公告 2026-02-03",
-      "title_en": "兰州银行(001227) 分红方案: 实施分配 · 公告 2026-02-03",
+      "title_zh": "中信证券(600030) 分红方案: 实施分配 · 公告 2026-02-03",
+      "title_en": "中信证券(600030) 分红方案: 实施分配 · 公告 2026-02-03",
       "time": "2026-02-03",
-      "code": "001227",
-      "url": "https://data.eastmoney.com/notices/stock/001227.html",
+      "code": "600030",
+      "url": "https://data.eastmoney.com/notices/stock/600030.html",
       "sectors": [
         "finance"
       ]
     },
     {
       "tag": "分红",
-      "title_zh": "中信证券(600030) 分红方案: 实施分配 · 公告 2026-02-03",
-      "title_en": "中信证券(600030) 分红方案: 实施分配 · 公告 2026-02-03",
+      "title_zh": "兰州银行(001227) 分红方案: 实施分配 · 公告 2026-02-03",
+      "title_en": "兰州银行(001227) 分红方案: 实施分配 · 公告 2026-02-03",
       "time": "2026-02-03",
-      "code": "600030",
-      "url": "https://data.eastmoney.com/notices/stock/600030.html",
+      "code": "001227",
+      "url": "https://data.eastmoney.com/notices/stock/001227.html",
       "sectors": [
         "finance"
       ]
@@ -489,6 +489,15 @@
     },
     {
       "tag": "分红",
+      "title_zh": "重百集团(600729) 分红方案: 实施分配 · 公告 2026-01-08",
+      "title_en": "重百集团(600729) 分红方案: 实施分配 · 公告 2026-01-08",
+      "time": "2026-01-08",
+      "code": "600729",
+      "url": "https://data.eastmoney.com/notices/stock/600729.html",
+      "sectors": []
+    },
+    {
+      "tag": "分红",
       "title_zh": "新乳业(002946) 分红方案: 实施分配 · 公告 2026-01-08",
       "title_en": "新乳业(002946) 分红方案: 实施分配 · 公告 2026-01-08",
       "time": "2026-01-08",
@@ -512,15 +521,6 @@
       "time": "2026-01-08",
       "code": "002050",
       "url": "https://data.eastmoney.com/notices/stock/002050.html",
-      "sectors": []
-    },
-    {
-      "tag": "分红",
-      "title_zh": "重百集团(600729) 分红方案: 实施分配 · 公告 2026-01-08",
-      "title_en": "重百集团(600729) 分红方案: 实施分配 · 公告 2026-01-08",
-      "time": "2026-01-08",
-      "code": "600729",
-      "url": "https://data.eastmoney.com/notices/stock/600729.html",
       "sectors": []
     },
     {
@@ -632,7 +632,7 @@
       "name_en": "优邦科技",
       "code": "301639",
       "date": "12-10",
-      "price": "",
+      "price": "¥28.08",
       "market_zh": "非科创板",
       "url": "https://quote.eastmoney.com/301639.html",
       "sectors": [
@@ -684,8 +684,8 @@
       "sectors": []
     },
     {
-      "name_zh": "N猎奇",
-      "name_en": "N猎奇",
+      "name_zh": "猎奇智能",
+      "name_en": "猎奇智能",
       "code": "301661",
       "date": "11-26",
       "price": "¥97.53",
@@ -876,88 +876,88 @@
   ],
   "boards": [
     {
-      "name": "白酒",
-      "change_pct": 2.48,
+      "name": "航天航空",
+      "change_pct": 5.85,
       "sectors": [
-        "consumer"
+        "space"
       ]
     },
     {
-      "name": "消费风格",
-      "change_pct": 2.29,
+      "name": "汽车芯片",
+      "change_pct": 4.82,
       "sectors": [
-        "consumer"
+        "tech",
+        "industry"
       ]
     },
     {
-      "name": "零售概念",
-      "change_pct": 1.53,
+      "name": "商业航天",
+      "change_pct": 4.82,
       "sectors": [
-        "consumer"
+        "space"
       ]
     },
     {
-      "name": "券商金股",
-      "change_pct": 0.99,
+      "name": "卫星互联网",
+      "change_pct": 4.63,
       "sectors": [
-        "finance"
+        "space"
       ]
     },
     {
-      "name": "医药医疗风格",
-      "change_pct": 0.65,
-      "sectors": [
-        "bio"
-      ]
-    },
-    {
-      "name": "医药电商",
-      "change_pct": 0.64,
-      "sectors": [
-        "bio",
-        "consumer"
-      ]
-    },
-    {
-      "name": "新消费",
-      "change_pct": 0.63,
-      "sectors": [
-        "consumer"
-      ]
-    },
-    {
-      "name": "新零售",
-      "change_pct": 0.62,
-      "sectors": [
-        "consumer"
-      ]
-    },
-    {
-      "name": "电商概念",
-      "change_pct": 0.52,
-      "sectors": [
-        "consumer"
-      ]
-    },
-    {
-      "name": "汽车整车",
-      "change_pct": 0.52,
+      "name": "工业母机",
+      "change_pct": 4.62,
       "sectors": [
         "industry"
       ]
     },
     {
-      "name": "转基因",
-      "change_pct": 0.45,
+      "name": "第三代半导体",
+      "change_pct": 4.59,
       "sectors": [
-        "bio"
+        "tech"
       ]
     },
     {
-      "name": "保险重仓",
-      "change_pct": 0.21,
+      "name": "新型工业化",
+      "change_pct": 4.58,
       "sectors": [
-        "finance"
+        "industry"
+      ]
+    },
+    {
+      "name": "高端装备",
+      "change_pct": 4.5,
+      "sectors": [
+        "industry"
+      ]
+    },
+    {
+      "name": "卫星导航",
+      "change_pct": 4.48,
+      "sectors": [
+        "space"
+      ]
+    },
+    {
+      "name": "AI芯片",
+      "change_pct": 4.42,
+      "sectors": [
+        "tech"
+      ]
+    },
+    {
+      "name": "6G概念",
+      "change_pct": 4.4,
+      "sectors": [
+        "comm"
+      ]
+    },
+    {
+      "name": "半导体概念",
+      "change_pct": 4.29,
+      "sectors": [
+        "tech"
       ]
     }
   ]
