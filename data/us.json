@@ -1,217 +1,289 @@
 {
   "market": "us",
-  "updated_at": "2026-12-08T19:50:05-04:00",
+  "updated_at": "2026-12-09T18:42:16-04:00",
   "indices": [
     {
       "name_zh": "标普500",
       "name_en": "S&P 500",
-      "value": 724.36,
-      "change": 3.22,
-      "change_pct": 0.4465
+      "value": 724.75,
+      "change": 0.39,
+      "change_pct": 0.0538
     },
     {
       "name_zh": "纳斯达克100",
       "name_en": "Nasdaq 100",
-      "value": 649.73,
-      "change": 5.57,
-      "change_pct": 0.8647
+      "value": 653.69,
+      "change": 3.96,
+      "change_pct": 0.6095
     },
     {
       "name_zh": "道琼斯",
       "name_en": "Dow Jones",
-      "value": 507.52,
-      "change": 3.1,
-      "change_pct": 0.6146
+      "value": 507.6,
+      "change": 0.08,
+      "change_pct": 0.0158
     }
   ],
   "news": [
     {
-      "time": "12-08 17:45",
-      "title_en": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-      "title_zh": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-      "summary_en": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
-      "summary_zh": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
+      "time": "12-09 17:57",
+      "title_en": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to CEO Jensen Huang and Megaspeed",
+      "title_zh": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to CEO Jensen Huang and Megaspeed",
+      "summary_en": "Nvidia files delayed 10-Q report.",
+      "summary_zh": "Nvidia files delayed 10-Q report.",
       "context_en": "📰 Source: NVDA · Yahoo · English original",
       "context_zh": "📰 来源: NVDA · Yahoo · 英文原文(未翻译)",
       "source": "NVDA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=3971b1bd2642c992c71974839d830a15655d41f97ab687b21cff71bd8e64f35a",
+      "url": "https://finnhub.io/api/news?id=4b6261a961e61d6777186e61eedddbf317e69cc89dfe00687df9c17a19c6107b",
+      "sectors": [
+        "ai",
+        "finance"
+      ]
+    },
+    {
+      "time": "12-09 17:47",
+      "title_en": "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows",
+      "title_zh": "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows",
+      "summary_en": "The Fed signaled more rate hikes but stocks erased solid intraday losses. The Nvidia 10-Q filing is key. Broadcom rose on earnings.",
+      "summary_zh": "The Fed signaled more rate hikes but stocks erased solid intraday losses. The Nvidia 10-Q filing is key. Broadcom rose on earnings.",
+      "context_en": "📰 Source: NVDA · Yahoo · English original",
+      "context_zh": "📰 来源: NVDA · Yahoo · 英文原文(未翻译)",
+      "source": "NVDA · Yahoo",
+      "url": "https://finnhub.io/api/news?id=8ad6b98bb2a915aab964b2e14c60514d343992543b7ec71b4712ea1053892ddf",
       "sectors": [
         "ai"
       ]
     },
     {
-      "time": "12-08 17:44",
-      "title_en": "Antalpha Platform Holding Company Q3 2026 Earnings Call Summary",
-      "title_zh": "Antalpha Platform Holding Company Q3 2026 Earnings Call Summary",
-      "summary_en": "Moby summary of Antalpha Platform Holding Company's Q3 2026 earnings call",
-      "summary_zh": "Moby summary of Antalpha Platform Holding Company's Q3 2026 earnings call",
-      "context_en": "📰 Source: NVDA · Yahoo · English original",
-      "context_zh": "📰 来源: NVDA · Yahoo · 英文原文(未翻译)",
-      "source": "NVDA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=8b1cb7d16b599a459cbdd3763e6bf1abeb601b7420f90c561b663f03f37e14b6",
-      "sectors": [
-        "ai"
-      ]
-    },
-    {
-      "time": "12-08 17:05",
-      "title_en": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-      "title_zh": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-      "summary_en": "News Highlights: Mark Papermaster promoted to president and chief technology officer.Dan McNamara, Vamsi Boppana, Jack Huynh and Salil Raje promoted to executive vice president.Anush Elangovan promoted to senior vice president, Central Software Engineering, joining the AMD executive team.Forrest Norrod and David Wang to retire in 2027. SANTA CLARA, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- AMD (NASDAQ: AMD) today announced a series of executive appointments and organizational changes to accelera",
-      "summary_zh": "News Highlights: Mark Papermaster promoted to president and chief technology officer.Dan McNamara, Vamsi Boppana, Jack Huynh and Salil Raje promoted to executive vice president.Anush Elangovan promoted to senior vice president, Central Software Engineering, joining the AMD executive team.Forrest Norrod and David Wang to retire in 2027. SANTA CLARA, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- AMD (NASDAQ: AMD) today announced a series of executive appointments and organizational changes to accelera",
+      "time": "12-09 16:50",
+      "title_en": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+      "title_zh": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+      "summary_en": "The AI infrastructure build-out will keep heating up in 2027.",
+      "summary_zh": "The AI infrastructure build-out will keep heating up in 2027.",
       "context_en": "📰 Source: AMD · Yahoo · English original",
       "context_zh": "📰 来源: AMD · Yahoo · 英文原文(未翻译)",
       "source": "AMD · Yahoo",
-      "url": "https://finnhub.io/api/news?id=19915f4f7c0e08b4b37fef0971566e14d90c52ac14a975c57f7b003c7cc23e66",
+      "url": "https://finnhub.io/api/news?id=7626345780be9d4580e8a0ccee2eb1ece1510849148c2b19d311a5c97e07078a",
       "sectors": [
         "ai",
         "tech"
       ]
     },
     {
-      "time": "12-08 16:59",
-      "title_en": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
-      "title_zh": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
-      "summary_en": "A Bloomberg report published on December 6, 2026 said that stock market volatility has eased since the November selloff, yet some investors are preparing for a rougher ride in 2027 and beyond. According to the report, hedge funds and other large investors are buying longer-dated options, and the longer end of the options curve became […]",
-      "summary_zh": "A Bloomberg report published on December 6, 2026 said that stock market volatility has eased since the November selloff, yet some investors are preparing for a rougher ride in 2027 and beyond. According to the report, hedge funds and other large investors are buying longer-dated options, and the longer end of the options curve became […]",
+      "time": "12-09 16:42",
+      "title_en": "Cathie Wood makes a surprising shift from Nvidia to AMD",
+      "title_zh": "Cathie Wood makes a surprising shift from Nvidia to AMD",
+      "summary_en": "ARK Invest increases its exposure to AMD, Rocket Lab and Tesla while reducing holdings in Nvidia and other technology companies.",
+      "summary_zh": "ARK Invest increases its exposure to AMD, Rocket Lab and Tesla while reducing holdings in Nvidia and other technology companies.",
       "context_en": "📰 Source: AMD · Yahoo · English original",
       "context_zh": "📰 来源: AMD · Yahoo · 英文原文(未翻译)",
       "source": "AMD · Yahoo",
-      "url": "https://finnhub.io/api/news?id=70687b139f861e976079f1b0184bb86c36563ec9b1f8b2458bd1d38864929f5e",
+      "url": "https://finnhub.io/api/news?id=f269139bfc852a3075cdce3f270932b6201a4dbf4553bb7f7f89fdf43889589a",
       "sectors": [
-        "ai"
+        "ai",
+        "space"
       ]
     },
     {
-      "time": "12-08 17:49",
-      "title_en": "How major US stock indexes fared Tuesday 12/8/2026",
-      "title_zh": "How major US stock indexes fared Tuesday 12/8/2026",
-      "summary_en": "Technology stocks rebounded from a two-day sell-off and powered Wall Street’s gains. The Dow Jones Industrial Average rose 0.",
-      "summary_zh": "Technology stocks rebounded from a two-day sell-off and powered Wall Street’s gains. The Dow Jones Industrial Average rose 0.",
-      "context_en": "📰 Source: MSFT · Yahoo · English original",
-      "context_zh": "📰 来源: MSFT · Yahoo · 英文原文(未翻译)",
-      "source": "MSFT · Yahoo",
-      "url": "https://finnhub.io/api/news?id=f51d9671613f4c14db151f469060e1aa8df7ffc660f878afccbe4d7e0400a604",
+      "time": "12-09 16:50",
+      "title_en": "10 Tech Stocks Insiders Are Selling Right Now",
+      "title_zh": "10 Tech Stocks Insiders Are Selling Right Now",
+      "summary_en": "A cloud networking company’s chairperson and chief executive reported selling $327.68 million of her company’s stock between November 25 and December 3, 2026, according to her SEC Form 4 filings, and those sales alone were larger than the total for any other company on this list. Part of the stock sat in her own name […]",
+      "summary_zh": "A cloud networking company’s chairperson and chief executive reported selling $327.68 million of her company’s stock between November 25 and December 3, 2026, according to her SEC Form 4 filings, and those sales alone were larger than the total for any other company on this list. Part of the stock sat in her own name […]",
+      "context_en": "📰 Source: PLTR · Yahoo · English original",
+      "context_zh": "📰 来源: PLTR · Yahoo · 英文原文(未翻译)",
+      "source": "PLTR · Yahoo",
+      "url": "https://finnhub.io/api/news?id=cba80f9377a6221c9452b279d0aa68dffd9bb55a706d537ec8ae70a250946635",
       "sectors": [
-        "industry",
+        "ai",
+        "comm",
         "tech"
       ]
     },
     {
-      "time": "12-08 17:45",
-      "title_en": "Chance of an AI accident 'is growing,' Microsoft president explains",
-      "title_zh": "Chance of an AI accident 'is growing,' Microsoft president explains",
-      "summary_en": "In a blog post on Tuesday, Microsoft (MSFT) vice chair and president Brad Smith wrote that \"AI is slipping beyond our control\" while urging for stricter regulations on the rapidly advancing technology. Smith sits down with Deirdre Bosa to discuss why it is important for lawmakers to act now before an \"accident\" happens.",
-      "summary_zh": "In a blog post on Tuesday, Microsoft (MSFT) vice chair and president Brad Smith wrote that \"AI is slipping beyond our control\" while urging for stricter regulations on the rapidly advancing technology. Smith sits down with Deirdre Bosa to discuss why it is important for lawmakers to act now before an \"accident\" happens.",
+      "time": "12-09 17:36",
+      "title_en": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+      "title_zh": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+      "summary_en": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.",
+      "summary_zh": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.",
       "context_en": "📰 Source: MSFT · Yahoo · English original",
       "context_zh": "📰 来源: MSFT · Yahoo · 英文原文(未翻译)",
       "source": "MSFT · Yahoo",
-      "url": "https://finnhub.io/api/news?id=cc2dd5bf44500b3c5aac67900af003e5404f8ad3cc6d2a2ea19f665a11e5c46a",
+      "url": "https://finnhub.io/api/news?id=20bb8fbdd9ad8c0fcf912db3ec8c6f2c6696f44f31bb34bf133c99c53980aa5b",
       "sectors": [
         "ai",
         "tech"
       ]
     },
     {
-      "time": "12-08 17:33",
-      "title_en": "Asian stocks mostly rise after two-day drop but AI worries linger",
-      "title_zh": "Asian stocks mostly rise after two-day drop but AI worries linger",
-      "summary_en": "Asian stocks clawed back some gains Tuesday following a two-day selloff but sentiment remains fragile as long-running worries about AI profitability are compounded by the Jensen Huang saga.He said that while the US attorney general had seen no evidence of criminality by Huang, the uncertainty was weighing on sentiment.",
-      "summary_zh": "Asian stocks clawed back some gains Tuesday following a two-day selloff but sentiment remains fragile as long-running worries about AI profitability are compounded by the Jensen Huang saga.He said that while the US attorney general had seen no evidence of criminality by Huang, the uncertainty was weighing on sentiment.",
+      "time": "12-09 17:24",
+      "title_en": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
+      "title_zh": "Deirdre Bosa on what the Fed's 25 bps hike means for AI stocks",
+      "summary_en": "Deirdre Bosa opens her show, Deirdre Bosa Live, by breaking down what the Fed's 25 basis point rate hike means for the AI trade going forward, and whether the market could be gearing up for an AI slowdown.",
+      "summary_zh": "Deirdre Bosa opens her show, Deirdre Bosa Live, by breaking down what the Fed's 25 basis point rate hike means for the AI trade going forward, and whether the market could be gearing up for an AI slowdown.",
+      "context_en": "📰 Source: MSFT · Yahoo · English original",
+      "context_zh": "📰 来源: MSFT · Yahoo · 英文原文(未翻译)",
+      "source": "MSFT · Yahoo",
+      "url": "https://finnhub.io/api/news?id=7498396c974d2046a8a1513ecc396f212ef0da5a0eaca463785b7ec6c20d5a14",
+      "sectors": [
+        "ai",
+        "tech"
+      ]
+    },
+    {
+      "time": "12-09 16:42",
+      "title_en": "HSBC Sees Major Stock Market Shift Heading Into 2027",
+      "title_zh": "HSBC Sees Major Stock Market Shift Heading Into 2027",
+      "summary_en": "A familiar stock market trend could finally be changing.",
+      "summary_zh": "A familiar stock market trend could finally be changing.",
       "context_en": "📰 Source: AAPL · Yahoo · English original",
       "context_zh": "📰 来源: AAPL · Yahoo · 英文原文(未翻译)",
       "source": "AAPL · Yahoo",
-      "url": "https://finnhub.io/api/news?id=a846bd329c90ed26e3f7992720885bf3a7d2ccbb5d27aeee71582c99332786e7",
+      "url": "https://finnhub.io/api/news?id=8485c67a7c8566b9251a69ea481963db95caf97519de0b5891c0d816aa4e13b2",
       "sectors": [
-        "ai",
-        "bio",
         "tech"
       ]
     },
     {
-      "time": "12-08 09:00",
-      "title_en": "InspireSemi Thunderbird Chip in Production at TSMC as SC26 Launch Doubles Customer Pipeline",
-      "title_zh": "InspireSemi Thunderbird Chip in Production at TSMC as SC26 Launch Doubles Customer Pipeline",
-      "summary_en": "AUSTIN, Texas, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Inspire Semiconductor Inc. (“InspireSemi” or the “Company”), a chip design company that provides revolutionary high-performance, energy-efficient accelerated computing solutions for Agentic AI, High Performance Computing (HPC), graph analytics, and other compute-intensive workloads, today announced significant company updates. The Company officially launched its Thunderbird “Supercomputer on a Chip” accelerated computing platform while exhibiting",
-      "summary_zh": "AUSTIN, Texas, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Inspire Semiconductor Inc. (“InspireSemi” or the “Company”), a chip design company that provides revolutionary high-performance, energy-efficient accelerated computing solutions for Agentic AI, High Performance Computing (HPC), graph analytics, and other compute-intensive workloads, today announced significant company updates. The Company officially launched its Thunderbird “Supercomputer on a Chip” accelerated computing platform while exhibiting",
-      "context_en": "📰 Source: TSM · Yahoo · English original",
-      "context_zh": "📰 来源: TSM · Yahoo · 英文原文(未翻译)",
-      "source": "TSM · Yahoo",
-      "url": "https://finnhub.io/api/news?id=2e4b05df5bbcb44cc7b0595298da536cb612453751517a8d3f44ff20500348af",
+      "time": "12-09 16:41",
+      "title_en": "A $2 Billion Reason Why Apple Stock In Focus Today",
+      "title_zh": "A $2 Billion Reason Why Apple Stock In Focus Today",
+      "summary_en": "Apple says EU found no credible harm as it appeals App Store streaming fine",
+      "summary_zh": "Apple says EU found no credible harm as it appeals App Store streaming fine",
+      "context_en": "📰 Source: AAPL · Yahoo · English original",
+      "context_zh": "📰 来源: AAPL · Yahoo · 英文原文(未翻译)",
+      "source": "AAPL · Yahoo",
+      "url": "https://finnhub.io/api/news?id=1aebc277a79c70730d3de59d7ddd961abacca80f20188367d507c3f2ea96ea47",
       "sectors": [
-        "energy",
+        "tech"
+      ]
+    },
+    {
+      "time": "12-09 12:20",
+      "title_en": "ValuEngine Markets Strategy Note: What Will 23-Hour Trading Mean For Investors And Active Traders",
+      "title_zh": "ValuEngine Markets Strategy Note: What Will 23-Hour Trading Mean For Investors And Active Traders",
+      "summary_en": "Five major US exchanges - Nasdaq, NYSE Arca, Cboe EDGX, MEMX, 24X - officially launched a 23-hr, 5-day-a-week trading schedule, bridging the overnight gap between after-hours and pre-market.",
+      "summary_zh": "Five major US exchanges - Nasdaq, NYSE Arca, Cboe EDGX, MEMX, 24X - officially launched a 23-hr, 5-day-a-week trading schedule, bridging the overnight gap between after-hours and pre-market.",
+      "context_en": "📰 Source: TSM · SeekingAlpha · English original",
+      "context_zh": "📰 来源: TSM · SeekingAlpha · 英文原文(未翻译)",
+      "source": "TSM · SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=5fea4814df2371d4d488cb38cdfa3bfa59e5ab73bb96a9e6aec11f81cea940cb",
+      "sectors": [
         "space",
         "tech"
       ]
     },
     {
-      "time": "12-08 08:25",
-      "title_en": "TSMC breaks ground on fifth Arizona chip plant",
-      "title_zh": "TSMC breaks ground on fifth Arizona chip plant",
-      "summary_en": "The development is planned to manufacture 4nm, 3nm, 2nm, and forthcoming A14 process technologies, alongside US advanced packaging operations.",
-      "summary_zh": "The development is planned to manufacture 4nm, 3nm, 2nm, and forthcoming A14 process technologies, alongside US advanced packaging operations.",
-      "context_en": "📰 Source: TSM · Yahoo · English original",
-      "context_zh": "📰 来源: TSM · Yahoo · 英文原文(未翻译)",
-      "source": "TSM · Yahoo",
-      "url": "https://finnhub.io/api/news?id=1ee91c389daecec150fa6384fbf3c99d540d12b48dc0fcd245a52b0a9336d816",
+      "time": "12-09 07:21",
+      "title_en": "Semis And AI: This Train Wreck Has Gone Way Too Far",
+      "title_zh": "Semis And AI: This Train Wreck Has Gone Way Too Far",
+      "summary_en": "The bull case for semiconductors and AI: earnings estimates remain positive and multitrillion-dollar investment persists despite slowing AI spending growth.",
+      "summary_zh": "The bull case for semiconductors and AI: earnings estimates remain positive and multitrillion-dollar investment persists despite slowing AI spending growth.",
+      "context_en": "📰 Source: TSM · SeekingAlpha · English original",
+      "context_zh": "📰 来源: TSM · SeekingAlpha · 英文原文(未翻译)",
+      "source": "TSM · SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=0b0549ca38d5f4040dce740dabccc1a822d56bb1c291d77e0a3c9ac684f377ca",
       "sectors": [
-        "industry",
+        "ai",
         "tech"
       ]
     },
     {
-      "time": "12-08 17:02",
-      "title_en": "Industrial Power over Ethernet Market Forecast to Grow from $4.1 Billion (2025) to $8.2 Billion by 2032, Profiling Cisco, Broadcom, Microchip, Texas Instruments & Other Key Players",
-      "title_zh": "Industrial Power over Ethernet Market Forecast to Grow from $4.1 Billion (2025) to $8.2 Billion by 2032, Profiling Cisco, Broadcom, Microchip, Texas Instruments & Other Key Players",
-      "summary_en": "Industrial automation, Industry 4.0, edge computing and higher-power IEEE 802.3bt standards are driving adoption, with power sourcing equipment reaching $5.8 billion by 2032.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Industrial Power Over Ethernet - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Industrial Power Over Ethernet Market to Reach US$8.2 Billion by 2032 The global Industrial Power over Ethernet (PoE) market, valued at US$4.1 billion",
-      "summary_zh": "Industrial automation, Industry 4.0, edge computing and higher-power IEEE 802.3bt standards are driving adoption, with power sourcing equipment reaching $5.8 billion by 2032.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"Industrial Power Over Ethernet - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Industrial Power Over Ethernet Market to Reach US$8.2 Billion by 2032 The global Industrial Power over Ethernet (PoE) market, valued at US$4.1 billion",
+      "time": "12-09 17:52",
+      "title_en": "Broadcom surges as AI chip growth drives stronger-than-expected outlook",
+      "title_zh": "Broadcom surges as AI chip growth drives stronger-than-expected outlook",
+      "summary_en": "Investing.com -- Broadcom (NASDAQ:AVGO) stock rose 2.85% after-hours Wednesday after the semiconductor company reported fourth-quarter fiscal 2026 results that topped analyst expectations and issued first-quarter revenue guidance well above consensus, supported by accelerating demand for AI chips.",
+      "summary_zh": "Investing.com -- Broadcom (NASDAQ:AVGO) stock rose 2.85% after-hours Wednesday after the semiconductor company reported fourth-quarter fiscal 2026 results that topped analyst expectations and issued first-quarter revenue guidance well above consensus, supported by accelerating demand for AI chips.",
       "context_en": "📰 Source: AVGO · Yahoo · English original",
       "context_zh": "📰 来源: AVGO · Yahoo · 英文原文(未翻译)",
       "source": "AVGO · Yahoo",
-      "url": "https://finnhub.io/api/news?id=ef09cd7ce4c196d3312aaf39763cbecf8e3ac7fd0f3cbb285d422e4d11c0f5ab",
+      "url": "https://finnhub.io/api/news?id=dae217ffe265c89ec8c7ffcbcd459edacc46d8c0756f3f51b9a29f6691ac2932",
       "sectors": [
-        "industry",
+        "ai",
         "tech"
       ]
     },
     {
-      "time": "12-08 16:00",
-      "title_en": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-      "title_zh": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-      "summary_en": "Apple lifted Trump's index-like stock portfolio in 2026, but his crypto and Truth Social bets sank.",
-      "summary_zh": "Apple lifted Trump's index-like stock portfolio in 2026, but his crypto and Truth Social bets sank.",
+      "time": "12-09 17:50",
+      "title_en": "Broadcom Tops Q4 Targets, Continues Quickening Growth Streak",
+      "title_zh": "Broadcom Tops Q4 Targets, Continues Quickening Growth Streak",
+      "summary_en": "Broadcom handily beat Wall Street's targets for its fiscal fourth quarter and guided above views for the current period. Broadcom stock rose.",
+      "summary_zh": "Broadcom handily beat Wall Street's targets for its fiscal fourth quarter and guided above views for the current period. Broadcom stock rose.",
       "context_en": "📰 Source: AVGO · Yahoo · English original",
       "context_zh": "📰 来源: AVGO · Yahoo · 英文原文(未翻译)",
       "source": "AVGO · Yahoo",
-      "url": "https://finnhub.io/api/news?id=3f842e09c235a5b884bd295bcc9f5b0abfee114b6a6f875886cb8c3adc8d21c9",
+      "url": "https://finnhub.io/api/news?id=da79c28d496a74fbc8fbe834c25eb8bee4533dc43901ce032d3effb9f6450a21",
       "sectors": [
         "tech"
       ]
     },
     {
-      "time": "12-08 16:39",
-      "title_en": "Cable vs. Fiber: Why Charter, Comcast Are Suddenly Winning Over Wall Street",
-      "title_zh": "Cable vs. Fiber: Why Charter, Comcast Are Suddenly Winning Over Wall Street",
-      "summary_en": "AT&T falls after issuing a disappointing update to a key fiber metric, while Charter Communications stock leads the S&P 500.",
-      "summary_zh": "AT&T falls after issuing a disappointing update to a key fiber metric, while Charter Communications stock leads the S&P 500.",
-      "context_en": "📰 Source: TMUS · Yahoo · English original",
-      "context_zh": "📰 来源: TMUS · Yahoo · 英文原文(未翻译)",
-      "source": "TMUS · Yahoo",
-      "url": "https://finnhub.io/api/news?id=6abf02a9018f4d0acf65ce7e9c3c64f10e2b76d1ef16c56f064bba73ce88be96",
+      "time": "12-09 16:48",
+      "title_en": "84% Upside for Broadcom? JPMorgan Thinks So, and Here’s How",
+      "title_zh": "84% Upside for Broadcom? JPMorgan Thinks So, and Here’s How",
+      "summary_en": "Key TakeawaysBroadcom is 35% below its June closing high, and JPMorgan has kept its Overweight rating and $580 price target, 86% above the Dec. 8 close.",
+      "summary_zh": "Key TakeawaysBroadcom is 35% below its June closing high, and JPMorgan has kept its Overweight rating and $580 price target, 86% above the Dec. 8 close.",
+      "context_en": "📰 Source: CSCO · Yahoo · English original",
+      "context_zh": "📰 来源: CSCO · Yahoo · 英文原文(未翻译)",
+      "source": "CSCO · Yahoo",
+      "url": "https://finnhub.io/api/news?id=264ee0f6655a22a2299614b9970dd30b7d48374b17497240150e2c6299a6992c",
       "sectors": [
         "comm"
       ]
     },
     {
-      "time": "12-08 15:03",
-      "title_en": "AT&T Stock Is Down, Charter Is Up. Cable Isn’t as ‘Broken’ as Feared.",
-      "title_zh": "AT&T Stock Is Down, Charter Is Up. Cable Isn’t as ‘Broken’ as Feared.",
-      "summary_en": "AT&T falls after issuing a disappointing update to a key fiber metric, while Charter Communications stock leads the S&P 500.",
-      "summary_zh": "AT&T falls after issuing a disappointing update to a key fiber metric, while Charter Communications stock leads the S&P 500.",
+      "time": "12-09 15:48",
+      "title_en": "What Is Zoom No Longer Telling You?",
+      "title_zh": "What Is Zoom No Longer Telling You?",
+      "summary_en": "Zoom Communications shares cost about 14 times the cash the business brought in over the past year, a little less than the roughly 15 times you pay for the S&P 500, which is one reason Zoom stock looks cheap. At that price, it helps to know how much of Zoom's future sales customers have already signed for. Management used to tell investors how much of those signed contracts would turn into sales within a year, as it last did on its February 2026 call. On its November 2026 call, it highlighted ho",
+      "summary_zh": "Zoom Communications shares cost about 14 times the cash the business brought in over the past year, a little less than the roughly 15 times you pay for the S&P 500, which is one reason Zoom stock looks cheap. At that price, it helps to know how much of Zoom's future sales customers have already signed for. Management used to tell investors how much of those signed contracts would turn into sales within a year, as it last did on its February 2026 call. On its November 2026 call, it highlighted ho",
+      "context_en": "📰 Source: CSCO · Yahoo · English original",
+      "context_zh": "📰 来源: CSCO · Yahoo · 英文原文(未翻译)",
+      "source": "CSCO · Yahoo",
+      "url": "https://finnhub.io/api/news?id=42deda1da7b669d3406f357fca947eb2ac16c6fcb484164f19088ad46578e851",
+      "sectors": [
+        "comm"
+      ]
+    },
+    {
+      "time": "12-09 15:58",
+      "title_en": "AT&T’s CEO Just Sparked a Rally in Comcast and Charter Stock",
+      "title_zh": "AT&T’s CEO Just Sparked a Rally in Comcast and Charter Stock",
+      "summary_en": "AT&T raised its profit outlook, yet cable investors were the ones cheering. A few candid remarks about a soft fiber quarter set off a surge, but the rally may be riding on more than one soft quarter can support.",
+      "summary_zh": "AT&T raised its profit outlook, yet cable investors were the ones cheering. A few candid remarks about a soft fiber quarter set off a surge, but the rally may be riding on more than one soft quarter can support.",
       "context_en": "📰 Source: TMUS · Yahoo · English original",
       "context_zh": "📰 来源: TMUS · Yahoo · 英文原文(未翻译)",
       "source": "TMUS · Yahoo",
-      "url": "https://finnhub.io/api/news?id=5360887869b7ccba70c843ca9f1c0196c8f9c1844180abe51fe72c9880ea77a7",
+      "url": "https://finnhub.io/api/news?id=730ae3f1392587dac3f384b754f56354301a7dbf290d584e037c78b4c23d3310",
+      "sectors": [
+        "comm"
+      ]
+    },
+    {
+      "time": "12-09 11:08",
+      "title_en": "Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron",
+      "title_zh": "Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron",
+      "summary_en": "Yahoo Finance Executive Editor tackles the biggest stories from today's market headlines, including what's on tap for the FOMC decision at 2:00 p.m. Wednesday and its potential impact on markets, and Nvidia (NVDA) faces another hurdle Wednesday as its 5:30 p.m. ET deadline approaches to submit its 10-Q. Sailpoint CEO & Founder Mark McLane joins Brian for a 1-on-1 to chat company earnings, AI demand and security risks.",
+      "summary_zh": "Yahoo Finance Executive Editor tackles the biggest stories from today's market headlines, including what's on tap for the FOMC decision at 2:00 p.m. Wednesday and its potential impact on markets, and Nvidia (NVDA) faces another hurdle Wednesday as its 5:30 p.m. ET deadline approaches to submit its 10-Q. Sailpoint CEO & Founder Mark McLane joins Brian for a 1-on-1 to chat company earnings, AI demand and security risks.",
+      "context_en": "📰 Source: TMUS · Yahoo · English original",
+      "context_zh": "📰 来源: TMUS · Yahoo · 英文原文(未翻译)",
+      "source": "TMUS · Yahoo",
+      "url": "https://finnhub.io/api/news?id=13fda93c728a03d8e28ffb2b7f8deec4f1099687109d5e1070d6efb9731aa1dd",
+      "sectors": [
+        "ai",
+        "comm"
+      ]
+    },
+    {
+      "time": "12-08 10:37",
+      "title_en": "O-RAN Near-Real-Time RAN Intelligent Controllers Market Forecast to Grow from $6.7 Billion (2025) to $128.8 Billion by 2032, Profiling Cisco, Ericsson, Mavenir, Nokia & 17 Other Key Players",
+      "title_zh": "O-RAN Near-Real-Time RAN Intelligent Controllers Market Forecast to Grow from $6.7 Billion (2025) to $128.8 Billion by 2032, Profiling Cisco, Ericsson, Mavenir, Nokia & 17 Other Key Players",
+      "summary_en": "5G densification and RAN disaggregation drive demand for programmable, AI-driven control, with the A1 Mediator segment forecast to reach $24.9 billion by 2032 and China set to reach $21.1 billion.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"O-RAN Near-Real-Time RAN Intelligent Controllers - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global O-RAN Near-Real-Time RAN Intelligent Controllers Market to Reach US$128.8 Billion by 2032 The global O-RAN near",
+      "summary_zh": "5G densification and RAN disaggregation drive demand for programmable, AI-driven control, with the A1 Mediator segment forecast to reach $24.9 billion by 2032 and China set to reach $21.1 billion.Dublin, Dec. 08, 2026 (GLOBE NEWSWIRE) -- \"O-RAN Near-Real-Time RAN Intelligent Controllers - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global O-RAN Near-Real-Time RAN Intelligent Controllers Market to Reach US$128.8 Billion by 2032 The global O-RAN near",
+      "context_en": "📰 Source: ERIC · Yahoo · English original",
+      "context_zh": "📰 来源: ERIC · Yahoo · 英文原文(未翻译)",
+      "source": "ERIC · Yahoo",
+      "url": "https://finnhub.io/api/news?id=8af4beb73fae19ac8b0b38b13c51fc3e41f5064c1d82783528ae9f0b65a2e89b",
       "sectors": [
         "comm"
       ]
@@ -231,6 +303,21 @@
       ]
     },
     {
+      "time": "12-09 08:53",
+      "title_en": "Can T1 Energy's Manufacturing Expansion Drive Its Next Phase of Growth?",
+      "title_zh": "Can T1 Energy's Manufacturing Expansion Drive Its Next Phase of Growth?",
+      "summary_en": "TE is scaling US solar manufacturing, with rising contracted demand and capacity expansion driving growth opportunities despite profitability and financing challenges.",
+      "summary_zh": "TE is scaling US solar manufacturing, with rising contracted demand and capacity expansion driving growth opportunities despite profitability and financing challenges.",
+      "context_en": "📰 Source: FSLR · Yahoo · English original",
+      "context_zh": "📰 来源: FSLR · Yahoo · 英文原文(未翻译)",
+      "source": "FSLR · Yahoo",
+      "url": "https://finnhub.io/api/news?id=c26f5ffe99cf21ced5c08fe41319e005e6b0bf4bcef3bc5351d553485467ce50",
+      "sectors": [
+        "energy",
+        "industry"
+      ]
+    },
+    {
       "time": "12-08 14:20",
       "title_en": "Musk Says Tesla Is Aiming for “100 Gigawatts a Year” of US Solar Production. That’s a Threat to First Solar",
       "title_zh": "Musk Says Tesla Is Aiming for “100 Gigawatts a Year” of US Solar Production. That’s a Threat to First Solar",
@@ -245,16 +332,17 @@
       ]
     },
     {
-      "time": "12-08 00:46",
-      "title_en": "First Solar: Recent Sell-Off, Backlog And Profitability Justify A Strong Buy",
-      "title_zh": "First Solar: Recent Sell-Off, Backlog And Profitability Justify A Strong Buy",
-      "summary_en": "The bull case for First Solar: its 44 GW, $13.5 billion backlog supports profitability; Section 45X cuts could pressure profits.",
-      "summary_zh": "The bull case for First Solar: its 44 GW, $13.5 billion backlog supports profitability; Section 45X cuts could pressure profits.",
-      "context_en": "📰 Source: FSLR · SeekingAlpha · English original",
-      "context_zh": "📰 来源: FSLR · SeekingAlpha · 英文原文(未翻译)",
-      "source": "FSLR · SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=070170fb8310b59db796fba427ad64a63b56f89cf83370af5ca662c5f57dbec4",
+      "time": "12-08 13:57",
+      "title_en": "TXU Energy taps Enphase for battery-based retail choice plan",
+      "title_zh": "TXU Energy taps Enphase for battery-based retail choice plan",
+      "summary_en": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity.",
+      "summary_zh": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase’s CEO sees a durable VPP opportunity.",
+      "context_en": "📰 Source: ENPH · Yahoo · English original",
+      "context_zh": "📰 来源: ENPH · Yahoo · 英文原文(未翻译)",
+      "source": "ENPH · Yahoo",
+      "url": "https://finnhub.io/api/news?id=9867a8b3ae3f90db2399a0f1de240a58fa6c37543408eddcd898df6c8c45b6c8",
       "sectors": [
+        "consumer",
         "energy"
       ]
     },
@@ -275,173 +363,159 @@
       ]
     },
     {
-      "time": "12-07 09:00",
-      "title_en": "Here is What to Know Beyond Why Enphase Energy, Inc. (ENPH) is a Trending Stock",
-      "title_zh": "Here is What to Know Beyond Why Enphase Energy, Inc. (ENPH) is a Trending Stock",
-      "summary_en": "Enphase Energy (ENPH) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-      "summary_zh": "Enphase Energy (ENPH) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
-      "context_en": "📰 Source: ENPH · Yahoo · English original",
-      "context_zh": "📰 来源: ENPH · Yahoo · 英文原文(未翻译)",
-      "source": "ENPH · Yahoo",
-      "url": "https://finnhub.io/api/news?id=d7af454ebb5997cf66a93d1ec67b1d3b42ed01e1904022178ac8e71ab2522740",
+      "time": "12-09 15:59",
+      "title_en": "Scott Bessent's Iran Warning Puts Oil Investors on Alert",
+      "title_zh": "Scott Bessent's Iran Warning Puts Oil Investors on Alert",
+      "summary_en": "Global energy markets face another potentially consequential geopolitical development.",
+      "summary_zh": "Global energy markets face another potentially consequential geopolitical development.",
+      "context_en": "📰 Source: XOM · Yahoo · English original",
+      "context_zh": "📰 来源: XOM · Yahoo · 英文原文(未翻译)",
+      "source": "XOM · Yahoo",
+      "url": "https://finnhub.io/api/news?id=acd3a2c59627b53263b00fb43d8f59fdfd80e6eb91297d36492bf09b1421aac6",
       "sectors": [
         "energy"
       ]
     },
     {
-      "time": "12-08 16:37",
-      "title_en": "3 Elite Dividend Stocks That Kept Paying You Through the Worst Market Crash in Decades",
-      "title_zh": "3 Elite Dividend Stocks That Kept Paying You Through the Worst Market Crash in Decades",
-      "summary_en": "In 2008, bank and insurer dividend checks vanished just when retirees needed them most. A few blue chips never missed a payment, but surviving one crisis is only half the test. Which ones still pass today?",
-      "summary_zh": "In 2008, bank and insurer dividend checks vanished just when retirees needed them most. A few blue chips never missed a payment, but surviving one crisis is only half the test. Which ones still pass today?",
+      "time": "12-09 10:49",
+      "title_en": "TotalEnergies Advances Papua LNG With 15-Year Marubeni Supply Deal",
+      "title_zh": "TotalEnergies Advances Papua LNG With 15-Year Marubeni Supply Deal",
+      "summary_en": "TTE moves Papua LNG closer to a final investment decision with a Marubeni supply deal that strengthens its position in Japan.",
+      "summary_zh": "TTE moves Papua LNG closer to a final investment decision with a Marubeni supply deal that strengthens its position in Japan.",
       "context_en": "📰 Source: XOM · Yahoo · English original",
       "context_zh": "📰 来源: XOM · Yahoo · 英文原文(未翻译)",
       "source": "XOM · Yahoo",
-      "url": "https://finnhub.io/api/news?id=b1df5739f3df5e0fa84ed61b5c7bd34e6542ba730f144abec48f818ef508664f",
+      "url": "https://finnhub.io/api/news?id=f1d31b957ba167243d81ea8bca8668f0e0e3aac3b7880724552c11a0e60deca4",
       "sectors": [
-        "energy",
-        "finance",
+        "energy"
+      ]
+    },
+    {
+      "time": "12-09 16:35",
+      "title_en": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+      "title_zh": "Cathie Wood’s ARK Invest Buys AMD, RKLB, and More; Offloads NVDA Shares",
+      "summary_en": "Cathie Wood’s ARK Invest bought shares of Advanced Micro Devices (AMD) and Rocket Lab (RKLB) on Tuesday, December 8. The investment firm also bought shares of Tesla (TSLA) and Robinhood (HOOD). According to ARK’s daily disclosures, the firm sold shares of Nvidia (NVDA), Meta Platforms (META), and Shopify (SHOP). Wood Buys AMD, RKLB, and More Wood’s ARK bought 25,860 shares of chip giant AMD through the ARK Innovation ETF (ARKK), ARK Autonomous Technology & Robotics ETF (ARKQ) and ARK Space & Def",
+      "summary_zh": "Cathie Wood’s ARK Invest bought shares of Advanced Micro Devices (AMD) and Rocket Lab (RKLB) on Tuesday, December 8. The investment firm also bought shares of Tesla (TSLA) and Robinhood (HOOD). According to ARK’s daily disclosures, the firm sold shares of Nvidia (NVDA), Meta Platforms (META), and Shopify (SHOP). Wood Buys AMD, RKLB, and More Wood’s ARK bought 25,860 shares of chip giant AMD through the ARK Innovation ETF (ARKK), ARK Autonomous Technology & Robotics ETF (ARKQ) and ARK Space & Def",
+      "context_en": "📰 Source: RKLB · Yahoo · English original",
+      "context_zh": "📰 来源: RKLB · Yahoo · 英文原文(未翻译)",
+      "source": "RKLB · Yahoo",
+      "url": "https://finnhub.io/api/news?id=008390fa9d4e3337f74a42a0df59188219848554754628eee97201ae38ebc4d6",
+      "sectors": [
+        "ai",
+        "space",
         "tech"
       ]
     },
     {
-      "time": "12-08 13:14",
-      "title_en": "3 Dividend Stocks For Reliable Passive Income In 2026",
-      "title_zh": "3 Dividend Stocks For Reliable Passive Income In 2026",
-      "summary_en": "Record global debt of $372t, higher borrowing costs and growing default risk have pushed dependable income higher on many investors’ wish lists. Reliable dividends can feel like dry land when credit conditions tighten and weaker balance sheets come under pressure. This article walks through three stocks exposed to these macro forces that score well on dividend and financial health in the screener and explains why each might deserve a closer look. The three stocks below are just a first cut...",
-      "summary_zh": "Record global debt of $372t, higher borrowing costs and growing default risk have pushed dependable income higher on many investors’ wish lists. Reliable dividends can feel like dry land when credit conditions tighten and weaker balance sheets come under pressure. This article walks through three stocks exposed to these macro forces that score well on dividend and financial health in the screener and explains why each might deserve a closer look. The three stocks below are just a first cut...",
-      "context_en": "📰 Source: XOM · Yahoo · English original",
-      "context_zh": "📰 来源: XOM · Yahoo · 英文原文(未翻译)",
-      "source": "XOM · Yahoo",
-      "url": "https://finnhub.io/api/news?id=d669096f738176cd1e98663954e9745720c519cc682bd008078a87d08dca747e",
-      "sectors": [
-        "energy",
-        "finance"
-      ]
-    },
-    {
-      "time": "12-08 16:39",
-      "title_en": "Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook",
-      "title_zh": "Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook",
-      "summary_en": "Key TakeawaysRocket Lab CEO Peter Beck says 50% of Neutron’s capacity will go to launching the company’s own spacecraft. SpaceX runs the same model, and it’s the right move for Rocket Lab.",
-      "summary_zh": "Key TakeawaysRocket Lab CEO Peter Beck says 50% of Neutron’s capacity will go to launching the company’s own spacecraft. SpaceX runs the same model, and it’s the right move for Rocket Lab.",
-      "context_en": "📰 Source: RKLB · Yahoo · English original",
-      "context_zh": "📰 来源: RKLB · Yahoo · 英文原文(未翻译)",
-      "source": "RKLB · Yahoo",
-      "url": "https://finnhub.io/api/news?id=d5b6a76d0d4ebdab732d13f79c28c60dfbcce38407d83eb311ce1eebedf05de3",
-      "sectors": [
-        "space"
-      ]
-    },
-    {
-      "time": "12-08 16:20",
-      "title_en": "Scott Galloway Says Investors Paid “80 Times Revenue” for SpaceX. Gary Black Calls It Cheaper Than Tesla. Who’s Right?",
-      "title_zh": "Scott Galloway Says Investors Paid “80 Times Revenue” for SpaceX. Gary Black Calls It Cheaper Than Tesla. Who’s Right?",
-      "summary_en": "Key TakeawaysTesla and SpaceX called off merger talks on Dec. 7, so SpaceX now trades on its own valuation.",
-      "summary_zh": "Key TakeawaysTesla and SpaceX called off merger talks on Dec. 7, so SpaceX now trades on its own valuation.",
-      "context_en": "📰 Source: RKLB · Yahoo · English original",
-      "context_zh": "📰 来源: RKLB · Yahoo · 英文原文(未翻译)",
-      "source": "RKLB · Yahoo",
-      "url": "https://finnhub.io/api/news?id=0bd41ee9edf16719b4e96c3a616688ffb6d7928992a0367004c438dcd7709207",
-      "sectors": [
-        "space"
-      ]
-    },
-    {
-      "time": "12-08 07:35",
-      "title_en": "Starlink Offers Tesla Owners a $99 Mini Through December 31. SpaceX Is Already Selling to Tesla’s Base",
-      "title_zh": "Starlink Offers Tesla Owners a $99 Mini Through December 31. SpaceX Is Already Selling to Tesla’s Base",
-      "summary_en": "Key TakeawaysUntil December 31, Starlink is offering Tesla owners in the U. S.",
-      "summary_zh": "Key TakeawaysUntil December 31, Starlink is offering Tesla owners in the U. S.",
+      "time": "12-09 03:12",
+      "title_en": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
+      "title_zh": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
+      "summary_en": "SpaceX (NASDAQ:SPCX) is targeting a sharp increase in rocket launches and artificial intelligence computing capacity, Chief Financial Officer Bret Johnsen said at the Wells Fargo TMT Summit, outlining plans that depend on progress in rocket reuse, power supply and infrastructure construction. Johns",
+      "summary_zh": "SpaceX (NASDAQ:SPCX) is targeting a sharp increase in rocket launches and artificial intelligence computing capacity, Chief Financial Officer Bret Johnsen said at the Wells Fargo TMT Summit, outlining plans that depend on progress in rocket reuse, power supply and infrastructure construction. Johns",
       "context_en": "📰 Source: ASTS · Yahoo · English original",
       "context_zh": "📰 来源: ASTS · Yahoo · 英文原文(未翻译)",
       "source": "ASTS · Yahoo",
-      "url": "https://finnhub.io/api/news?id=b2d97f83b45edc91a738f05546d12a26920f38b940fbd74366364ef5382a3903",
+      "url": "https://finnhub.io/api/news?id=a79ef084023410e73c8b385e48aceda4c75a820772c7e118bcda33a70de70c6e",
       "sectors": [
+        "ai",
+        "finance",
         "space"
       ]
     },
     {
-      "time": "12-07 18:35",
-      "title_en": "Musk Says Starship Stacking Will Be “Fully Automated” and Cut to Under 5 Minutes",
-      "title_zh": "Musk Says Starship Stacking Will Be “Fully Automated” and Cut to Under 5 Minutes",
-      "summary_en": "Key TakeawaysElon Musk says Starship stacking will be fully automated and cut to under 5 minutes, from about 30 minutes for the main lift today. A faster stack saves little next to a 32-hour pad recycle and weeks of refurbishment, but it removes one more manual step between flights.",
-      "summary_zh": "Key TakeawaysElon Musk says Starship stacking will be fully automated and cut to under 5 minutes, from about 30 minutes for the main lift today. A faster stack saves little next to a 32-hour pad recycle and weeks of refurbishment, but it removes one more manual step between flights.",
+      "time": "12-08 20:37",
+      "title_en": "AST SpaceMobile can't get enough rockets, so it's building one",
+      "title_zh": "AST SpaceMobile can't get enough rockets, so it's building one",
+      "summary_en": "AST SpaceMobile’s president says the move could reshape its satellite costs. The catch is how long the payoff will take.",
+      "summary_zh": "AST SpaceMobile’s president says the move could reshape its satellite costs. The catch is how long the payoff will take.",
       "context_en": "📰 Source: ASTS · Yahoo · English original",
       "context_zh": "📰 来源: ASTS · Yahoo · 英文原文(未翻译)",
       "source": "ASTS · Yahoo",
-      "url": "https://finnhub.io/api/news?id=5978fa7648dd89b36a3110452e8e02852c519cc77de455349fe534bfe715e19e",
+      "url": "https://finnhub.io/api/news?id=684bfcd6aee28a8b240807d4402dc23bd632f926556cd803bdfce566b6ad7b8f",
       "sectors": [
         "space"
       ]
     },
     {
-      "time": "12-08 14:18",
-      "title_en": "Hedge Fund Sentiment on Lockheed Martin Corporation (LMT) Remains Strong Heading Into 2027",
-      "title_zh": "Hedge Fund Sentiment on Lockheed Martin Corporation (LMT) Remains Strong Heading Into 2027",
-      "summary_en": "We just published the list of the 10 Best Aerospace Stocks to Buy for 2027 and Lockheed Martin Corporation (NYSE:LMT) ranked 7th on this list. During an episode of Mad Money on CNBC in late September, host Jim Cramer said that he was on the receiving end of an investment in his Charitable Trust and […]",
-      "summary_zh": "We just published the list of the 10 Best Aerospace Stocks to Buy for 2027 and Lockheed Martin Corporation (NYSE:LMT) ranked 7th on this list. During an episode of Mad Money on CNBC in late September, host Jim Cramer said that he was on the receiving end of an investment in his Charitable Trust and […]",
+      "time": "12-09 13:03",
+      "title_en": "Boeing supplier raises $960M, plans engineering platform buildout",
+      "title_zh": "Boeing supplier raises $960M, plans engineering platform buildout",
+      "summary_en": "The startup aims to address supply chain bottlenecks for critical components needed in defense programs such as the F-35 and Patriot missile.",
+      "summary_zh": "The startup aims to address supply chain bottlenecks for critical components needed in defense programs such as the F-35 and Patriot missile.",
       "context_en": "📰 Source: LMT · Yahoo · English original",
       "context_zh": "📰 来源: LMT · Yahoo · 英文原文(未翻译)",
       "source": "LMT · Yahoo",
-      "url": "https://finnhub.io/api/news?id=08d38afd5b5c7554ff0011941af13ff8dfd727d8a0609ff3a93007ad68a15039",
+      "url": "https://finnhub.io/api/news?id=bd4432c196c5ed8837919550b6084b3318c1a9cd8d9a8f4873cc43cf0a1bf092",
       "sectors": [
         "space"
       ]
     },
     {
-      "time": "12-08 16:21",
-      "title_en": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
-      "title_zh": "Moderna vs. Vertex Pharmaceuticals: Which Pharmaceutical Stock Is a Better Buy for 2027?",
-      "summary_en": "Vertex earns profits from a dominant cystic fibrosis franchise, while Moderna is still losing money as it chases cancer and rare disease programs.",
-      "summary_zh": "Vertex earns profits from a dominant cystic fibrosis franchise, while Moderna is still losing money as it chases cancer and rare disease programs.",
+      "time": "12-09 12:54",
+      "title_en": "Update: Market Chatter: Lockheed Martin, Airbus Await Decision as UK Defense Ministry Satellite Contract Award Further Delayed",
+      "title_zh": "Update: Market Chatter: Lockheed Martin, Airbus Await Decision as UK Defense Ministry Satellite Contract Award Further Delayed",
+      "summary_en": "(Updates with statement from Airbus in sixth paragraph.) Lockheed Martin (LMT) and Airbus will ha",
+      "summary_zh": "(Updates with statement from Airbus in sixth paragraph.) Lockheed Martin (LMT) and Airbus will ha",
+      "context_en": "📰 Source: LMT · Yahoo · English original",
+      "context_zh": "📰 来源: LMT · Yahoo · 英文原文(未翻译)",
+      "source": "LMT · Yahoo",
+      "url": "https://finnhub.io/api/news?id=16dbaa4c8602fa427212fbc089dcaae2f10d1d8f73c39aaee57846e036961b78",
+      "sectors": [
+        "space"
+      ]
+    },
+    {
+      "time": "12-09 16:49",
+      "title_en": "Sector Update: Healthcare Stocks Retreat Late Afternoon",
+      "title_zh": "Sector Update: Healthcare Stocks Retreat Late Afternoon",
+      "summary_en": "Healthcare stocks declined late Wednesday afternoon, with the NYSE Healthcare Index shedding 1% and",
+      "summary_zh": "Healthcare stocks declined late Wednesday afternoon, with the NYSE Healthcare Index shedding 1% and",
       "context_en": "📰 Source: MRNA · Yahoo · English original",
       "context_zh": "📰 来源: MRNA · Yahoo · 英文原文(未翻译)",
       "source": "MRNA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=bea4d73494826002e718146b02c66a877b471386b75ebcee4f59f16b055478df",
+      "url": "https://finnhub.io/api/news?id=afe9112912f9edb7882bf3d9bb62d7e3c7bc410e26e55894e8ed90743545ad5f",
       "sectors": [
         "bio"
       ]
     },
     {
-      "time": "12-08 16:17",
-      "title_en": "“The Number One Headwind for Anthropic and OpenAI Is Open Source,” Says Jason Calacanis. Its Champion Runs Nvidia",
-      "title_zh": "“The Number One Headwind for Anthropic and OpenAI Is Open Source,” Says Jason Calacanis. Its Champion Runs Nvidia",
-      "summary_en": "Key TakeawaysVice President JD Vance called Jensen Huang one of open-source AI’s biggest defenders on Dec. 7, the same day Jason Calacanis named open source the top headwind for Anthropic and OpenAI.",
-      "summary_zh": "Key TakeawaysVice President JD Vance called Jensen Huang one of open-source AI’s biggest defenders on Dec. 7, the same day Jason Calacanis named open source the top headwind for Anthropic and OpenAI.",
+      "time": "12-09 15:05",
+      "title_en": "Sandisk Is the Second-Best Performing S&P 500 Stock This Year. It Could Be the Best in 2027.",
+      "title_zh": "Sandisk Is the Second-Best Performing S&P 500 Stock This Year. It Could Be the Best in 2027.",
+      "summary_en": "Sandisk is primed for huge upside entering 2027.",
+      "summary_zh": "Sandisk is primed for huge upside entering 2027.",
       "context_en": "📰 Source: MRNA · Yahoo · English original",
       "context_zh": "📰 来源: MRNA · Yahoo · 英文原文(未翻译)",
       "source": "MRNA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=d5b05101f0d5bc661ba3ed90a78a0a59571b44ec42a8e4960e79c495a7da2886",
-      "sectors": [
-        "ai",
-        "bio"
-      ]
-    },
-    {
-      "time": "12-08 07:34",
-      "title_en": "Eupraxia: Initiating With A 'Sell' After Mixed Phase 2 Results For EP-104GI",
-      "title_zh": "Eupraxia: Initiating With A 'Sell' After Mixed Phase 2 Results For EP-104GI",
-      "summary_en": "Eupraxia Pharmaceuticals merits a \"Sell\" rating after mixed interim RESOLVE results raised doubts about EP-104GI's path to approval in eosinophilic esophagitis.",
-      "summary_zh": "Eupraxia Pharmaceuticals merits a \"Sell\" rating after mixed interim RESOLVE results raised doubts about EP-104GI's path to approval in eosinophilic esophagitis.",
-      "context_en": "📰 Source: REGN · SeekingAlpha · English original",
-      "context_zh": "📰 来源: REGN · SeekingAlpha · 英文原文(未翻译)",
-      "source": "REGN · SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=2b1537303da9db31d84e7412e4265742272848460d8e49c33940b1e29069c66b",
+      "url": "https://finnhub.io/api/news?id=0bd34769edd708e61838fff97c48174936b4599fa071088e9cefa7c4b280f3db",
       "sectors": [
         "bio"
       ]
     },
     {
-      "time": "12-07 11:45",
-      "title_en": "Sanofi: 3 Key Takeaways for Long-Term Investors",
-      "title_zh": "Sanofi: 3 Key Takeaways for Long-Term Investors",
-      "summary_en": "Management is reshaping R&D to double down on core strengths while bracing for Dupixent's patent cliff.",
-      "summary_zh": "Management is reshaping R&D to double down on core strengths while bracing for Dupixent's patent cliff.",
+      "time": "12-09 10:39",
+      "title_en": "Sanofi Slashes A Fifth Of Its Pipeline In Surprise Overhaul Post Insmed Tie-Up",
+      "title_zh": "Sanofi Slashes A Fifth Of Its Pipeline In Surprise Overhaul Post Insmed Tie-Up",
+      "summary_en": "Sanofi slashed a fifth of its R&D pipeline on Wednesday as new CEO Belen Garijo continues making her mark on the French pharma giant.",
+      "summary_zh": "Sanofi slashed a fifth of its R&D pipeline on Wednesday as new CEO Belen Garijo continues making her mark on the French pharma giant.",
       "context_en": "📰 Source: REGN · Yahoo · English original",
       "context_zh": "📰 来源: REGN · Yahoo · 英文原文(未翻译)",
       "source": "REGN · Yahoo",
-      "url": "https://finnhub.io/api/news?id=2026930362d6af4f191b9c9a7b339b1db64b33e7858dd5c2461c266c76d01e87",
+      "url": "https://finnhub.io/api/news?id=e3c4218f3001a15932d473f10c042fee281747b34ae9a10eee532f93a91cd60d",
+      "sectors": [
+        "bio"
+      ]
+    },
+    {
+      "time": "12-09 07:32",
+      "title_en": "How Far Could Regeneron Stock Fall In 12 Months?",
+      "title_zh": "How Far Could Regeneron Stock Fall In 12 Months?",
+      "summary_en": "Regeneron Pharmaceuticals began booking its full share of Dupixent profits from its partner Sanofi in the quarter that ended in September, once it had repaid Sanofi for past development costs. Higher Sanofi revenue was the main reason revenue jumped, management said, and a step-up like that happens only once, so the next year is harder to call for Regeneron stock. With the shares at their highest close of the past year on Tuesday, how far could they fall over the next 12 months.",
+      "summary_zh": "Regeneron Pharmaceuticals began booking its full share of Dupixent profits from its partner Sanofi in the quarter that ended in September, once it had repaid Sanofi for past development costs. Higher Sanofi revenue was the main reason revenue jumped, management said, and a step-up like that happens only once, so the next year is harder to call for Regeneron stock. With the shares at their highest close of the past year on Tuesday, how far could they fall over the next 12 months.",
+      "context_en": "📰 Source: REGN · Yahoo · English original",
+      "context_zh": "📰 来源: REGN · Yahoo · 英文原文(未翻译)",
+      "source": "REGN · Yahoo",
+      "url": "https://finnhub.io/api/news?id=907ea8684c5e4d33b5a408c3d0ebf02d416a1c52235e0bdd7662e91f5affb591",
       "sectors": [
         "bio"
       ]
@@ -476,256 +550,255 @@
       ]
     },
     {
-      "time": "12-08 19:26",
-      "title_en": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-      "title_zh": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-      "summary_en": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
-      "summary_zh": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+      "time": "12-09 15:04",
+      "title_en": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+      "title_zh": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+      "summary_en": "For example trades in the S&P 500, Adobe, Nvidia, and other tech names, watch today's Options Action LIVE at 1:30 P.M. CT.",
+      "summary_zh": "For example trades in the S&P 500, Adobe, Nvidia, and other tech names, watch today's Options Action LIVE at 1:30 P.M. CT.",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+      "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
       "sectors": [
-        "bio"
+        "ai"
       ]
     },
     {
-      "time": "12-08 18:20",
-      "title_en": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
-      "title_zh": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
-      "summary_en": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say  Reuters",
-      "summary_zh": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say  Reuters",
+      "time": "12-09 14:46",
+      "title_en": "Oil falls on larger-than-expected build in US crude stockpiles - Reuters",
+      "title_zh": "Oil falls on larger-than-expected build in US crude stockpiles - Reuters",
+      "summary_en": "Oil falls on larger-than-expected build in US crude stockpiles  Reuters",
+      "summary_zh": "Oil falls on larger-than-expected build in US crude stockpiles  Reuters",
       "context_en": "📰 Source: Finnhub / Reuters · English original",
       "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
       "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
-      "sectors": [
-        "space",
-        "industry"
-      ]
-    },
-    {
-      "time": "12-08 16:54",
-      "title_en": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
-      "title_zh": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
-      "summary_en": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport  Reuters",
-      "summary_zh": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
       "sectors": [
         "energy"
       ]
     },
     {
-      "time": "12-08 16:00",
-      "title_en": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
-      "title_zh": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
-      "summary_en": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
-      "summary_zh": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
-      "sectors": [
-        "finance"
-      ]
-    },
-    {
-      "time": "12-08 15:55",
-      "title_en": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower - Reuters",
-      "title_zh": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower - Reuters",
-      "summary_en": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower  Reuters",
-      "summary_zh": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower  Reuters",
+      "time": "12-09 13:46",
+      "title_en": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
+      "title_zh": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
+      "summary_en": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal  Reuters",
+      "summary_zh": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal  Reuters",
       "context_en": "📰 Source: Finnhub / Reuters · English original",
       "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
       "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejRITmZwaG9jWFF3aV9rOEdhOHBFb3k1OEMyYkRaeDk2Y3RwbHRSU1ZGWHl4YXZkQjFtOUh4VnN1N0I1dU1YNnhCNHFuMkJRS3ZQcjExMTI2eFN1QVdwRmRGR09sRUdvazBIU1dnZk10SzN5bWN1czFxMGFHWU9WQzBDYndPVl9PLTRnLTZyNmRPVWdmQTRQQkhqZkJUekxRS0cySDBMeDZqb0xqUEFkZTd0dGlDQkU2V2tpakJZNWhyemhzcjVITHAtZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
       "sectors": [
         "energy"
       ]
     },
     {
-      "time": "12-08 15:52",
-      "title_en": "We're buying more shares of this chipmaker ahead of a key catalyst",
-      "title_zh": "We're buying more shares of this chipmaker ahead of a key catalyst",
-      "summary_en": "We're nibbling on shares ahead of a date we've long pointed to as part of our broader investment thesis.",
-      "summary_zh": "We're nibbling on shares ahead of a date we've long pointed to as part of our broader investment thesis.",
+      "time": "12-09 13:39",
+      "title_en": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+      "title_zh": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+      "summary_en": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
+      "summary_zh": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
+      "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
       "sectors": [
-        "tech"
+        "consumer"
       ]
     },
     {
-      "time": "12-08 17:43",
-      "title_en": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes - Reuters",
-      "title_zh": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes - Reuters",
-      "summary_en": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes  Reuters",
-      "summary_zh": "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
-      "sectors": []
-    },
-    {
-      "time": "12-08 16:48",
-      "title_en": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
-      "title_zh": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
-      "summary_en": "Syrians brave winter cold to celebrate two years since Assad's fall  Reuters",
-      "summary_zh": "Syrians brave winter cold to celebrate two years since Assad's fall  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXVOdkVTVFBJU3NTUGJ6bkFIZmR2Q2t2ZjVzSHRhaFg4NGIyWEw2elpRamJRdUtYREZVdGR4NXJ3OTBBXzJEajhPTFNBc0RWaWc4NmVxV205bzdZRUtNNGtJdF9wR0JhYlJVaXVlc0QwR1NYckRpSTZNclBRQ05EcUlMVjNBX3dZSEVoZVNPYXV3QVJjcDF6VldINXk0SjhLaU9GZkhoQnl5R0NVcUxKQjk2RWlQSW1a?oc=5",
-      "sectors": []
-    },
-    {
-      "time": "12-08 16:26",
-      "title_en": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-      "title_zh": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-      "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "summary_zh": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
-      "sectors": []
-    },
-    {
-      "time": "12-08 16:04",
-      "title_en": "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
-      "title_zh": "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
-      "summary_en": "US House tees up Wednesday vote to extend government funding and avert shutdown  Reuters",
-      "summary_zh": "US House tees up Wednesday vote to extend government funding and avert shutdown  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5",
-      "sectors": []
-    },
-    {
-      "time": "12-08 15:52",
-      "title_en": "White House communications director Steven Cheung to step down",
-      "title_zh": "White House communications director Steven Cheung to step down",
-      "summary_en": "Cheung's announcement adds to a series of recent changes to Trump's White House staff.",
-      "summary_zh": "Cheung's announcement adds to a series of recent changes to Trump's White House staff.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
-      "sectors": []
-    },
-    {
-      "time": "12-08 14:41",
-      "title_en": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
-      "title_zh": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
-      "summary_en": "COMMENTARY: New Israeli leadership may temper Iran war, not its path  Reuters",
-      "summary_zh": "COMMENTARY: New Israeli leadership may temper Iran war, not its path  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5",
-      "sectors": []
-    },
-    {
-      "time": "12-08 14:33",
-      "title_en": "NYC pied-à-terre tax: The biggest bills and taxpayers",
-      "title_zh": "NYC pied-à-terre tax: The biggest bills and taxpayers",
-      "summary_en": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-à-terre tax.",
-      "summary_zh": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-à-terre tax.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
-      "sectors": []
-    },
-    {
-      "time": "12-08 13:56",
-      "title_en": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
-      "title_zh": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
-      "summary_en": "AfD to lead Germany's first far-right state government since World War Two  Reuters",
-      "summary_zh": "AfD to lead Germany's first far-right state government since World War Two  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
-      "sectors": []
-    },
-    {
-      "time": "12-08 12:54",
-      "title_en": "Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
-      "title_zh": "Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
+      "time": "12-09 12:53",
+      "title_en": "What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
+      "title_zh": "What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
       "summary_en": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
       "summary_zh": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
-      "sectors": []
+      "url": "https://www.cnbc.com/investingclub/2026/12/09/whats-behind-wednesdays-chip-rally-plus-a-bad-stock-good-company-debate.html",
+      "sectors": [
+        "tech"
+      ]
     },
     {
-      "time": "12-08 12:32",
-      "title_en": "Here are the Republicans emerging as potential 2028 presidential candidates - Reuters",
-      "title_zh": "Here are the Republicans emerging as potential 2028 presidential candidates - Reuters",
-      "summary_en": "Here are the Republicans emerging as potential 2028 presidential candidates  Reuters",
-      "summary_zh": "Here are the Republicans emerging as potential 2028 presidential candidates  Reuters",
+      "time": "12-09 12:05",
+      "title_en": "US House to consider bill with new China tech curbs amid Nvidia scandal - Reuters",
+      "title_zh": "US House to consider bill with new China tech curbs amid Nvidia scandal - Reuters",
+      "summary_en": "US House to consider bill with new China tech curbs amid Nvidia scandal  Reuters",
+      "summary_zh": "US House to consider bill with new China tech curbs amid Nvidia scandal  Reuters",
       "context_en": "📰 Source: Finnhub / Reuters · English original",
       "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
       "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVR2MFBCYVBta3ZHQnBwQTBadlVtZDVrMUJwY0VEcm5PZklCZ1lZeW0xbm9pN09qWXlYV0FYMWNoNGh3bWN5akdla013dU1Kb01DaXQ1YU5nZ3RGZDNVUXl1T1QtVEt6ZURqN0ZuRUIybUpzRS1jclJyREVtaW5NQkdXdU5OZ1Z1dk5rc1Y2eTZhOGl4a2hQNFo2M3ZUcWdXTEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+      "sectors": [
+        "ai"
+      ]
+    },
+    {
+      "time": "12-09 17:49",
+      "title_en": "Reuters | Breaking International News & Views - Reuters",
+      "title_zh": "Reuters | Breaking International News & Views - Reuters",
+      "summary_en": "Reuters | Breaking International News & Views  Reuters",
+      "summary_zh": "Reuters | Breaking International News & Views  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
       "sectors": []
     },
     {
-      "time": "12-08 11:45",
-      "title_en": "Amazon testing four-legged delivery robots in Austin",
-      "title_zh": "Amazon testing four-legged delivery robots in Austin",
-      "summary_en": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
-      "summary_zh": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
+      "time": "12-09 17:42",
+      "title_en": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "title_zh": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "summary_en": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "summary_zh": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
       "sectors": []
     },
     {
-      "time": "12-08 11:16",
-      "title_en": "We're taking more profits in one of the market's biggest winners this year",
-      "title_zh": "We're taking more profits in one of the market's biggest winners this year",
-      "summary_en": "This is our second sale of the week.",
-      "summary_zh": "This is our second sale of the week.",
+      "time": "12-09 17:32",
+      "title_en": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "title_zh": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "summary_en": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
+      "summary_zh": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/08/were-taking-more-profits-in-one-of-the-markets-biggest-winners-this-year-.html",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
       "sectors": []
     },
     {
-      "time": "12-08 11:15",
-      "title_en": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
-      "title_zh": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
-      "summary_en": "Morningstar projects a hypothetical automation package could lift retirement adequacy for Gen Z, millennial and Gen X households from 59% to 67%.",
-      "summary_zh": "Morningstar projects a hypothetical automation package could lift retirement adequacy for Gen Z, millennial and Gen X households from 59% to 67%.",
+      "time": "12-09 16:48",
+      "title_en": "How Lowe's plans to gain more market share in a slow housing market",
+      "title_zh": "How Lowe's plans to gain more market share in a slow housing market",
+      "summary_en": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
+      "summary_zh": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
+      "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
       "sectors": []
     },
     {
-      "time": "12-08 10:40",
-      "title_en": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "title_zh": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "summary_en": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding  sports futures offerings.",
-      "summary_zh": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding  sports futures offerings.",
+      "time": "12-09 16:24",
+      "title_en": "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
+      "title_zh": "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
+      "summary_en": "US House votes to avert shutdown as Senate struggles to align on strategy  Reuters",
+      "summary_zh": "US House votes to avert shutdown as Senate struggles to align on strategy  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-09 16:11",
+      "title_en": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+      "title_zh": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+      "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "summary_zh": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+      "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
+      "sectors": []
+    },
+    {
+      "time": "12-09 15:04",
+      "title_en": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+      "title_zh": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+      "summary_en": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
+      "summary_zh": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
+      "context_en": "📰 Source: Finnhub / CNBC · English original",
+      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
+      "source": "Finnhub / CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+      "sectors": []
+    },
+    {
+      "time": "12-09 14:09",
+      "title_en": "'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters",
+      "title_zh": "'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters",
+      "summary_en": "'Loss of innocence': Saudis adjust to life in the shadow of war  Reuters",
+      "summary_zh": "'Loss of innocence': Saudis adjust to life in the shadow of war  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTdVVzdSWHFjLTJBc1F1SXN3bUJtWG1RM0s3RUtWUDl1WHRMUXRtcTdadWprVFR4eW1PTVg3dGlObV82dzBvSkZoVmUzR3hmNlFtdUlGamE1Y1lDa2QxSDJHOExBTkQ0bnJVS3BZTS1nQkJCTngxRkV3eGg5VjZXclBLbkJGUzhJUFMtakVITjhQbXlHejBZaVJ5MFV3Tmc?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-09 14:03",
+      "title_en": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says - Reuters",
+      "title_zh": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says - Reuters",
+      "summary_en": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says  Reuters",
+      "summary_zh": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNVJzT2Myc2pZM0RYVWh3YnJYZGVMOTd5TzlwdkU0Z3RPN0tTREZPQjM1ZXoxYU00akJJYl9VbmtfeTdycVhSN0UzSGZ4RkhaU0RQRzhsSi12bHRBUzZ5X2ZHQVZBSHBub1NHTzF0dkRQYUhFcVN0R3BKNGI5SHFPaVNqckRBcDQzbERfY1FVQmdUYURGdXozUUFVakZrYmRIM1FCRS0zSjN4S1NCaV9vUDdMbVJUajZ1eE5GTy1QbWFZMHlvc25oY0d2SjR6dw?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-09 12:59",
+      "title_en": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
+      "title_zh": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
+      "summary_en": "Fed poised to unveil rate hike, updated policymakers' projections  Reuters",
+      "summary_zh": "Fed poised to unveil rate hike, updated policymakers' projections  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-09 12:55",
+      "title_en": "UK-Iranian national in court charged with spying on UK Foreign Office staff - Reuters",
+      "title_zh": "UK-Iranian national in court charged with spying on UK Foreign Office staff - Reuters",
+      "summary_en": "UK-Iranian national in court charged with spying on UK Foreign Office staff  Reuters",
+      "summary_zh": "UK-Iranian national in court charged with spying on UK Foreign Office staff  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-09 12:52",
+      "title_en": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
+      "title_zh": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
+      "summary_en": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows  Reuters",
+      "summary_zh": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-09 12:07",
+      "title_en": "Lawmakers propose $12.5 billion in new funding for FAA air traffic control - Reuters",
+      "title_zh": "Lawmakers propose $12.5 billion in new funding for FAA air traffic control - Reuters",
+      "summary_en": "Lawmakers propose $12.5 billion in new funding for FAA air traffic control  Reuters",
+      "summary_zh": "Lawmakers propose $12.5 billion in new funding for FAA air traffic control  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFN1OXFnWWNZNVdUdXBwc01qdTVlSGQ3eFl6NlRzMnVSV2tFTmRnLUhWQU8tTURPa3NVRkJiR1ptcWdHYlNlU1JOUjhjZlNnLTZ4SG9SRDFJQThxNVNRLVJNS1dsTHdGenhXdE1vX2pHdllCcmdjT1pOblN6WkRTS3NzYk53aU5mMEVrQVlSajNnTjA0U2RxMVVGbWo3eWxZdDNzVDhmcFVMXzVHVkZj?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-09 12:05",
+      "title_en": "Most Gulf markets fall after Houthis attack Riyadh landmark - Reuters",
+      "title_zh": "Most Gulf markets fall after Houthis attack Riyadh landmark - Reuters",
+      "summary_en": "Most Gulf markets fall after Houthis attack Riyadh landmark  Reuters",
+      "summary_zh": "Most Gulf markets fall after Houthis attack Riyadh landmark  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM0VZMFVYR2g1dFItZ0ktTTdRVzNidDFmOG1uS1dRdVZuSzZSdUE0a1pPZVowNGJTbWJ3enpxbVNWbjd4eUppTllrOE1WWmJZY053QXNobnpaMDBQZGVGZHM5T21CMDVrcnRSRG1HZW1QTGhFZTdrYW4wdDFoUld4RlJFdF9HUW9uNXZRdXVsMHdSVXBSN3lLdVFaSGV4SUhmLVd0aUIzeWt0cTQ?oc=5",
       "sectors": []
     }
   ],
