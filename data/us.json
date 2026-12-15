@@ -1,789 +1,814 @@
 {
   "market": "us",
-  "updated_at": "2026-12-12T02:13:19-04:00",
+  "updated_at": "2026-12-14T23:59:11-04:00",
   "indices": [
     {
       "name_zh": "标普500",
       "name_en": "S&P 500",
-      "value": 705.29,
-      "change": 1.79,
-      "change_pct": 0.2544
+      "value": 697.43,
+      "change": -7.86,
+      "change_pct": -1.1144
     },
     {
       "name_zh": "纳斯达克100",
       "name_en": "Nasdaq 100",
-      "value": 640.57,
-      "change": 7.97,
-      "change_pct": 1.2599
+      "value": 631.8,
+      "change": -8.77,
+      "change_pct": -1.3691
     },
     {
       "name_zh": "道琼斯",
       "name_en": "Dow Jones",
-      "value": 490.21,
-      "change": -1.37,
-      "change_pct": -0.2787
+      "value": 485.31,
+      "change": -4.9,
+      "change_pct": -0.9996
     }
   ],
   "news": [
     {
-      "time": "12-12 00:33",
-      "title_en": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
-      "title_zh": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
-      "summary_en": "One rare governance edge separates the real winners.",
-      "summary_zh": "One rare governance edge separates the real winners.",
+      "time": "12-14 21:50",
+      "title_en": "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario.",
+      "title_zh": "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario.",
+      "summary_en": "Congress is in for a big shake-up in a few weeks.",
+      "summary_zh": "Congress is in for a big shake-up in a few weeks.",
       "context_en": "📰 Source: NVDA · Yahoo · English original",
       "context_zh": "📰 来源: NVDA · Yahoo · 英文原文(未翻译)",
       "source": "NVDA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=24b4678825b34cfa2636ebe7c42fdf8641488dd70d85451b3eca1f274ae81172",
+      "url": "https://finnhub.io/api/news?id=377f72b9fc444fb6cc5e557c0ee283c64d475054dd9ff47edca9bdc25a1d269e",
       "sectors": [
         "ai"
       ]
     },
     {
-      "time": "12-11 23:35",
-      "title_en": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-      "title_zh": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-      "summary_en": "The drama has certainly been entertaining to watch, but investors of both companies have a lot to ponder.",
-      "summary_zh": "The drama has certainly been entertaining to watch, but investors of both companies have a lot to ponder.",
+      "time": "12-14 21:20",
+      "title_en": "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond",
+      "title_zh": "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond",
+      "summary_en": "The two companies will spend huge amounts on AI over the next few years.",
+      "summary_zh": "The two companies will spend huge amounts on AI over the next few years.",
       "context_en": "📰 Source: NVDA · Yahoo · English original",
       "context_zh": "📰 来源: NVDA · Yahoo · 英文原文(未翻译)",
       "source": "NVDA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=6a4ca6fbaf601af3d7dabea6bf6ffc10fad89bd6d4138614c3215fcc2d288773",
+      "url": "https://finnhub.io/api/news?id=b6aac3fcd4f2baf0491de10d5de325445501217a5f808bafb19daebb2ffc02e7",
       "sectors": [
         "ai",
-        "space"
-      ]
-    },
-    {
-      "time": "12-11 18:23",
-      "title_en": "ACV: Expect Continued Weakness Among Many Of The Fund's Holdings",
-      "title_zh": "ACV: Expect Continued Weakness Among Many Of The Fund's Holdings",
-      "summary_en": "Virtus Diversified Income & Convertible Fund's 12.08% yield and 8.92% NAV discount contrast with losses that may threaten payout coverage.",
-      "summary_zh": "Virtus Diversified Income & Convertible Fund's 12.08% yield and 8.92% NAV discount contrast with losses that may threaten payout coverage.",
-      "context_en": "📰 Source: AMD · SeekingAlpha · English original",
-      "context_zh": "📰 来源: AMD · SeekingAlpha · 英文原文(未翻译)",
-      "source": "AMD · SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=a4adc6eb9942bd18d3cb5857091debf1dd63a6d72bff597befeb61ce5b324426",
-      "sectors": [
-        "ai"
-      ]
-    },
-    {
-      "time": "12-11 16:20",
-      "title_en": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
-      "title_zh": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup",
-      "summary_en": "Advanced Micro Devices (NasdaqGS:AMD) agreed to acquire Fei-Fei Li's AI startup World Labs for US$8.2b. The transaction brings World Labs' research team and AI platform under AMD, aligning with the chipmaker's push into artificial intelligence technology. Fei-Fei Li is expected to take a central role in integrating World Labs' work into AMD's future AI hardware and research efforts. AMD's US$8.2b purchase of World Labs is a key piece to weigh alongside the rest of our assessment of the...",
-      "summary_zh": "Advanced Micro Devices (NasdaqGS:AMD) agreed to acquire Fei-Fei Li's AI startup World Labs for US$8.2b. The transaction brings World Labs' research team and AI platform under AMD, aligning with the chipmaker's push into artificial intelligence technology. Fei-Fei Li is expected to take a central role in integrating World Labs' work into AMD's future AI hardware and research efforts. AMD's US$8.2b purchase of World Labs is a key piece to weigh alongside the rest of our assessment of the...",
-      "context_en": "📰 Source: AMD · Yahoo · English original",
-      "context_zh": "📰 来源: AMD · Yahoo · 英文原文(未翻译)",
-      "source": "AMD · Yahoo",
-      "url": "https://finnhub.io/api/news?id=d252fc3610ddddaafc3c7de848fbfae247eebd85711dfbf4528e3659689fde25",
-      "sectors": [
-        "ai",
-        "tech"
-      ]
-    },
-    {
-      "time": "12-12 01:17",
-      "title_en": "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Compliance Project",
-      "title_zh": "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Compliance Project",
-      "summary_en": "Circle Internet Group (NYSE:CRCL) has joined a new collaboration between Palantir Technologies and Quicknode as the first design partner. The trio is working on real-time fraud detection and compliance workflows for digital assets that blend onchain and off chain data. Circle is contributing its stablecoin issuer perspective to shape auditability tools aimed at institutional digital asset operations. This new role as Palantir and Quicknode's first design partner on fraud and compliance tools...",
-      "summary_zh": "Circle Internet Group (NYSE:CRCL) has joined a new collaboration between Palantir Technologies and Quicknode as the first design partner. The trio is working on real-time fraud detection and compliance workflows for digital assets that blend onchain and off chain data. Circle is contributing its stablecoin issuer perspective to shape auditability tools aimed at institutional digital asset operations. This new role as Palantir and Quicknode's first design partner on fraud and compliance tools...",
-      "context_en": "📰 Source: PLTR · Yahoo · English original",
-      "context_zh": "📰 来源: PLTR · Yahoo · 英文原文(未翻译)",
-      "source": "PLTR · Yahoo",
-      "url": "https://finnhub.io/api/news?id=0803fb81b9700b186c8789db4f29b1e979c3428cf0e102e6ee297853d8d1bf8f",
-      "sectors": [
-        "ai"
-      ]
-    },
-    {
-      "time": "12-11 20:30",
-      "title_en": "Math Is Hard, Unless You're Claude",
-      "title_zh": "Math Is Hard, Unless You're Claude",
-      "summary_en": "Wall Street and Silicon Valley have been having two entirely different conversations about AI in the past couple months.",
-      "summary_zh": "Wall Street and Silicon Valley have been having two entirely different conversations about AI in the past couple months.",
-      "context_en": "📰 Source: MSFT · SeekingAlpha · English original",
-      "context_zh": "📰 来源: MSFT · SeekingAlpha · 英文原文(未翻译)",
-      "source": "MSFT · SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=a8a67925146f9bcf95dcd961077b1d46948e9f8b8aa692ed87911e60e1557055",
-      "sectors": [
-        "ai",
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 20:29",
-      "title_en": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-      "title_zh": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-      "summary_en": "Both pitch AI to large enterprises, but one has swung to profitability while the other still burns cash.",
-      "summary_zh": "Both pitch AI to large enterprises, but one has swung to profitability while the other still burns cash.",
-      "context_en": "📰 Source: MSFT · Yahoo · English original",
-      "context_zh": "📰 来源: MSFT · Yahoo · 英文原文(未翻译)",
-      "source": "MSFT · Yahoo",
-      "url": "https://finnhub.io/api/news?id=dec5a2f8a26c324873831d74bf4e9d996b79ea570e05d706e693d163fe295b63",
-      "sectors": [
-        "ai",
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 19:00",
-      "title_en": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
-      "title_zh": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
-      "summary_en": "Prosecutors charged an executive over smuggling Nvidia AI chips to China via Megaspeed, plus a device that saved sanity while reviewing Apple’s HomeView.",
-      "summary_zh": "Prosecutors charged an executive over smuggling Nvidia AI chips to China via Megaspeed, plus a device that saved sanity while reviewing Apple’s HomeView.",
-      "context_en": "📰 Source: AAPL · Yahoo · English original",
-      "context_zh": "📰 来源: AAPL · Yahoo · 英文原文(未翻译)",
-      "source": "AAPL · Yahoo",
-      "url": "https://finnhub.io/api/news?id=080f9d186fd3267131ff7f1bc430a6f46f007244629c95e3427ebeb627663642",
-      "sectors": [
-        "ai",
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 18:27",
-      "title_en": "Tracking Stanley Druckenmiller's Duquesne Family Office Portfolio - Q3 2026 Update",
-      "title_zh": "Tracking Stanley Druckenmiller's Duquesne Family Office Portfolio - Q3 2026 Update",
-      "summary_en": "Duquesneâs Q3 2026 13F portfolio fell from $5.21B to $4.47B, led by Natera at 17%; Seagate became a top-three stake at approximately 9%.",
-      "summary_zh": "Duquesneâs Q3 2026 13F portfolio fell from $5.21B to $4.47B, led by Natera at 17%; Seagate became a top-three stake at approximately 9%.",
-      "context_en": "📰 Source: TSM · SeekingAlpha · English original",
-      "context_zh": "📰 来源: TSM · SeekingAlpha · 英文原文(未翻译)",
-      "source": "TSM · SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=54277510aad1f57299a54fa7e1c57beaff6fb291096acf871ddd17e5e130b29f",
-      "sectors": [
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 17:45",
-      "title_en": "TSMC (TSM) Exceeds Market Returns: Some Facts to Consider",
-      "title_zh": "TSMC (TSM) Exceeds Market Returns: Some Facts to Consider",
-      "summary_en": "In the latest trading session, TSMC (TSM) closed at $330.32, marking a +1.87% move from the previous day.",
-      "summary_zh": "In the latest trading session, TSMC (TSM) closed at $330.32, marking a +1.87% move from the previous day.",
-      "context_en": "📰 Source: TSM · Yahoo · English original",
-      "context_zh": "📰 来源: TSM · Yahoo · 英文原文(未翻译)",
-      "source": "TSM · Yahoo",
-      "url": "https://finnhub.io/api/news?id=12232474ca1b4295d9fdb544aa07519ac61e5944dcb68fddc22021d3ec65ef52",
-      "sectors": [
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 22:37",
-      "title_en": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
-      "title_zh": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
-      "summary_en": "Broadcom Inc. (NASDAQ:AVGO) is one of the 10 Stocks Showing Resilience in a Weak Market. Broadcom extended its winning streak to a 4th consecutive session on Friday, surging 8.72 percent to close at $350.80 apiece as investors resumed buying positions supported by a stellar earnings performance, a bullish outlook, and a looming dividend payment. During […]",
-      "summary_zh": "Broadcom Inc. (NASDAQ:AVGO) is one of the 10 Stocks Showing Resilience in a Weak Market. Broadcom extended its winning streak to a 4th consecutive session on Friday, surging 8.72 percent to close at $350.80 apiece as investors resumed buying positions supported by a stellar earnings performance, a bullish outlook, and a looming dividend payment. During […]",
-      "context_en": "📰 Source: AVGO · Yahoo · English original",
-      "context_zh": "📰 来源: AVGO · Yahoo · 英文原文(未翻译)",
-      "source": "AVGO · Yahoo",
-      "url": "https://finnhub.io/api/news?id=6eb4f5b2c80c78d6d10fa8ceab88f6f75fe373efcfb28aed5e5ca005960c4123",
-      "sectors": [
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 19:50",
-      "title_en": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
-      "title_zh": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
-      "summary_en": "Key TakeawaysAlphabet stock is 34% below its May 13 closing high of $399. 04, and 21x the $18.",
-      "summary_zh": "Key TakeawaysAlphabet stock is 34% below its May 13 closing high of $399. 04, and 21x the $18.",
-      "context_en": "📰 Source: AVGO · Yahoo · English original",
-      "context_zh": "📰 来源: AVGO · Yahoo · 英文原文(未翻译)",
-      "source": "AVGO · Yahoo",
-      "url": "https://finnhub.io/api/news?id=47085af33def78c3ec95a926ce3a0b136fbf6ac8cdb4340c52979a9322a0178a",
-      "sectors": [
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 16:46",
-      "title_en": "56% Upside for NVIDIA? StoneX Thinks So, and Here’s How",
-      "title_zh": "56% Upside for NVIDIA? StoneX Thinks So, and Here’s How",
-      "summary_en": "Key TakeawaysStoneX kept its Buy rating on NVIDIA on Dec. 11 and cut its price target to $200 from $270, still 56% above today’s price.",
-      "summary_zh": "Key TakeawaysStoneX kept its Buy rating on NVIDIA on Dec. 11 and cut its price target to $200 from $270, still 56% above today’s price.",
-      "context_en": "📰 Source: CSCO · Yahoo · English original",
-      "context_zh": "📰 来源: CSCO · Yahoo · 英文原文(未翻译)",
-      "source": "CSCO · Yahoo",
-      "url": "https://finnhub.io/api/news?id=250152e5047a49b50d72ac12f3ea293a3c7ff0367079f9b46d2f0d2de1bf978c",
-      "sectors": [
-        "ai",
-        "comm"
-      ]
-    },
-    {
-      "time": "12-11 15:45",
-      "title_en": "Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage)",
-      "title_zh": "Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil Plunges; Anthropic Rallies (Live Coverage)",
-      "summary_en": "The Dow Jones index rises Friday as oil prices plunge. Anthropic stock rallies premarket Friday.",
-      "summary_zh": "The Dow Jones index rises Friday as oil prices plunge. Anthropic stock rallies premarket Friday.",
-      "context_en": "📰 Source: CSCO · Yahoo · English original",
-      "context_zh": "📰 来源: CSCO · Yahoo · 英文原文(未翻译)",
-      "source": "CSCO · Yahoo",
-      "url": "https://finnhub.io/api/news?id=0aed740e03fbfe56139950315104f53bfc3c45af7de1b70f6042f95b4408f3cf",
-      "sectors": [
-        "ai",
-        "comm",
-        "energy"
-      ]
-    },
-    {
-      "time": "12-11 22:17",
-      "title_en": "SpaceX has AT&T, Verizon and T-Mobile on their toes again",
-      "title_zh": "SpaceX has AT&T, Verizon and T-Mobile on their toes again",
-      "summary_en": "The battle for America’s wireless future is entering a new phase.",
-      "summary_zh": "The battle for America’s wireless future is entering a new phase.",
-      "context_en": "📰 Source: TMUS · Yahoo · English original",
-      "context_zh": "📰 来源: TMUS · Yahoo · 英文原文(未翻译)",
-      "source": "TMUS · Yahoo",
-      "url": "https://finnhub.io/api/news?id=e8fb522cefb676c7d7765954610ae004049782d545bf2870f25cd380feb30f4c",
-      "sectors": [
-        "comm",
-        "space"
-      ]
-    },
-    {
-      "time": "12-11 19:06",
-      "title_en": "Amdocs vs. Microchip: 13 and 14 Straight Years of Raises. Which Dividend Pays You More in 10 Years?",
-      "title_zh": "Amdocs vs. Microchip: 13 and 14 Straight Years of Raises. Which Dividend Pays You More in 10 Years?",
-      "summary_en": "Key TakeawaysAmdocs yields 5. 3% after its stock fell about 30% on Nov.",
-      "summary_zh": "Key TakeawaysAmdocs yields 5. 3% after its stock fell about 30% on Nov.",
-      "context_en": "📰 Source: TMUS · Yahoo · English original",
-      "context_zh": "📰 来源: TMUS · Yahoo · 英文原文(未翻译)",
-      "source": "TMUS · Yahoo",
-      "url": "https://finnhub.io/api/news?id=b7fb7007c65cf8d215874dd4e081e09156a17f77b94cf7c3c4045881f43e78cd",
-      "sectors": [
-        "comm",
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 11:16",
-      "title_en": "Ericsson (OM:ERIC B) Puts AI RAN Live At 60,000 Sites As European Deal Grows",
-      "title_zh": "Ericsson (OM:ERIC B) Puts AI RAN Live At 60,000 Sites As European Deal Grows",
-      "summary_en": "Telefonaktiebolaget LM Ericsson (OM:ERIC B) reported that its AI-driven radio access network technology is now live at more than 60,000 sites worldwide. The rollout activates software that automates and optimizes RAN performance for mobile operators across several regions using Ericsson hardware. Ericsson expanded its long-term agreement with Swisscom, remaining exclusive RAN provider in Switzerland and adding Fastweb operations in Italy to the deal. The AI RAN rollout and broader Swisscom...",
-      "summary_zh": "Telefonaktiebolaget LM Ericsson (OM:ERIC B) reported that its AI-driven radio access network technology is now live at more than 60,000 sites worldwide. The rollout activates software that automates and optimizes RAN performance for mobile operators across several regions using Ericsson hardware. Ericsson expanded its long-term agreement with Swisscom, remaining exclusive RAN provider in Switzerland and adding Fastweb operations in Italy to the deal. The AI RAN rollout and broader Swisscom...",
-      "context_en": "📰 Source: ERIC · Yahoo · English original",
-      "context_zh": "📰 来源: ERIC · Yahoo · 英文原文(未翻译)",
-      "source": "ERIC · Yahoo",
-      "url": "https://finnhub.io/api/news?id=d69da73cb45698f98cd210bff55421927a7b59463112c252cc059e2c8f4339c9",
-      "sectors": [
-        "ai",
-        "comm",
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 11:00",
-      "title_en": "Cognitive Network Market Forecast to Grow from $2.8 Billion (2025) to $13.8 Billion by 2032, Profiling Cisco, Ericsson, Huawei, IBM, Nokia & 14 Other Key Players",
-      "title_zh": "Cognitive Network Market Forecast to Grow from $2.8 Billion (2025) to $13.8 Billion by 2032, Profiling Cisco, Ericsson, Huawei, IBM, Nokia & 14 Other Key Players",
-      "summary_en": "Rising network complexity, 5G and edge computing, and demand for self-optimizing, secure infrastructure are driving adoption, with cognitive network solutions growing at a 29.2% CAGR and China at 23.8% through 2032.Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Cognitive Network - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Cognitive Network Market to Reach US$13.8 Billion by 2032 The global cognitive network market, valued at US$2.8 billion in",
-      "summary_zh": "Rising network complexity, 5G and edge computing, and demand for self-optimizing, secure infrastructure are driving adoption, with cognitive network solutions growing at a 29.2% CAGR and China at 23.8% through 2032.Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Cognitive Network - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Cognitive Network Market to Reach US$13.8 Billion by 2032 The global cognitive network market, valued at US$2.8 billion in",
-      "context_en": "📰 Source: ERIC · Yahoo · English original",
-      "context_zh": "📰 来源: ERIC · Yahoo · 英文原文(未翻译)",
-      "source": "ERIC · Yahoo",
-      "url": "https://finnhub.io/api/news?id=a605b4e885ea8b8c93e95c04bdae55fd312488d112fc7a35a41b5763834246d9",
-      "sectors": [
-        "comm"
-      ]
-    },
-    {
-      "time": "12-11 12:31",
-      "title_en": "Musk: Tesla Is “Building Towards 100GW/Year” of Solar. Its New 1,345-Acre Texas Site Says He Means It",
-      "title_zh": "Musk: Tesla Is “Building Towards 100GW/Year” of Solar. Its New 1,345-Acre Texas Site Says He Means It",
-      "summary_en": "Key TakeawaysTesla has bought 1,345 acres in Fort Bend County, Texas, for a proposed solar factory, days after Elon Musk wrote that Tesla is building toward 100GW a year of solar capacity. The reported $10 billion factory is now a cost Tesla holders should start to model.",
-      "summary_zh": "Key TakeawaysTesla has bought 1,345 acres in Fort Bend County, Texas, for a proposed solar factory, days after Elon Musk wrote that Tesla is building toward 100GW a year of solar capacity. The reported $10 billion factory is now a cost Tesla holders should start to model.",
-      "context_en": "📰 Source: FSLR · Yahoo · English original",
-      "context_zh": "📰 来源: FSLR · Yahoo · 英文原文(未翻译)",
-      "source": "FSLR · Yahoo",
-      "url": "https://finnhub.io/api/news?id=9fde2c7415e608ece435c735093032ea8f14e9767c966a7d1e6d94ab1f1d18b8",
-      "sectors": [
-        "energy"
-      ]
-    },
-    {
-      "time": "12-10 10:47",
-      "title_en": "Reuters Reported Samsung Electronics Said It Is Not Reviewing The Possibility Of Issuing American Depositary Receipts, Following Bloomberg Report That The Chipmaker Is Exploring Potential U.S. Share Sale",
-      "title_zh": "Reuters Reported Samsung Electronics Said It Is Not Reviewing The Possibility Of Issuing American Depositary Receipts, Following Bloomberg Report That The Chipmaker Is Exploring Potential U.S. Share Sale",
-      "summary_en": "",
-      "summary_zh": "",
-      "context_en": "📰 Source: FSLR · Benzinga · English original",
-      "context_zh": "📰 来源: FSLR · Benzinga · 英文原文(未翻译)",
-      "source": "FSLR · Benzinga",
-      "url": "https://finnhub.io/api/news?id=ecb91433517b2af4cc0f3268e828c7073ea5b7f5f119f9bdf52bb7a3471b4424",
-      "sectors": [
-        "energy",
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 14:18",
-      "title_en": "Is Enphase Energy (ENPH) Undervalued As New Product Progress Meets A Sharper Selloff?",
-      "title_zh": "Is Enphase Energy (ENPH) Undervalued As New Product Progress Meets A Sharper Selloff?",
-      "summary_en": "Enphase Energy (ENPH) just reported two technical milestones that caught market attention. The company advanced its IQ Solid-State Transformer for AI data centers and expanded its virtual power plant reach through a new WeaveGrid collaboration. Despite this stream of product news, Enphase Energy’s recent trading tells a very different story. The share price closed at US$19.70 on 10 December, with the 1 day share price return down 4.74% and the 30 day share price return down 28.73% as...",
-      "summary_zh": "Enphase Energy (ENPH) just reported two technical milestones that caught market attention. The company advanced its IQ Solid-State Transformer for AI data centers and expanded its virtual power plant reach through a new WeaveGrid collaboration. Despite this stream of product news, Enphase Energy’s recent trading tells a very different story. The share price closed at US$19.70 on 10 December, with the 1 day share price return down 4.74% and the 30 day share price return down 28.73% as...",
-      "context_en": "📰 Source: ENPH · Yahoo · English original",
-      "context_zh": "📰 来源: ENPH · Yahoo · 英文原文(未翻译)",
-      "source": "ENPH · Yahoo",
-      "url": "https://finnhub.io/api/news?id=69622c14351c92dc4c0cfaee8a7f441983107f458b7d147671734324b707bb5d",
-      "sectors": [
-        "ai",
-        "energy",
-        "industry",
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 05:16",
-      "title_en": "Enphase Energy (ENPH) Stock May Be Near Fair Value Despite 90% Slide",
-      "title_zh": "Enphase Energy (ENPH) Stock May Be Near Fair Value Despite 90% Slide",
-      "summary_en": "Enphase Energy has seen its share price fall sharply in recent years, and the question now is whether the current US$19.70 level is sensible when weighed against the cash the business is expected to generate. With fresh headlines around new technology and partnerships, the gap between the story and the stock's cash flow profile is what really matters for investors. Over the past 5 years the share price has declined 89.7%, which puts the focus squarely on whether the cash flows implied by...",
-      "summary_zh": "Enphase Energy has seen its share price fall sharply in recent years, and the question now is whether the current US$19.70 level is sensible when weighed against the cash the business is expected to generate. With fresh headlines around new technology and partnerships, the gap between the story and the stock's cash flow profile is what really matters for investors. Over the past 5 years the share price has declined 89.7%, which puts the focus squarely on whether the cash flows implied by...",
-      "context_en": "📰 Source: ENPH · Yahoo · English original",
-      "context_zh": "📰 来源: ENPH · Yahoo · 英文原文(未翻译)",
-      "source": "ENPH · Yahoo",
-      "url": "https://finnhub.io/api/news?id=1ae0dc42ed2d674c4daf81011c8ffdea9bdca9654bf84b6f7a21a21d602a92d2",
-      "sectors": [
-        "bio",
-        "energy"
-      ]
-    },
-    {
-      "time": "12-11 16:19",
-      "title_en": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
-      "title_zh": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
-      "summary_en": "ExxonMobil Holdings has delivered a powerful run over the past few years, which puts a sharp spotlight on whether today's share price lines up with the cash the business can generate. With the stock now near recent highs after a long stretch of gains, the central issue for you is how those cash flows stack up against the current market tag. Over the past 5 years the stock has returned about 210.4%, which raises the question of how much of that strength is already baking in future cash...",
-      "summary_zh": "ExxonMobil Holdings has delivered a powerful run over the past few years, which puts a sharp spotlight on whether today's share price lines up with the cash the business can generate. With the stock now near recent highs after a long stretch of gains, the central issue for you is how those cash flows stack up against the current market tag. Over the past 5 years the stock has returned about 210.4%, which raises the question of how much of that strength is already baking in future cash...",
-      "context_en": "📰 Source: XOM · Yahoo · English original",
-      "context_zh": "📰 来源: XOM · Yahoo · 英文原文(未翻译)",
-      "source": "XOM · Yahoo",
-      "url": "https://finnhub.io/api/news?id=283c01aa12041d3622ae3bedbd25fe468a87d51da5ae3909a98f6263f97ea2c6",
-      "sectors": [
-        "bio",
-        "energy"
-      ]
-    },
-    {
-      "time": "12-11 13:15",
-      "title_en": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
-      "title_zh": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
-      "summary_en": "Dell drops after Nvidia plans a change to its chip supply model.",
-      "summary_zh": "Dell drops after Nvidia plans a change to its chip supply model.",
-      "context_en": "📰 Source: XOM · Yahoo · English original",
-      "context_zh": "📰 来源: XOM · Yahoo · 英文原文(未翻译)",
-      "source": "XOM · Yahoo",
-      "url": "https://finnhub.io/api/news?id=fd7e3e2e99d26fcdc75cc37424f21f491342cf64684b1e80801714079a82710a",
-      "sectors": [
-        "ai",
-        "energy",
-        "tech"
-      ]
-    },
-    {
-      "time": "12-11 18:03",
-      "title_en": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
-      "title_zh": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
-      "summary_en": "SpaceX shares climbed Friday as progress in launch operations reinforced investor optimism about the company's long-term growth prospects.",
-      "summary_zh": "SpaceX shares climbed Friday as progress in launch operations reinforced investor optimism about the company's long-term growth prospects.",
-      "context_en": "📰 Source: RKLB · Yahoo · English original",
-      "context_zh": "📰 来源: RKLB · Yahoo · 英文原文(未翻译)",
-      "source": "RKLB · Yahoo",
-      "url": "https://finnhub.io/api/news?id=8f2e9a9cc2e09b174814f6952e9e2986d87a0f9e08d5c66fcd9bd34120e2dbbd",
-      "sectors": [
-        "space"
-      ]
-    },
-    {
-      "time": "12-11 15:06",
-      "title_en": "AST SpaceMobile Is Down 28% in a Month and 67% This Year as Launch Delays Weigh. What Will It Take to Get ASTS Stock Back to $30?",
-      "title_zh": "AST SpaceMobile Is Down 28% in a Month and 67% This Year as Launch Delays Weigh. What Will It Take to Get ASTS Stock Back to $30?",
-      "summary_en": "AST SpaceMobile's biggest rival also happens to be its ride to orbit, and a rocket of its own is still years away. Can the company win back investors before another slipped launch date resets the clock again?",
-      "summary_zh": "AST SpaceMobile's biggest rival also happens to be its ride to orbit, and a rocket of its own is still years away. Can the company win back investors before another slipped launch date resets the clock again?",
-      "context_en": "📰 Source: RKLB · Yahoo · English original",
-      "context_zh": "📰 来源: RKLB · Yahoo · 英文原文(未翻译)",
-      "source": "RKLB · Yahoo",
-      "url": "https://finnhub.io/api/news?id=488f9180be2a715cc3304571ce7bae868c1a7cf97ff21c8af1dff56473cc6f57",
-      "sectors": [
-        "space"
-      ]
-    },
-    {
-      "time": "12-11 17:21",
-      "title_en": "Defiance ETFs Announces Closure of Six Funds",
-      "title_zh": "Defiance ETFs Announces Closure of Six Funds",
-      "summary_en": "NEW YORK, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Tidal Financial Group and Defiance ETFs today announced plans to close and liquidate the following six exchange-traded funds, all listed on Cboe BZX Exchange: Defiance Daily Target 2X Long ASTS ETF (ASTY) Defiance Daily Target 2X Long OSS ETF (OSSL) Defiance Daily Target 2X Long AMKR ETF (AMKL) Defiance Daily Target 2X Long AMPX ETF (AMPU) Defiance Daily Target 2X Long VELO ETF (VELL) Defiance Daily Target 2X Long WYFI ETF (WYFL) The final day of tradi",
-      "summary_zh": "NEW YORK, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Tidal Financial Group and Defiance ETFs today announced plans to close and liquidate the following six exchange-traded funds, all listed on Cboe BZX Exchange: Defiance Daily Target 2X Long ASTS ETF (ASTY) Defiance Daily Target 2X Long OSS ETF (OSSL) Defiance Daily Target 2X Long AMKR ETF (AMKL) Defiance Daily Target 2X Long AMPX ETF (AMPU) Defiance Daily Target 2X Long VELO ETF (VELL) Defiance Daily Target 2X Long WYFI ETF (WYFL) The final day of tradi",
-      "context_en": "📰 Source: ASTS · Yahoo · English original",
-      "context_zh": "📰 来源: ASTS · Yahoo · 英文原文(未翻译)",
-      "source": "ASTS · Yahoo",
-      "url": "https://finnhub.io/api/news?id=06f48ce3f85af7d45a4250881f06ef344a770df82bbfb5040d7c87e34951e23d",
-      "sectors": [
         "finance",
         "space"
       ]
     },
     {
-      "time": "12-11 16:37",
-      "title_en": "Want Dependable Retirement Dividend Income? 4 Industrial Stocks Backed by Missile Contracts, Freight Rail and Trash Collection",
-      "title_zh": "Want Dependable Retirement Dividend Income? 4 Industrial Stocks Backed by Missile Contracts, Freight Rail and Trash Collection",
-      "summary_en": "One company has raised its dividend for 63 straight years, even through a pandemic. Four industrial stocks promise retirees paychecks that survive recessions, but each carries a risk that could test the streak.",
-      "summary_zh": "One company has raised its dividend for 63 straight years, even through a pandemic. Four industrial stocks promise retirees paychecks that survive recessions, but each carries a risk that could test the streak.",
-      "context_en": "📰 Source: LMT · Yahoo · English original",
-      "context_zh": "📰 来源: LMT · Yahoo · 英文原文(未翻译)",
-      "source": "LMT · Yahoo",
-      "url": "https://finnhub.io/api/news?id=d60016ddbbb83eb6c9704d7be68b797c687cb5c4f631a875edaf501f40cee3a3",
+      "time": "12-14 21:22",
+      "title_en": "Bloom Energy (BE) Draws Fresh Institutional Attention As AI Data Center Power Theme Builds",
+      "title_zh": "Bloom Energy (BE) Draws Fresh Institutional Attention As AI Data Center Power Theme Builds",
+      "summary_en": "Bloom Energy (NYSE: BE) is drawing increased attention from institutional investors for its role in powering AI data centers. The company is being linked with hybrid inference setups that combine traditional chips with new power solutions for AI workloads. High profile tech firms such as Anthropic, AMD, Dell and SanDisk are cited alongside Bloom Energy in this AI infrastructure shift. This growing institutional focus on Bloom Energy's AI data center role comes alongside broader patterns our...",
+      "summary_zh": "Bloom Energy (NYSE: BE) is drawing increased attention from institutional investors for its role in powering AI data centers. The company is being linked with hybrid inference setups that combine traditional chips with new power solutions for AI workloads. High profile tech firms such as Anthropic, AMD, Dell and SanDisk are cited alongside Bloom Energy in this AI infrastructure shift. This growing institutional focus on Bloom Energy's AI data center role comes alongside broader patterns our...",
+      "context_en": "📰 Source: AMD · Yahoo · English original",
+      "context_zh": "📰 来源: AMD · Yahoo · 英文原文(未翻译)",
+      "source": "AMD · Yahoo",
+      "url": "https://finnhub.io/api/news?id=2e6c1a69c2b433686e412a09ead9619c35ff321a19cfc277c0cf7e70c78f093c",
       "sectors": [
-        "industry",
-        "space"
+        "ai",
+        "energy",
+        "tech"
       ]
     },
     {
-      "time": "12-11 10:34",
-      "title_en": "Military Ground Robots Market Forecast to Grow from $4.44 Billion (2026) to $6.63 Billion by 2030, Profiling General Dynamics, Lockheed Martin, BAE Systems, Rheinmetall & 20 Other Key Players",
-      "title_zh": "Military Ground Robots Market Forecast to Grow from $4.44 Billion (2026) to $6.63 Billion by 2030, Profiling General Dynamics, Lockheed Martin, BAE Systems, Rheinmetall & 20 Other Key Players",
-      "summary_en": "Explosive ordnance disposal, soldier protection and autonomous logistics and reconnaissance missions are driving demand for unmanned ground vehicles, with North America dominant in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Military Ground Robots Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Military Ground Robots Market to Reach $6.63 Billion by 2030 as Defense Automation Accelerates The global military ground robo",
-      "summary_zh": "Explosive ordnance disposal, soldier protection and autonomous logistics and reconnaissance missions are driving demand for unmanned ground vehicles, with North America dominant in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec. 11, 2026 (GLOBE NEWSWIRE) -- \"Military Ground Robots Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Military Ground Robots Market to Reach $6.63 Billion by 2030 as Defense Automation Accelerates The global military ground robo",
-      "context_en": "📰 Source: LMT · Yahoo · English original",
-      "context_zh": "📰 来源: LMT · Yahoo · 英文原文(未翻译)",
-      "source": "LMT · Yahoo",
-      "url": "https://finnhub.io/api/news?id=0ab566b82e81b934ac3c51ec59d8e4b9e4ec99488e286a5550bfc2271f6327bc",
+      "time": "12-14 21:01",
+      "title_en": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
+      "title_zh": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
+      "summary_en": "Nvidia's troubles have put AMD and Broadcom in the spotlight. Which is the better buy for 2027?",
+      "summary_zh": "Nvidia's troubles have put AMD and Broadcom in the spotlight. Which is the better buy for 2027?",
+      "context_en": "📰 Source: AMD · Yahoo · English original",
+      "context_zh": "📰 来源: AMD · Yahoo · 英文原文(未翻译)",
+      "source": "AMD · Yahoo",
+      "url": "https://finnhub.io/api/news?id=ee5e19b62363a0bf2898fdc002012fbc961e762e1e5b011a6ed5744cdbe046f0",
       "sectors": [
-        "bio",
-        "space"
+        "ai",
+        "tech"
       ]
     },
     {
-      "time": "12-11 21:14",
-      "title_en": "What Does Moderna (MRNA) Need After Its Positive EU Flu Vaccine Opinion?",
-      "title_zh": "What Does Moderna (MRNA) Need After Its Positive EU Flu Vaccine Opinion?",
-      "summary_en": "Moderna (NasdaqGS:MRNA) received a positive opinion from the EMA's CHMP for its mRNA flu vaccine candidate mFLUSIVA. The CHMP view supports potential EU marketing authorisation for mFLUSIVA, which targets seasonal influenza using mRNA technology. The EU regulatory progress with mFLUSIVA illustrates how Moderna is trying to broaden its vaccine portfolio beyond COVID-19. The CHMP green light for mFLUSIVA is one step, and Moderna's wider story extends well beyond this flu vaccine decision...",
-      "summary_zh": "Moderna (NasdaqGS:MRNA) received a positive opinion from the EMA's CHMP for its mRNA flu vaccine candidate mFLUSIVA. The CHMP view supports potential EU marketing authorisation for mFLUSIVA, which targets seasonal influenza using mRNA technology. The EU regulatory progress with mFLUSIVA illustrates how Moderna is trying to broaden its vaccine portfolio beyond COVID-19. The CHMP green light for mFLUSIVA is one step, and Moderna's wider story extends well beyond this flu vaccine decision...",
-      "context_en": "📰 Source: MRNA · Yahoo · English original",
-      "context_zh": "📰 来源: MRNA · Yahoo · 英文原文(未翻译)",
-      "source": "MRNA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=307e2d6f58821cd5a8d7da8708f40f1d68a40b283aa83ad4efb95a4191bf8d7d",
-      "sectors": [
-        "bio"
-      ]
-    },
-    {
-      "time": "12-11 14:13",
-      "title_en": "Three U.S.-Listed Drug Developers Win Positive Opinions in Europe on the Same Friday",
-      "title_zh": "Three U.S.-Listed Drug Developers Win Positive Opinions in Europe on the Same Friday",
-      "summary_en": "Biotech Today News Commentary - Friday brought a run of good news from Europe for U.S.-listed drug developers. Three companies announced that the European Medicines Agency's Committee for Medicinal Products for Human Use, known as the CHMP, adopted positive opinions recommending marketing authorization for a seasonal flu vaccine, a lung cancer therapy and a nasal spray for an abnormal heart rhythm. Each product is already approved in the United States. Companies announcing positive CHMP opinions",
-      "summary_zh": "Biotech Today News Commentary - Friday brought a run of good news from Europe for U.S.-listed drug developers. Three companies announced that the European Medicines Agency's Committee for Medicinal Products for Human Use, known as the CHMP, adopted positive opinions recommending marketing authorization for a seasonal flu vaccine, a lung cancer therapy and a nasal spray for an abnormal heart rhythm. Each product is already approved in the United States. Companies announcing positive CHMP opinions",
-      "context_en": "📰 Source: MRNA · Yahoo · English original",
-      "context_zh": "📰 来源: MRNA · Yahoo · 英文原文(未翻译)",
-      "source": "MRNA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=e71affd867bc7c6fde3d57a8d0dc7f901f5d849bb57322a9ca79a5d22bf47b94",
-      "sectors": [
-        "bio"
-      ]
-    },
-    {
-      "time": "12-11 12:20",
-      "title_en": "Why Crispr Therapeutics Is My Top Gene Therapy Pick For 2027",
-      "title_zh": "Why Crispr Therapeutics Is My Top Gene Therapy Pick For 2027",
-      "summary_en": "The bull case for Crispr Therapeutics AG: Casgevy's clinical data support multibillion-dollar potential, while treatment costs above $2 million.",
-      "summary_zh": "The bull case for Crispr Therapeutics AG: Casgevy's clinical data support multibillion-dollar potential, while treatment costs above $2 million.",
-      "context_en": "📰 Source: REGN · SeekingAlpha · English original",
-      "context_zh": "📰 来源: REGN · SeekingAlpha · 英文原文(未翻译)",
-      "source": "REGN · SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=ba46981c7f303358ac350af2eac70cd2e617ee30c0debcab3aca364c15aada96",
-      "sectors": [
-        "bio"
-      ]
-    },
-    {
-      "time": "12-11 08:11",
-      "title_en": "Correction: Regeneron Pharmaceuticals' Pasatru Recommended for EU Approval to Prevent Heterotopic Ossification",
-      "title_zh": "Correction: Regeneron Pharmaceuticals' Pasatru Recommended for EU Approval to Prevent Heterotopic Ossification",
-      "summary_en": "(Correction to specify the correct medical condition in the headline and fix the spelling of Regener",
-      "summary_zh": "(Correction to specify the correct medical condition in the headline and fix the spelling of Regener",
-      "context_en": "📰 Source: REGN · Yahoo · English original",
-      "context_zh": "📰 来源: REGN · Yahoo · 英文原文(未翻译)",
-      "source": "REGN · Yahoo",
-      "url": "https://finnhub.io/api/news?id=2057fec4754c4ba498aab84ca5d7905d9de55c32ef7432fe20d8dc70ff562f80",
-      "sectors": [
-        "bio"
-      ]
-    },
-    {
-      "time": "12-11 09:00",
-      "title_en": "CRISPR Therapeutics AG (CRSP) is Attracting Investor Attention: Here is What You Should Know",
-      "title_zh": "CRISPR Therapeutics AG (CRSP) is Attracting Investor Attention: Here is What You Should Know",
-      "summary_en": "CRISPR Therapeutics (CRSP) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-      "summary_zh": "CRISPR Therapeutics (CRSP) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-      "context_en": "📰 Source: CRSP · Yahoo · English original",
-      "context_zh": "📰 来源: CRSP · Yahoo · 英文原文(未翻译)",
-      "source": "CRSP · Yahoo",
-      "url": "https://finnhub.io/api/news?id=78af3f9f6179186e3c39c1e7907e55d586f1947d8d54b8929bf4b507c1a6d531",
-      "sectors": [
-        "bio"
-      ]
-    },
-    {
-      "time": "12-11 21:16",
-      "title_en": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
-      "title_zh": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
-      "summary_en": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil  Reuters",
-      "summary_zh": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-      "sectors": [
-        "energy"
-      ]
-    },
-    {
-      "time": "12-11 18:01",
-      "title_en": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-      "title_zh": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-      "summary_en": "Oil falls on US House vote to curb Iran war, Netanyahu departure  Reuters",
-      "summary_zh": "Oil falls on US House vote to curb Iran war, Netanyahu departure  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-      "sectors": [
-        "energy"
-      ]
-    },
-    {
-      "time": "12-11 17:43",
-      "title_en": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "title_zh": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "summary_en": "The agency first cleared Foundayo for weight management in April.",
-      "summary_zh": "The agency first cleared Foundayo for weight management in April.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "sectors": [
-        "bio"
-      ]
-    },
-    {
-      "time": "12-11 17:35",
-      "title_en": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
-      "title_zh": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
-      "summary_en": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port  Reuters",
-      "summary_zh": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
-      "sectors": [
-        "finance"
-      ]
-    },
-    {
-      "time": "12-11 15:50",
-      "title_en": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
-      "title_zh": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
-      "summary_en": "Iran announces second shutdown on Saturday to face gas shortages, flu spread  Reuters",
-      "summary_zh": "Iran announces second shutdown on Saturday to face gas shortages, flu spread  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
-      "sectors": [
-        "energy"
-      ]
-    },
-    {
-      "time": "12-11 14:52",
-      "title_en": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-      "title_zh": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-      "summary_en": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-      "summary_zh": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-      "sectors": [
-        "energy"
-      ]
-    },
-    {
-      "time": "12-11 12:23",
-      "title_en": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-      "title_zh": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-      "summary_en": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-      "summary_zh": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "time": "12-14 14:17",
+      "title_en": "Palantir Among Early Winners From Congress' Stop-Gap Funding Bill",
+      "title_zh": "Palantir Among Early Winners From Congress' Stop-Gap Funding Bill",
+      "summary_en": "President Trump, Congress pass stopgap funding bill. Palantir, Lockheed Martin lead key programs. Iran war powers, Golden Dome funding were excluded.",
+      "summary_zh": "President Trump, Congress pass stopgap funding bill. Palantir, Lockheed Martin lead key programs. Iran war powers, Golden Dome funding were excluded.",
+      "context_en": "📰 Source: PLTR · Yahoo · English original",
+      "context_zh": "📰 来源: PLTR · Yahoo · 英文原文(未翻译)",
+      "source": "PLTR · Yahoo",
+      "url": "https://finnhub.io/api/news?id=ed1b0135d6cc157b275484e26117cb35533a9d0740e7b692c188b39ecaf56f7a",
       "sectors": [
         "ai"
       ]
     },
     {
-      "time": "12-11 12:23",
-      "title_en": "US stocks bounce back as oil prices tumble - Reuters",
-      "title_zh": "US stocks bounce back as oil prices tumble - Reuters",
-      "summary_en": "US stocks bounce back as oil prices tumble  Reuters",
-      "summary_zh": "US stocks bounce back as oil prices tumble  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+      "time": "12-14 14:15",
+      "title_en": "Three AI Stocks And This Aircraft Parts Maker Get Bullish Analyst Vote",
+      "title_zh": "Three AI Stocks And This Aircraft Parts Maker Get Bullish Analyst Vote",
+      "summary_en": "Three AI stocks, Palantir, Arista Networks and Monolithic Power Systems are near buy points with analysts seeing profits rising in 2026 and 2027.",
+      "summary_zh": "Three AI stocks, Palantir, Arista Networks and Monolithic Power Systems are near buy points with analysts seeing profits rising in 2026 and 2027.",
+      "context_en": "📰 Source: PLTR · Yahoo · English original",
+      "context_zh": "📰 来源: PLTR · Yahoo · 英文原文(未翻译)",
+      "source": "PLTR · Yahoo",
+      "url": "https://finnhub.io/api/news?id=404e4506c5fd99e7c8e55be880ee7660e8f0df21cac2c2483a40d6c8384fa911",
+      "sectors": [
+        "ai",
+        "comm"
+      ]
+    },
+    {
+      "time": "12-14 21:46",
+      "title_en": "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
+      "title_zh": "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
+      "summary_en": "Picture someone breaking into your house and taking a safe. They can’t get into it at the time, so they hide it until they have the means to open it. Essentially, this is what is happening now with cyberattacks. Adversaries, including some nations, are stealing encrypted information with the goal of decrypting it in the […]",
+      "summary_zh": "Picture someone breaking into your house and taking a safe. They can’t get into it at the time, so they hide it until they have the means to open it. Essentially, this is what is happening now with cyberattacks. Adversaries, including some nations, are stealing encrypted information with the goal of decrypting it in the […]",
+      "context_en": "📰 Source: MSFT · Yahoo · English original",
+      "context_zh": "📰 来源: MSFT · Yahoo · 英文原文(未翻译)",
+      "source": "MSFT · Yahoo",
+      "url": "https://finnhub.io/api/news?id=258011bcf56584bdc3604891365f8b484c7909504b445ba89f77e0179e6c63f7",
+      "sectors": [
+        "tech"
+      ]
+    },
+    {
+      "time": "12-14 21:33",
+      "title_en": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+      "title_zh": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+      "summary_en": "A monthly income fund never missed a payment in over a decade, and the checks more than repaid the original stake. So why does the final tally tell a more complicated story about what a retiree really keeps?",
+      "summary_zh": "A monthly income fund never missed a payment in over a decade, and the checks more than repaid the original stake. So why does the final tally tell a more complicated story about what a retiree really keeps?",
+      "context_en": "📰 Source: MSFT · Yahoo · English original",
+      "context_zh": "📰 来源: MSFT · Yahoo · 英文原文(未翻译)",
+      "source": "MSFT · Yahoo",
+      "url": "https://finnhub.io/api/news?id=7f017209c6b6d676db0d81ba6d934cfc7ac52d4c65f4e55b1396bd0bc4047beb",
+      "sectors": [
+        "tech"
+      ]
+    },
+    {
+      "time": "12-14 18:44",
+      "title_en": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+      "title_zh": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+      "summary_en": "In a post on Substack, the investor highlighted what he called the “Big Bad China myth.”",
+      "summary_zh": "In a post on Substack, the investor highlighted what he called the “Big Bad China myth.”",
+      "context_en": "📰 Source: AAPL · Yahoo · English original",
+      "context_zh": "📰 来源: AAPL · Yahoo · 英文原文(未翻译)",
+      "source": "AAPL · Yahoo",
+      "url": "https://finnhub.io/api/news?id=14a909bbea9168cb788d2672de05c3f98e812681fb550f6529d800a50f053c1f",
+      "sectors": [
+        "ai",
+        "tech"
+      ]
+    },
+    {
+      "time": "12-14 21:06",
+      "title_en": "Taiwan's TSMC reaches record 74% global foundry market share",
+      "title_zh": "Taiwan's TSMC reaches record 74% global foundry market share",
+      "summary_en": "Taiwan Semiconductor Manufacturing Co (TSMC) (TWSE: 2330, NYSE: TSM) took a record 74% of the global foundry market in the third quarter, up from 72. 5% in the second, Taipei Times reported on December 14, citing market researcher TrendForce.",
+      "summary_zh": "Taiwan Semiconductor Manufacturing Co (TSMC) (TWSE: 2330, NYSE: TSM) took a record 74% of the global foundry market in the third quarter, up from 72. 5% in the second, Taipei Times reported on December 14, citing market researcher TrendForce.",
+      "context_en": "📰 Source: TSM · Yahoo · English original",
+      "context_zh": "📰 来源: TSM · Yahoo · 英文原文(未翻译)",
+      "source": "TSM · Yahoo",
+      "url": "https://finnhub.io/api/news?id=b3399172bf5f2def331e0dc574a0a03481bdd7d63d551961478d6f3f034a9dee",
+      "sectors": [
+        "industry",
+        "tech"
+      ]
+    },
+    {
+      "time": "12-14 18:05",
+      "title_en": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
+      "title_zh": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
+      "summary_en": "TSMC and ASML are two of the most important companies in the semiconductor space.",
+      "summary_zh": "TSMC and ASML are two of the most important companies in the semiconductor space.",
+      "context_en": "📰 Source: TSM · Yahoo · English original",
+      "context_zh": "📰 来源: TSM · Yahoo · 英文原文(未翻译)",
+      "source": "TSM · Yahoo",
+      "url": "https://finnhub.io/api/news?id=a26327c115dfcd82ee1ff8a11df426d509089467325e42e4216054f23ff60879",
+      "sectors": [
+        "ai",
+        "industry",
+        "space",
+        "tech"
+      ]
+    },
+    {
+      "time": "12-14 21:06",
+      "title_en": "Market Chatter: Nscale Explored Reverse Merger With Ionic Digital for Stock Listing, Cash; Talks Ended Without Deal",
+      "title_zh": "Market Chatter: Nscale Explored Reverse Merger With Ionic Digital for Stock Listing, Cash; Talks Ended Without Deal",
+      "summary_en": "Nscale, the British AI cloud company, explored a merger with data-center partner Ionic Digital (IOND",
+      "summary_zh": "Nscale, the British AI cloud company, explored a merger with data-center partner Ionic Digital (IOND",
+      "context_en": "📰 Source: AVGO · Yahoo · English original",
+      "context_zh": "📰 来源: AVGO · Yahoo · 英文原文(未翻译)",
+      "source": "AVGO · Yahoo",
+      "url": "https://finnhub.io/api/news?id=9dffd0f2a1390f50e51ccfe62b5bf6819a4ff69ddbaa1d47334bfc3c73fbe16e",
+      "sectors": [
+        "ai",
+        "tech"
+      ]
+    },
+    {
+      "time": "12-14 15:24",
+      "title_en": "Cisco Systems, Inc. (CSCO) Presents at Cisco Campus Networking Tech Talk Transcript",
+      "title_zh": "Cisco Systems, Inc. (CSCO) Presents at Cisco Campus Networking Tech Talk Transcript",
+      "summary_en": "Cisco Systems, Inc. (CSCO) Cisco Campus Networking Tech Talk December 14, 2026 11:30 AM ESTCompany ParticipantsAhmed Sami Badri - Senior VP of Investor...",
+      "summary_zh": "Cisco Systems, Inc. (CSCO) Cisco Campus Networking Tech Talk December 14, 2026 11:30 AM ESTCompany ParticipantsAhmed Sami Badri - Senior VP of Investor...",
+      "context_en": "📰 Source: CSCO · SeekingAlpha · English original",
+      "context_zh": "📰 来源: CSCO · SeekingAlpha · 英文原文(未翻译)",
+      "source": "CSCO · SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=46093b06e4c36e4dd6084b3f54797e5e036d322068972c426515acb20fc5dcf7",
+      "sectors": [
+        "comm"
+      ]
+    },
+    {
+      "time": "12-14 21:00",
+      "title_en": "LG ELECTRONICS, T-MOBILE VALIDATE SOFTWARE-DEFINED SMART TELEMATICS IN WORLD'S FIRST DRIVING TEST",
+      "title_zh": "LG ELECTRONICS, T-MOBILE VALIDATE SOFTWARE-DEFINED SMART TELEMATICS IN WORLD'S FIRST DRIVING TEST",
+      "summary_en": "LG Electronics (LG) has completed the world's first real-world driving validation of an automotive smart telematics solution powered by software-defined antenna (SDA) technology, in tests conducted with T-Mobile US, Inc. (T-Mobile), an American wireless network operator, on its commercial 5G Standalone (SA) network. Building on LG's decades of mobile radio-frequency (RF) and antenna expertise, LG smart telematics powered by SDA is designed to keep AI-defined vehicles (AIDVs) always connected as",
+      "summary_zh": "LG Electronics (LG) has completed the world's first real-world driving validation of an automotive smart telematics solution powered by software-defined antenna (SDA) technology, in tests conducted with T-Mobile US, Inc. (T-Mobile), an American wireless network operator, on its commercial 5G Standalone (SA) network. Building on LG's decades of mobile radio-frequency (RF) and antenna expertise, LG smart telematics powered by SDA is designed to keep AI-defined vehicles (AIDVs) always connected as",
+      "context_en": "📰 Source: TMUS · Yahoo · English original",
+      "context_zh": "📰 来源: TMUS · Yahoo · 英文原文(未翻译)",
+      "source": "TMUS · Yahoo",
+      "url": "https://finnhub.io/api/news?id=1f8147ff1e6498c0aa5c9940091965abb101827cac5492ac1376f113e2215294",
+      "sectors": [
+        "comm",
+        "industry",
+        "tech"
+      ]
+    },
+    {
+      "time": "12-14 14:39",
+      "title_en": "How to Play Serve Robotics Stock on News of a T-Mobile 5G Partnership",
+      "title_zh": "How to Play Serve Robotics Stock on News of a T-Mobile 5G Partnership",
+      "summary_en": "Serve Robotics announced a major partnership with T-Mobile. Here’s what the deal really means for SERV stock.",
+      "summary_zh": "Serve Robotics announced a major partnership with T-Mobile. Here’s what the deal really means for SERV stock.",
+      "context_en": "📰 Source: TMUS · Yahoo · English original",
+      "context_zh": "📰 来源: TMUS · Yahoo · 英文原文(未翻译)",
+      "source": "TMUS · Yahoo",
+      "url": "https://finnhub.io/api/news?id=6f29de872a0e65de3fc38ddfc3ad38f9c684aa440e0fb5b87e1b973ec9e4a8a5",
+      "sectors": [
+        "comm"
+      ]
+    },
+    {
+      "time": "12-14 09:10",
+      "title_en": "Ericsson appoints Sean Cryan Head of Market Area EMEA",
+      "title_zh": "Ericsson appoints Sean Cryan Head of Market Area EMEA",
+      "summary_en": "Ericsson (NASDAQ: ERIC) today announces the appointment of Sean Cryan as its new Head of Market Area Europe, Middle East and Africa (EMEA) and Senior Vice President. Cryan who is currently Head of Customer Unit Latin America North and Caribbean in Market Area Americas, will succeed Patrick Johansson who was previously appointed Head of Market Area Asia-Pacific (APAC) as of January 1, 2027. Cryan will take up his new position on January 1, 2027, and be based in Sweden.",
+      "summary_zh": "Ericsson (NASDAQ: ERIC) today announces the appointment of Sean Cryan as its new Head of Market Area Europe, Middle East and Africa (EMEA) and Senior Vice President. Cryan who is currently Head of Customer Unit Latin America North and Caribbean in Market Area Americas, will succeed Patrick Johansson who was previously appointed Head of Market Area Asia-Pacific (APAC) as of January 1, 2027. Cryan will take up his new position on January 1, 2027, and be based in Sweden.",
+      "context_en": "📰 Source: ERIC · Yahoo · English original",
+      "context_zh": "📰 来源: ERIC · Yahoo · 英文原文(未翻译)",
+      "source": "ERIC · Yahoo",
+      "url": "https://finnhub.io/api/news?id=3f7f0e547f7c2c60177f3f73594b7f6504790735c2c8164ebc09f400b5cced1c",
+      "sectors": [
+        "comm"
+      ]
+    },
+    {
+      "time": "12-14 03:57",
+      "title_en": "Share buybacks in Ericsson during the period December 7 - December 11, 2026",
+      "title_zh": "Share buybacks in Ericsson during the period December 7 - December 11, 2026",
+      "summary_en": "During the period December 7 - December 11, 2026, Telefonaktiebolaget LM Ericsson(publ) (\"Ericsson\") (LEI code 549300W9JLPW15XIFM52) repurchased own Class B shares (ISIN: SE0000108656) as follows:",
+      "summary_zh": "During the period December 7 - December 11, 2026, Telefonaktiebolaget LM Ericsson(publ) (\"Ericsson\") (LEI code 549300W9JLPW15XIFM52) repurchased own Class B shares (ISIN: SE0000108656) as follows:",
+      "context_en": "📰 Source: ERIC · Yahoo · English original",
+      "context_zh": "📰 来源: ERIC · Yahoo · 英文原文(未翻译)",
+      "source": "ERIC · Yahoo",
+      "url": "https://finnhub.io/api/news?id=3989e9b1e12735dba654999befbf8a249816bee5ba85f78803859da965d07e53",
+      "sectors": [
+        "comm"
+      ]
+    },
+    {
+      "time": "12-14 06:31",
+      "title_en": "Is First Solar Stock Underperforming the Dow?",
+      "title_zh": "Is First Solar Stock Underperforming the Dow?",
+      "summary_en": "First Solar has trailed the Dow Jones Industrial Average over the past year, and analysts are fairly bullish on its future prospects.",
+      "summary_zh": "First Solar has trailed the Dow Jones Industrial Average over the past year, and analysts are fairly bullish on its future prospects.",
+      "context_en": "📰 Source: FSLR · Yahoo · English original",
+      "context_zh": "📰 来源: FSLR · Yahoo · 英文原文(未翻译)",
+      "source": "FSLR · Yahoo",
+      "url": "https://finnhub.io/api/news?id=80b53d7f330177ebef6a3a1bf4ad4d25bd6273250eefc89feca3f1d77a2eb631",
+      "sectors": [
+        "energy",
+        "industry"
+      ]
+    },
+    {
+      "time": "12-14 06:03",
+      "title_en": "First Solar's World-Class Entry Point Has Arrived (Rating Upgrade)",
+      "title_zh": "First Solar's World-Class Entry Point Has Arrived (Rating Upgrade)",
+      "summary_en": "The bull case for First Solar: $13.5 billion backlog supports solar and data-center demand; 45X credits underpin 85% of projected 2026 gross profit.",
+      "summary_zh": "The bull case for First Solar: $13.5 billion backlog supports solar and data-center demand; 45X credits underpin 85% of projected 2026 gross profit.",
+      "context_en": "📰 Source: FSLR · SeekingAlpha · English original",
+      "context_zh": "📰 来源: FSLR · SeekingAlpha · 英文原文(未翻译)",
+      "source": "FSLR · SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=2ece7f86a8fbb359b4cc276bad03522926e9977b0bab5e1261e6e5b1fe4c3283",
       "sectors": [
         "energy"
       ]
     },
     {
-      "time": "12-11 10:36",
-      "title_en": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters",
-      "title_zh": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters",
-      "summary_en": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes  Reuters",
-      "summary_zh": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+      "time": "12-14 09:00",
+      "title_en": "Enphase Energy Begins Shipping IQ System Controller 4 in the United States, Bringing Whole-Home Backup and Generator Integration to More Homes",
+      "title_zh": "Enphase Energy Begins Shipping IQ System Controller 4 in the United States, Bringing Whole-Home Backup and Generator Integration to More Homes",
+      "summary_en": "FREMONT, Calif., Dec. 14, 2026 (GLOBE NEWSWIRE) -- Enphase Energy, Inc. (NASDAQ: ENPH), a global energy technology company, today announced first shipments of the IQ® System Controller 4 in the United States. The newest part of the 4th-generation Enphase® Energy System, IQ System Controller 4 gives installers a simple path to whole-home backup where utilities have not yet approved the IQ® Meter Collar, and it lets homeowners bring a standby generator into their Enphase system. IQ System Controll",
+      "summary_zh": "FREMONT, Calif., Dec. 14, 2026 (GLOBE NEWSWIRE) -- Enphase Energy, Inc. (NASDAQ: ENPH), a global energy technology company, today announced first shipments of the IQ® System Controller 4 in the United States. The newest part of the 4th-generation Enphase® Energy System, IQ System Controller 4 gives installers a simple path to whole-home backup where utilities have not yet approved the IQ® Meter Collar, and it lets homeowners bring a standby generator into their Enphase system. IQ System Controll",
+      "context_en": "📰 Source: ENPH · Yahoo · English original",
+      "context_zh": "📰 来源: ENPH · Yahoo · 英文原文(未翻译)",
+      "source": "ENPH · Yahoo",
+      "url": "https://finnhub.io/api/news?id=5de2abfe3a9da1b38a05f2b7570cfad7abf477006a62912daf08a472ba9f7b7a",
+      "sectors": [
+        "bio",
+        "energy"
+      ]
+    },
+    {
+      "time": "12-12 09:52",
+      "title_en": "Commerce Is Probing Battery Imports. Fluence, Enphase and Tesla Stock Are in the Line of Fire",
+      "title_zh": "Commerce Is Probing Battery Imports. Fluence, Enphase and Tesla Stock Are in the Line of Fire",
+      "summary_en": "A secret federal probe started weeks before anyone knew, and Chinese battery dominance sits at its center. Which storage player has the thinnest cushion if tariffs land, and who could actually come out ahead?",
+      "summary_zh": "A secret federal probe started weeks before anyone knew, and Chinese battery dominance sits at its center. Which storage player has the thinnest cushion if tariffs land, and who could actually come out ahead?",
+      "context_en": "📰 Source: ENPH · Yahoo · English original",
+      "context_zh": "📰 来源: ENPH · Yahoo · 英文原文(未翻译)",
+      "source": "ENPH · Yahoo",
+      "url": "https://finnhub.io/api/news?id=1bd66d68194a722b9ca086dc0531d6eee96a360e90a6f9adfdd3288eec524408",
       "sectors": [
         "energy"
       ]
     },
     {
-      "time": "12-11 18:09",
-      "title_en": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-      "title_zh": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-      "summary_en": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza  Reuters",
-      "summary_zh": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza  Reuters",
+      "time": "12-14 21:20",
+      "title_en": "Is ExxonMobil’s (XOM) 2030 Plan Reason Enough to Hold It for 5 Years?",
+      "title_zh": "Is ExxonMobil’s (XOM) 2030 Plan Reason Enough to Hold It for 5 Years?",
+      "summary_en": "ExxonMobil Holdings Corporation (NYSE:XOM) earned the seventh spot on our list of the 10 Best Blue Chip Stocks to Buy for Next 5 Years. Five years is long enough for a good business to grow through a full economic cycle, and short enough that the price you pay still matters. Over that stretch, the stock […]",
+      "summary_zh": "ExxonMobil Holdings Corporation (NYSE:XOM) earned the seventh spot on our list of the 10 Best Blue Chip Stocks to Buy for Next 5 Years. Five years is long enough for a good business to grow through a full economic cycle, and short enough that the price you pay still matters. Over that stretch, the stock […]",
+      "context_en": "📰 Source: XOM · Yahoo · English original",
+      "context_zh": "📰 来源: XOM · Yahoo · 英文原文(未翻译)",
+      "source": "XOM · Yahoo",
+      "url": "https://finnhub.io/api/news?id=b55bcbd50d11c288a1427057d174b3f0f728d08d8dd11f58a1c4966b9becc408",
+      "sectors": [
+        "energy",
+        "tech"
+      ]
+    },
+    {
+      "time": "12-14 14:12",
+      "title_en": "3 ETFs That Hold ExxonMobil In Very Different Ways",
+      "title_zh": "3 ETFs That Hold ExxonMobil In Very Different Ways",
+      "summary_en": "You might like ExxonMobil Holdings for its global reach and income potential, but owning the stock directly means living with its specific business risks alone. Simply Wall St reports that earnings are forecast to decline by an average of 2.5% per year over the next 3 years. Holding the company inside a wider fund can spread how much that risk affects your portfolio, while also limiting how much ExxonMobil can contribute when conditions are favorable. Recent news matters here. ExxonMobil...",
+      "summary_zh": "You might like ExxonMobil Holdings for its global reach and income potential, but owning the stock directly means living with its specific business risks alone. Simply Wall St reports that earnings are forecast to decline by an average of 2.5% per year over the next 3 years. Holding the company inside a wider fund can spread how much that risk affects your portfolio, while also limiting how much ExxonMobil can contribute when conditions are favorable. Recent news matters here. ExxonMobil...",
+      "context_en": "📰 Source: XOM · Yahoo · English original",
+      "context_zh": "📰 来源: XOM · Yahoo · 英文原文(未翻译)",
+      "source": "XOM · Yahoo",
+      "url": "https://finnhub.io/api/news?id=4172027b7724d0510a66dffeb36b5accdd68ecc15fae8acd5812670183ff84c9",
+      "sectors": [
+        "energy"
+      ]
+    },
+    {
+      "time": "12-14 17:05",
+      "title_en": "AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027?",
+      "title_zh": "AST SpaceMobile vs. Rocket Lab: Which Space Stock Is a Better Buy for 2027?",
+      "summary_en": "Two space giants, two very different bets: one aims to beat cellular dead zones from orbit, the other already launches rockets for government and commercial customers.",
+      "summary_zh": "Two space giants, two very different bets: one aims to beat cellular dead zones from orbit, the other already launches rockets for government and commercial customers.",
+      "context_en": "📰 Source: RKLB · Yahoo · English original",
+      "context_zh": "📰 来源: RKLB · Yahoo · 英文原文(未翻译)",
+      "source": "RKLB · Yahoo",
+      "url": "https://finnhub.io/api/news?id=d75ec8ef1ce50da0d98dc168b0b304d9f26ef2f59ca9da8efdcbc73510dea0ce",
+      "sectors": [
+        "space"
+      ]
+    },
+    {
+      "time": "12-14 14:53",
+      "title_en": "Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up?",
+      "title_zh": "Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up?",
+      "summary_en": "Key TakeawaysIntuitive Machines stock is down 29% in the past month despite record third-quarter revenue of $269 million, positive free cash flow and a $1. 9 billion backlog.",
+      "summary_zh": "Key TakeawaysIntuitive Machines stock is down 29% in the past month despite record third-quarter revenue of $269 million, positive free cash flow and a $1. 9 billion backlog.",
+      "context_en": "📰 Source: RKLB · Yahoo · English original",
+      "context_zh": "📰 来源: RKLB · Yahoo · 英文原文(未翻译)",
+      "source": "RKLB · Yahoo",
+      "url": "https://finnhub.io/api/news?id=8bb63e431ed818a49563d692e2ed5e987a3ae8a7651a72b744d4db1e0d894ff7",
+      "sectors": [
+        "space"
+      ]
+    },
+    {
+      "time": "12-14 20:06",
+      "title_en": "SpaceX Has Cooled Off Since Its June Peak: Why Goldman Sachs Sees 67% Upside",
+      "title_zh": "SpaceX Has Cooled Off Since Its June Peak: Why Goldman Sachs Sees 67% Upside",
+      "summary_en": "Key TakeawaysGoldman Sachs reiterated its Buy rating and $245 price target on SpaceX on Dec. 14, 67% above that day’s close.",
+      "summary_zh": "Key TakeawaysGoldman Sachs reiterated its Buy rating and $245 price target on SpaceX on Dec. 14, 67% above that day’s close.",
+      "context_en": "📰 Source: ASTS · Yahoo · English original",
+      "context_zh": "📰 来源: ASTS · Yahoo · 英文原文(未翻译)",
+      "source": "ASTS · Yahoo",
+      "url": "https://finnhub.io/api/news?id=7e4b45159386cb1061606dd3e8f72857627cfec550561371472c1c151625bc9e",
+      "sectors": [
+        "space"
+      ]
+    },
+    {
+      "time": "12-14 18:54",
+      "title_en": "Firefly Aerospace vs. Intuitive Machines: Which Space Infrastructure Stock Is a Better Buy for 2027?",
+      "title_zh": "Firefly Aerospace vs. Intuitive Machines: Which Space Infrastructure Stock Is a Better Buy for 2027?",
+      "summary_en": "Firefly's $1.3 billion AST SpaceMobile deal stands in contrast to Intuitive Machines' 220% revenue growth, two very different paths through the emerging space economy.",
+      "summary_zh": "Firefly's $1.3 billion AST SpaceMobile deal stands in contrast to Intuitive Machines' 220% revenue growth, two very different paths through the emerging space economy.",
+      "context_en": "📰 Source: ASTS · Yahoo · English original",
+      "context_zh": "📰 来源: ASTS · Yahoo · 英文原文(未翻译)",
+      "source": "ASTS · Yahoo",
+      "url": "https://finnhub.io/api/news?id=b18fc9d2b891427209f19aff975c9306de21119178f21933e349658cc07d2744",
+      "sectors": [
+        "space"
+      ]
+    },
+    {
+      "time": "12-14 16:35",
+      "title_en": "GE Aerospace vs. Lockheed Martin: Which Defense Stock Is a Better Buy for 2027?",
+      "title_zh": "GE Aerospace vs. Lockheed Martin: Which Defense Stock Is a Better Buy for 2027?",
+      "summary_en": "Lockheed Martin brings in the larger revenue base, while GE Aerospace earns the higher net margin, and their demand drivers couldn't be more different.",
+      "summary_zh": "Lockheed Martin brings in the larger revenue base, while GE Aerospace earns the higher net margin, and their demand drivers couldn't be more different.",
+      "context_en": "📰 Source: LMT · Yahoo · English original",
+      "context_zh": "📰 来源: LMT · Yahoo · 英文原文(未翻译)",
+      "source": "LMT · Yahoo",
+      "url": "https://finnhub.io/api/news?id=f5265ad5842203174b213289ff97e7a985bdde0c111652dd2e2da9657241b01e",
+      "sectors": [
+        "space"
+      ]
+    },
+    {
+      "time": "12-14 19:30",
+      "title_en": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
+      "title_zh": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
+      "summary_en": "Can NXP Semiconductors finish among the S&P 500's top 10% performers in 2027? Surging earnings, expanding margins, and a bargain forward valuation point to a long-overdue re-rating.",
+      "summary_zh": "Can NXP Semiconductors finish among the S&P 500's top 10% performers in 2027? Surging earnings, expanding margins, and a bargain forward valuation point to a long-overdue re-rating.",
+      "context_en": "📰 Source: MRNA · Yahoo · English original",
+      "context_zh": "📰 来源: MRNA · Yahoo · 英文原文(未翻译)",
+      "source": "MRNA · Yahoo",
+      "url": "https://finnhub.io/api/news?id=f5c271edc222f5c52e7012519830fee27ea814920cc4352b73bd661399470b68",
+      "sectors": [
+        "bio",
+        "tech"
+      ]
+    },
+    {
+      "time": "12-14 12:19",
+      "title_en": "MRNA's Flu Jab Gets CHMP Nod, Updates Data on Multiple Myeloma Therapy",
+      "title_zh": "MRNA's Flu Jab Gets CHMP Nod, Updates Data on Multiple Myeloma Therapy",
+      "summary_en": "Moderna's flu vaccine wins a favorable EU committee opinion as early data for its multiple myeloma therapy show promise.",
+      "summary_zh": "Moderna's flu vaccine wins a favorable EU committee opinion as early data for its multiple myeloma therapy show promise.",
+      "context_en": "📰 Source: MRNA · Yahoo · English original",
+      "context_zh": "📰 来源: MRNA · Yahoo · 英文原文(未翻译)",
+      "source": "MRNA · Yahoo",
+      "url": "https://finnhub.io/api/news?id=7b9b53687a57e6b252a036ae550e245fe841de250d48d7184cccdabe9c3d5b4d",
+      "sectors": [
+        "bio"
+      ]
+    },
+    {
+      "time": "12-14 12:30",
+      "title_en": "Ordspono® (odronextamab) Demonstrates High Rates of Deep and Durable Responses in Patients with Relapsed/Refractory Marginal Zone Lymphoma (R/R MZL) in Potentially Pivotal Clinical Trial",
+      "title_zh": "Ordspono® (odronextamab) Demonstrates High Rates of Deep and Durable Responses in Patients with Relapsed/Refractory Marginal Zone Lymphoma (R/R MZL) in Potentially Pivotal Clinical Trial",
+      "summary_en": "Approximately three-fourths of patients achieved a response, and approximately two-thirds of patients achieved a complete response, in the primary analysis of the Phase 2 ELM-2 trial presented at ASH High response rates were consistently observed across MZL subtypes and in difficult-to-treat patient subgroups Regulatory applications planned in the U.S. and other countries; Ordspono is the only bispecific antibody being evaluated for R/R MZL treatment in a potentially pivotal clinical trial TARRY",
+      "summary_zh": "Approximately three-fourths of patients achieved a response, and approximately two-thirds of patients achieved a complete response, in the primary analysis of the Phase 2 ELM-2 trial presented at ASH High response rates were consistently observed across MZL subtypes and in difficult-to-treat patient subgroups Regulatory applications planned in the U.S. and other countries; Ordspono is the only bispecific antibody being evaluated for R/R MZL treatment in a potentially pivotal clinical trial TARRY",
+      "context_en": "📰 Source: REGN · Yahoo · English original",
+      "context_zh": "📰 来源: REGN · Yahoo · 英文原文(未翻译)",
+      "source": "REGN · Yahoo",
+      "url": "https://finnhub.io/api/news?id=0a99ff759f86fd13bb268a6f3a4868884bca1ce4c20d045c6ee2ba156e749e63",
+      "sectors": [
+        "bio"
+      ]
+    },
+    {
+      "time": "12-14 11:01",
+      "title_en": "REGN's Pasatru Secures Positive CHMP Opinion for Rare Bone Disorder",
+      "title_zh": "REGN's Pasatru Secures Positive CHMP Opinion for Rare Bone Disorder",
+      "summary_en": "REGN moves closer to European approval for Pasatru as strong FOP study results support its rare disease expansion.",
+      "summary_zh": "REGN moves closer to European approval for Pasatru as strong FOP study results support its rare disease expansion.",
+      "context_en": "📰 Source: REGN · Yahoo · English original",
+      "context_zh": "📰 来源: REGN · Yahoo · 英文原文(未翻译)",
+      "source": "REGN · Yahoo",
+      "url": "https://finnhub.io/api/news?id=df387480f324b737043717d8f7010402aaff7976bb1b7df69c85aab2255ceb6b",
+      "sectors": [
+        "bio"
+      ]
+    },
+    {
+      "time": "12-14 21:57",
+      "title_en": "CRISPR Therapeutics (CRSP) is Suddenly Under Pressure. What Sent Investors Running?",
+      "title_zh": "CRISPR Therapeutics (CRSP) is Suddenly Under Pressure. What Sent Investors Running?",
+      "summary_en": "CRISPR Therapeutics AG (NASDAQ:CRSP) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. CRISPR Therapeutics dropped its share price by 8.26 percent on Monday to close at $39.43 amid broader market pessimism dampened by lingering AI concerns and reports that the technology assisted in the hacking of more than 80 […]",
+      "summary_zh": "CRISPR Therapeutics AG (NASDAQ:CRSP) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. CRISPR Therapeutics dropped its share price by 8.26 percent on Monday to close at $39.43 amid broader market pessimism dampened by lingering AI concerns and reports that the technology assisted in the hacking of more than 80 […]",
+      "context_en": "📰 Source: CRSP · Yahoo · English original",
+      "context_zh": "📰 来源: CRSP · Yahoo · 英文原文(未翻译)",
+      "source": "CRSP · Yahoo",
+      "url": "https://finnhub.io/api/news?id=3dfe13b1271ab774d0e622921537db3fec88287c509cc10e3761d26d7c6754e7",
+      "sectors": [
+        "ai",
+        "bio"
+      ]
+    },
+    {
+      "time": "12-14 21:49",
+      "title_en": "Intellia Therapeutics (NTLA) 1. Takes a Beating. What Spooked Investors?",
+      "title_zh": "Intellia Therapeutics (NTLA) 1. Takes a Beating. What Spooked Investors?",
+      "summary_en": "Intellia Therapeutics (NASDAQ:NTLA) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. Intellia Therapeutics (NASDAQ:NTLA) dropped its share price by 7.74 percent on Monday to close at $9.18 apiece, as investors disposed of positions amid broader market pessimism and the lack of fresh catalysts to boost buying appetite. The stock […]",
+      "summary_zh": "Intellia Therapeutics (NASDAQ:NTLA) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. Intellia Therapeutics (NASDAQ:NTLA) dropped its share price by 7.74 percent on Monday to close at $9.18 apiece, as investors disposed of positions amid broader market pessimism and the lack of fresh catalysts to boost buying appetite. The stock […]",
+      "context_en": "📰 Source: CRSP · Yahoo · English original",
+      "context_zh": "📰 来源: CRSP · Yahoo · 英文原文(未翻译)",
+      "source": "CRSP · Yahoo",
+      "url": "https://finnhub.io/api/news?id=5932a4a69a999d5fc52a1e5d574e4b27ce127b95c8feb328de78def9048c2b41",
+      "sectors": [
+        "bio"
+      ]
+    },
+    {
+      "time": "12-14 17:26",
+      "title_en": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) - Reuters",
+      "title_zh": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated) - Reuters",
+      "summary_en": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated)  Reuters",
+      "summary_zh": "PODCAST: Israel October 7 inquiry, G20, AI hacks hit US agencies (Updated)  Reuters",
       "context_en": "📰 Source: Finnhub / Reuters · English original",
       "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
       "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
-      "sectors": []
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdDF6WHlWbkRjWU9jWXFBMngwckdjeXNQUUFISGhSLXBrNnJaTHRFLURtS1ZfQWFxc0sxSjNlaVpISkZDSXFVSzEyY3FwUXhldmtacl96Wm96VzhyS0VxNi14MEZxVWViNHl2Z3B6WURiTVFHWUM1YVhzU2h3YUE4N2FDRFctT3ZKcFQwX2RZR3A1clR4OFVhVlNpV1JlTjEwS0RoSA?oc=5",
+      "sectors": [
+        "ai"
+      ]
     },
     {
-      "time": "12-11 15:23",
-      "title_en": "Meta soars in a tough week for the market. What's going right there",
-      "title_zh": "Meta soars in a tough week for the market. What's going right there",
+      "time": "12-14 17:13",
+      "title_en": "Should you skip your employer's 401(k)? Here's what financial planners say",
+      "title_zh": "Should you skip your employer's 401(k)? Here's what financial planners say",
+      "summary_en": "The recent Principal outage may have some savers questioning their 401(k) plan administrator. Money pros say it's probably still worth contributing.",
+      "summary_zh": "The recent Principal outage may have some savers questioning their 401(k) plan administrator. Money pros say it's probably still worth contributing.",
+      "context_en": "📰 Source: Finnhub / CNBC · English original",
+      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
+      "source": "Finnhub / CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html",
+      "sectors": [
+        "finance"
+      ]
+    },
+    {
+      "time": "12-14 16:29",
+      "title_en": "Oil steady, near 4-month lows on forecasts of oil surplus - Reuters",
+      "title_zh": "Oil steady, near 4-month lows on forecasts of oil surplus - Reuters",
+      "summary_en": "Oil steady, near 4-month lows on forecasts of oil surplus  Reuters",
+      "summary_zh": "Oil steady, near 4-month lows on forecasts of oil surplus  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+      "sectors": [
+        "energy"
+      ]
+    },
+    {
+      "time": "12-14 16:12",
+      "title_en": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+      "title_zh": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
       "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "summary_zh": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
-      "sectors": []
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+      "sectors": [
+        "ai"
+      ]
     },
     {
-      "time": "12-11 14:40",
-      "title_en": "One photo from every week of 2026 - Reuters",
-      "title_zh": "One photo from every week of 2026 - Reuters",
-      "summary_en": "One photo from every week of 2026  Reuters",
-      "summary_zh": "One photo from every week of 2026  Reuters",
+      "time": "12-14 15:33",
+      "title_en": "Trump says US working on deal to send oil to China - Reuters",
+      "title_zh": "Trump says US working on deal to send oil to China - Reuters",
+      "summary_en": "Trump says US working on deal to send oil to China  Reuters",
+      "summary_zh": "Trump says US working on deal to send oil to China  Reuters",
       "context_en": "📰 Source: Finnhub / Reuters · English original",
       "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
       "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53Z2YzVTVXWUJKRGpSMndQTHdoTFF5R0RhX2FfMWlEaHNtYWxoQ1lxWVJZZWk2WVVfWFFkVXBqc0ZuWWRwSFM0N1JDdGRVSzdTRUotSmp5ZjNSZ01RYzh1RkFzOE5FWmN3S2E4blZqd1NQRU9mSF9jbnF3?oc=5",
-      "sectors": []
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5",
+      "sectors": [
+        "energy"
+      ]
     },
     {
-      "time": "12-11 13:41",
-      "title_en": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
-      "title_zh": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
-      "summary_en": "US Senate poised to pass spending bill to avert government shutdown  Reuters",
-      "summary_zh": "US Senate poised to pass spending bill to avert government shutdown  Reuters",
+      "time": "12-14 15:19",
+      "title_en": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
+      "title_zh": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
+      "summary_en": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets  Reuters",
+      "summary_zh": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets  Reuters",
       "context_en": "📰 Source: Finnhub / Reuters · English original",
       "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
       "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-      "sectors": []
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+      "sectors": [
+        "energy"
+      ]
     },
     {
-      "time": "12-11 12:45",
-      "title_en": "Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’",
-      "title_zh": "Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’",
-      "summary_en": "The office holiday party might seem like a drag, but skipping it could have consequences, according to experts.",
-      "summary_zh": "The office holiday party might seem like a drag, but skipping it could have consequences, according to experts.",
+      "time": "12-14 14:18",
+      "title_en": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+      "title_zh": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+      "summary_en": "For years, leaders anticipated that powerful quantum computers would eventually threaten the mathematics underpinning internet security — just not this soon.",
+      "summary_zh": "For years, leaders anticipated that powerful quantum computers would eventually threaten the mathematics underpinning internet security — just not this soon.",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+      "sectors": [
+        "tech",
+        "finance"
+      ]
+    },
+    {
+      "time": "12-14 21:35",
+      "title_en": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile - Reuters",
+      "title_zh": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile - Reuters",
+      "summary_en": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile  Reuters",
+      "summary_zh": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5",
       "sectors": []
     },
     {
-      "time": "12-11 12:39",
-      "title_en": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
-      "title_zh": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
+      "time": "12-14 17:33",
+      "title_en": "Morocco names first ambassador to Israel, Eisenkot hails move - Reuters",
+      "title_zh": "Morocco names first ambassador to Israel, Eisenkot hails move - Reuters",
+      "summary_en": "Morocco names first ambassador to Israel, Eisenkot hails move  Reuters",
+      "summary_zh": "Morocco names first ambassador to Israel, Eisenkot hails move  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2p5UzQzQ21mdk8ydHNzc1VlLTd2eGdJS2JvdTM1dTVaWmNBOHNmaGctYld6eGNCWHQ4SDlSUkRyT0xqMWRhb284V05WakxEOGZsdWdKb3RJMjBvSWk2QTdqWUtnREtUbEZqR2RXQ1RyMXljaHllbm43Yk1zcEVIbi1CdF85bkRTLUdHVlRRV01XSUU?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-14 16:37",
+      "title_en": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace - Reuters",
+      "title_zh": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace - Reuters",
+      "summary_en": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace  Reuters",
+      "summary_zh": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3F6Ymc3MC1UOUNkY0RqZkhxZ2VCcGRBbU1fQVhBRGUxcVY1dmFIblp3NjBiX0RwNmRCZ3ljVFptMko5OXNOWkw0VGJZRmlWeWlKRnFmVXlNUWZmNF9XeWM5dzVOZVl6Y1NXX2pXOHVtYjQxN1VobEt0RnRJSXVPRDZlWV80dTVfSU9tNGt1OW5EOE03clY0LWZTREFqdHlVSWtHMXhBZ01lTFV3ckR4ZDFyUkdRTk0w?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-14 16:17",
+      "title_en": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
+      "title_zh": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
+      "summary_en": "Iran issues orders aimed at breaking the US naval blockade, top security official says  Reuters",
+      "summary_zh": "Iran issues orders aimed at breaking the US naval blockade, top security official says  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-14 15:50",
+      "title_en": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC - Reuters",
+      "title_zh": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC - Reuters",
+      "summary_en": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC  Reuters",
+      "summary_zh": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnZJcmtjeXo1T2VPajBvb2I4ZDc0WmV4UkM5cWV0dXBtTEIxTjVoSTdmci0yb1FjVVYzWFlJOU9iYXNkUnAyVFVxUEplV1NCT04zTXRuNVVvdTE2cURQaTdveDhPUUhuTjg0eHdGczE4NXBPd0xkOUxVLXIwY0dxSmZzamFnaGt0SlI4TkkxWjZGWGZOcEJWUXBXVGp0bVcxU09HMEs0S0ZwUnkxQ1E?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-14 15:32",
+      "title_en": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
+      "title_zh": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
+      "summary_en": "Jim Cramer described the debate around multiples as an \"anomaly.\"",
+      "summary_zh": "Jim Cramer described the debate around multiples as an \"anomaly.\"",
+      "context_en": "📰 Source: Finnhub / CNBC · English original",
+      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
+      "source": "Finnhub / CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
+      "sectors": []
+    },
+    {
+      "time": "12-14 14:56",
+      "title_en": "Boeing to cut more than 800 workers in Washington state",
+      "title_zh": "Boeing to cut more than 800 workers in Washington state",
+      "summary_en": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+      "summary_zh": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+      "context_en": "📰 Source: Finnhub / CNBC · English original",
+      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
+      "source": "Finnhub / CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+      "sectors": []
+    },
+    {
+      "time": "12-14 14:42",
+      "title_en": "Brazilian indigenous chief Raoni Metuktire has died, G1 reports - Reuters",
+      "title_zh": "Brazilian indigenous chief Raoni Metuktire has died, G1 reports - Reuters",
+      "summary_en": "Brazilian indigenous chief Raoni Metuktire has died, G1 reports  Reuters",
+      "summary_zh": "Brazilian indigenous chief Raoni Metuktire has died, G1 reports  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObWlzN0l0TXR5YjdFOWFJWEhSNjdndU9vSjNoNVN4azcyUTk3aHNMNmZBNlBvcWJKeEVRQVYxNHZwQ2JQTlBJTkh1OUVrdWtrdTRya0g0RU5lZnRpUXRudDdobzdpZWR1VVRJMWdqSWpsaG8zNnRObjN4MjE1MUlpMzF5SlRhckZfdjlLbHdNckE0ZnhhR3E1MDQweGZYeTBIQlBoYVdGdjNBSldfSXRnYkp1MA?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-14 14:04",
+      "title_en": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20 - Reuters",
+      "title_zh": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20 - Reuters",
+      "summary_en": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20  Reuters",
+      "summary_zh": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQazBJZVFUZ2JSYlZUSG5xU21LcGswVDNubUhOTGt4amdldDl6WnhnTm1hX0l1SnpkTWFpeC0xdi01WWZXckVHQ1FtdTRRTkdhU2x6aW9WejlsMGU2U2laMmdLQjV3aDFFbEZ4bEthMFVlU2lyNjJ4bXVNSTV5ZHNLUHVaVTVkLUZiMXlfRy1GR1pFbGMtTUJDVnBlTnZoREdhalFDU0NDSWJmSnBLMnVoclJR?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-14 13:27",
+      "title_en": "Trump White House plots to run out clock on Democratic investigations, sources say - Reuters",
+      "title_zh": "Trump White House plots to run out clock on Democratic investigations, sources say - Reuters",
+      "summary_en": "Trump White House plots to run out clock on Democratic investigations, sources say  Reuters",
+      "summary_zh": "Trump White House plots to run out clock on Democratic investigations, sources say  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFLQndIZW5taTdOVkRxSGR1SEhvVDAwLVdTSlRzLVBCMHJJNjc1cWFSemFxdTA3Yl9TZHBhM19mRG5ncWtiWlN3MWJCR0VtQUY0eUJES0p6RHBnTHVmRS14Y2J6NkVYdzltdHFUWTNmVzh6S3RsWkFQMWFsUXJHQjFaUVUzX1lCZGtNdXNwLXMwR3lsSVhEaXZCVlV0VlhEelZSbXI1cWFNWFhWZUlCRGJwU3o2TTFRZFF3OFNrWUk0WFQwWFRZ?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-14 12:32",
+      "title_en": "Jim Cramer says these are two stocks to buy for your kids",
+      "title_zh": "Jim Cramer says these are two stocks to buy for your kids",
       "summary_en": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
       "summary_zh": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
       "sectors": []
     },
     {
-      "time": "12-11 12:08",
-      "title_en": "Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run - Reuters",
-      "title_zh": "Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run - Reuters",
-      "summary_en": "Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run  Reuters",
-      "summary_zh": "Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run  Reuters",
+      "time": "12-14 12:31",
+      "title_en": "India, US likely to sign trade deal on Monday afternoon, ANI reports - Reuters",
+      "title_zh": "India, US likely to sign trade deal on Monday afternoon, ANI reports - Reuters",
+      "summary_en": "India, US likely to sign trade deal on Monday afternoon, ANI reports  Reuters",
+      "summary_zh": "India, US likely to sign trade deal on Monday afternoon, ANI reports  Reuters",
       "context_en": "📰 Source: Finnhub / Reuters · English original",
       "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
       "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUlUVFhxZlR6bzZTUGRNUTdjUWdyTG5vWW5qQTk3Skt1RnVDTWtDYXJNTXA3OFR4X21pUENaZVBDcmJuRHdLN0o2YWhnaWVBYk9SRlZHbGpXYW00aW95VmRXSm1UNDh6eTJjUE9QV1E1MXpCY0NSRS1MYUFraWR6OFNIM0RobWZNa3hzN3JMT3VCaFowZmRjamVFQnprZWxLSjlZMWdhWmt4MEFBVGw2dnFZQzRkamdaTjZlUw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
       "sectors": []
     },
     {
-      "time": "12-11 12:07",
-      "title_en": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-      "title_zh": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-      "summary_en": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
-      "summary_zh": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-      "sectors": []
-    },
-    {
-      "time": "12-11 11:53",
-      "title_en": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power - Reuters",
-      "title_zh": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power - Reuters",
-      "summary_en": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power  Reuters",
-      "summary_zh": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power  Reuters",
+      "time": "12-14 12:30",
+      "title_en": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters",
+      "title_zh": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters",
+      "summary_en": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines  Reuters",
+      "summary_zh": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines  Reuters",
       "context_en": "📰 Source: Finnhub / Reuters · English original",
       "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
       "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVU9taWplSHBxMXZoMDlxeVNoX1dBNk1PNFBFNl9Fd2RYendlem9uczBERzl0UUlPdE1lSTYyMjdmeWhGeXA3V09zNEdSZ01IRlN5dTRQU2M4VG53NG0zenlqUy1GZWl1OXY0UHZENUIzNkpSNGhWWVJPWFJ5d1dXaWJUaThuZUVESHJZRXlXVF84QnRuVzhvdXc4MG1QQU5Ba2R2Ums1QW56ZFR6WnVR?oc=5",
-      "sectors": []
-    },
-    {
-      "time": "12-11 11:31",
-      "title_en": "MMG may sell up to a third of Anglo's Brazilian nickel business, source says - Reuters",
-      "title_zh": "MMG may sell up to a third of Anglo's Brazilian nickel business, source says - Reuters",
-      "summary_en": "MMG may sell up to a third of Anglo's Brazilian nickel business, source says  Reuters",
-      "summary_zh": "MMG may sell up to a third of Anglo's Brazilian nickel business, source says  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN2Q0NlFPeTU0d3NiZGpWbnRFbm51OU51alcyQjNTZXZhbDZGMEF6WlhNdzRMTkd5ZmlYb0E0WmxXa1pZZmRUMl9RWm4zWFJqQWpSOF9Gc2Mza1Z6ZzdmSlJ1STMyaFNCSTc5UWtmTHZyZExRSlZPb0RaV3o4NU0yUzVTQWpBU2RORGgwYlZpVW1BWXdwdFBXRXNsQm9xNjhtTEV2bklhanktNUd3X3kwSzB1cmhuRGItYWoteW9JZWMzNGd0U0ZwYnkyVVV1d2d2b0x6MjQ5RmhGQQ?oc=5",
-      "sectors": []
-    },
-    {
-      "time": "12-11 10:01",
-      "title_en": "Jim Cramer's top 10 things to watch in the stock market Friday",
-      "title_zh": "Jim Cramer's top 10 things to watch in the stock market Friday",
-      "summary_en": "Futures mixed this morning after the S&P 500 and Nasdaq each sank more than 3% yesterday.",
-      "summary_zh": "Futures mixed this morning after the S&P 500 and Nasdaq each sank more than 3% yesterday.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
       "sectors": []
     }
   ],
   "corporate": [
+    {
+      "tag": "earnings",
+      "title_en": "AFB earnings · EPS est None",
+      "title_zh": "AFB 财报 · 预期EPS None",
+      "code": "AFB",
+      "time": "2026-12-24",
+      "sectors": []
+    },
+    {
+      "tag": "earnings",
+      "title_en": "MLEC earnings · EPS est None",
+      "title_zh": "MLEC 财报 · 预期EPS None",
+      "code": "MLEC",
+      "time": "2026-12-23",
+      "sectors": []
+    },
+    {
+      "tag": "earnings",
+      "title_en": "TRCK earnings · EPS est None",
+      "title_zh": "TRCK 财报 · 预期EPS None",
+      "code": "TRCK",
+      "time": "2026-12-23",
+      "sectors": []
+    },
+    {
+      "tag": "earnings",
+      "title_en": "WS earnings · EPS est 1.0197",
+      "title_zh": "WS 财报 · 预期EPS 1.0197",
+      "code": "WS",
+      "time": "2026-12-23",
+      "sectors": []
+    },
     {
       "tag": "earnings",
       "title_en": "CRZY earnings · EPS est None",
@@ -991,39 +1016,18 @@
       "code": "OPXS",
       "time": "2026-12-21",
       "sectors": []
-    },
-    {
-      "tag": "earnings",
-      "title_en": "PDT earnings · EPS est None",
-      "title_zh": "PDT 财报 · 预期EPS None",
-      "code": "PDT",
-      "time": "2026-12-21",
-      "sectors": []
-    },
-    {
-      "tag": "earnings",
-      "title_en": "RTEZ earnings · EPS est None",
-      "title_zh": "RTEZ 财报 · 预期EPS None",
-      "code": "RTEZ",
-      "time": "2026-12-21",
-      "sectors": []
-    },
-    {
-      "tag": "earnings",
-      "title_en": "RTEZ earnings · EPS est None",
-      "title_zh": "RTEZ 财报 · 预期EPS None",
-      "code": "RTEZ",
-      "time": "2026-12-21",
-      "sectors": []
-    },
-    {
-      "tag": "earnings",
-      "title_en": "TCCO earnings · EPS est None",
-      "title_zh": "TCCO 财报 · 预期EPS None",
-      "code": "TCCO",
-      "time": "2026-12-21",
-      "sectors": []
     }
   ],
-  "ipo": []
+  "ipo": [
+    {
+      "name_en": "Kartoon Studios Acquisition Corp",
+      "name_zh": "Kartoon Studios Acquisition Corp",
+      "code": "KACQU",
+      "date": "2026-12-16",
+      "price": "$10.00",
+      "market_en": "NYSE",
+      "market_zh": "NYSE",
+      "sectors": []
+    }
+  ]
 }
