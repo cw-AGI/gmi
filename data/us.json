@@ -1,54 +1,54 @@
 {
   "market": "us",
-  "updated_at": "2026-12-16T14:15:10-04:00",
+  "updated_at": "2026-12-16T14:49:15-04:00",
   "indices": [
     {
       "name_zh": "标普500",
       "name_en": "S&P 500",
-      "value": 693.37,
-      "change": 4.8,
-      "change_pct": 0.6971
+      "value": 696.03,
+      "change": 7.46,
+      "change_pct": 1.0834
     },
     {
       "name_zh": "纳斯达克100",
       "name_en": "Nasdaq 100",
-      "value": 633.95,
-      "change": 7.42,
-      "change_pct": 1.1843
+      "value": 638.17,
+      "change": 11.64,
+      "change_pct": 1.8579
     },
     {
       "name_zh": "道琼斯",
       "name_en": "Dow Jones",
-      "value": 479.19,
-      "change": 1.63,
-      "change_pct": 0.3413
+      "value": 480.03,
+      "change": 2.47,
+      "change_pct": 0.5172
     }
   ],
   "news": [
     {
-      "time": "12-16 11:53",
-      "title_en": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
-      "title_zh": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
-      "summary_en": "Coinbase (NASDAQ: $COIN) is expanding its tokenized stock offering with 11 investment funds from BlackRock (NYSE: $...",
-      "summary_zh": "Coinbase (NASDAQ: $COIN) is expanding its tokenized stock offering with 11 investment funds from BlackRock (NYSE: $...",
+      "time": "12-16 13:42",
+      "title_en": "Nvidia Stock Faces Latest Ugly CEO Revelations",
+      "title_zh": "Nvidia Stock Faces Latest Ugly CEO Revelations",
+      "summary_en": "Nvidia stock continues to face negative headlines stemming from the conduct of Chief Executive Jensen Huang.",
+      "summary_zh": "Nvidia stock continues to face negative headlines stemming from the conduct of Chief Executive Jensen Huang.",
       "context_en": "📰 Source: NVDA · Yahoo · English original",
       "context_zh": "📰 来源: NVDA · Yahoo · 英文原文(未翻译)",
       "source": "NVDA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=655f20f7c119636ffd2ce73c99a80b1d389684515467794394cde9ff3db2c380",
+      "url": "https://finnhub.io/api/news?id=b55ad56098dee037ab66d73b7723adc2776bff93b4821b7443d1c32ddb9dc18f",
       "sectors": [
         "ai"
       ]
     },
     {
-      "time": "12-16 11:35",
-      "title_en": "Did Oracle Just Save the AI Trade?",
-      "title_zh": "Did Oracle Just Save the AI Trade?",
-      "summary_en": "Oracle put several AI fears to bed, even though the market remains skeptical.",
-      "summary_zh": "Oracle put several AI fears to bed, even though the market remains skeptical.",
+      "time": "12-16 13:41",
+      "title_en": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
+      "title_zh": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
+      "summary_en": "Embattled Nvidia isn't the tech company former Cisco CEO John Chambers is worried about.",
+      "summary_zh": "Embattled Nvidia isn't the tech company former Cisco CEO John Chambers is worried about.",
       "context_en": "📰 Source: NVDA · Yahoo · English original",
       "context_zh": "📰 来源: NVDA · Yahoo · 英文原文(未翻译)",
       "source": "NVDA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=da95a21e243f8033bcfffb6fa65d7366decfb1f37baa36e3db1ddc394a54945f",
+      "url": "https://finnhub.io/api/news?id=55b5b28df82af2cc7bc20d447a9f6b4890dff75f004aa99234ef228e89e65d0a",
       "sectors": [
         "ai"
       ]
@@ -84,6 +84,20 @@
       ]
     },
     {
+      "time": "12-16 12:34",
+      "title_en": "Cathie Wood Has Sold Palantir 4 Times in 3 Weeks. I Wouldn’t Follow Her Out",
+      "title_zh": "Cathie Wood Has Sold Palantir 4 Times in 3 Weeks. I Wouldn’t Follow Her Out",
+      "summary_en": "Key TakeawaysCathie Wood’s ARK Invest sold 50,600 Palantir shares from its ARKQ ETF on Dec. 15, worth about $9 million at that day’s close.",
+      "summary_zh": "Key TakeawaysCathie Wood’s ARK Invest sold 50,600 Palantir shares from its ARKQ ETF on Dec. 15, worth about $9 million at that day’s close.",
+      "context_en": "📰 Source: PLTR · Yahoo · English original",
+      "context_zh": "📰 来源: PLTR · Yahoo · 英文原文(未翻译)",
+      "source": "PLTR · Yahoo",
+      "url": "https://finnhub.io/api/news?id=cff7074bc6fb34bd3ad6168e5f7eed69a7fb9ecf9ffebf416cbd54a6e07072ec",
+      "sectors": [
+        "ai"
+      ]
+    },
+    {
       "time": "12-16 11:30",
       "title_en": "Washington Harbour Partners Acquires Foxtrot to Scale Mission-Critical AI",
       "title_zh": "Washington Harbour Partners Acquires Foxtrot to Scale Mission-Critical AI",
@@ -100,31 +114,32 @@
       ]
     },
     {
-      "time": "12-16 10:19",
-      "title_en": "Palantir Technologies (PLTR) Rallied on Strong Operating Results",
-      "title_zh": "Palantir Technologies (PLTR) Rallied on Strong Operating Results",
-      "summary_en": "Brown Advisory, an investment management company, released its third-quarter 2026 investor letter for “Brown Advisory Large-Cap Growth Strategy.” The letter can be downloaded here. The Strategy outperformed its benchmark during the quarter, returning 3.2%, net of fees, compared to the Russell 1000® Growth Index, which returned 0.9%. On a YTD basis, the strategy continues to […]",
-      "summary_zh": "Brown Advisory, an investment management company, released its third-quarter 2026 investor letter for “Brown Advisory Large-Cap Growth Strategy.” The letter can be downloaded here. The Strategy outperformed its benchmark during the quarter, returning 3.2%, net of fees, compared to the Russell 1000® Growth Index, which returned 0.9%. On a YTD basis, the strategy continues to […]",
-      "context_en": "📰 Source: PLTR · Yahoo · English original",
-      "context_zh": "📰 来源: PLTR · Yahoo · 英文原文(未翻译)",
-      "source": "PLTR · Yahoo",
-      "url": "https://finnhub.io/api/news?id=7cd06f0efa17cd8cedf68c76191ce472a8e3fc4ca2c0a522be1a9a12a8ebdc39",
-      "sectors": [
-        "ai"
-      ]
-    },
-    {
-      "time": "12-16 11:13",
-      "title_en": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
-      "title_zh": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
-      "summary_en": "Apple's lead as the most valuable US company hit a record as Nvidia, Microsoft, and Alphabet shares stumbled.",
-      "summary_zh": "Apple's lead as the most valuable US company hit a record as Nvidia, Microsoft, and Alphabet shares stumbled.",
+      "time": "12-16 13:32",
+      "title_en": "Seagate Technology vs. Unity: Why Stanley Druckenmiller Just Tripled One Bet and 5x’d the Other",
+      "title_zh": "Seagate Technology vs. Unity: Why Stanley Druckenmiller Just Tripled One Bet and 5x’d the Other",
+      "summary_en": "One company sold every hard drive it could build. The other turned an AI ad engine into its first public-market profit. Stanley Druckenmiller piled into both, but only one stock looks like the cleaner path into 2027.",
+      "summary_zh": "One company sold every hard drive it could build. The other turned an AI ad engine into its first public-market profit. Stanley Druckenmiller piled into both, but only one stock looks like the cleaner path into 2027.",
       "context_en": "📰 Source: MSFT · Yahoo · English original",
       "context_zh": "📰 来源: MSFT · Yahoo · 英文原文(未翻译)",
       "source": "MSFT · Yahoo",
-      "url": "https://finnhub.io/api/news?id=4cda42d5c7026961dbf7f30d7d7b64209885f4da1c0359eb0c130dfc40f23d65",
+      "url": "https://finnhub.io/api/news?id=023e38395fcce9c75091e242ef4f77550243cb946bc0358a0618db8b20e6740a",
       "sectors": [
         "ai",
+        "tech"
+      ]
+    },
+    {
+      "time": "12-16 13:19",
+      "title_en": "Direxion Expands Its Defined Income Boost Suite to Nine ETFs",
+      "title_zh": "Direxion Expands Its Defined Income Boost Suite to Nine ETFs",
+      "summary_en": "Direxion today announced the launch of three new ETFs that expand its Defined Income Boost suite to nine funds: the Direxion AMZN Defined Income Boost ETF (AMIB), Direxion AAPL Defined Income Boost ETF (AAIB), and Direxion MSFT Defined Income Boost ETF (MSIB). Like the six funds that launched in July, each seeks income by writing call options on a single large-cap stock.",
+      "summary_zh": "Direxion today announced the launch of three new ETFs that expand its Defined Income Boost suite to nine funds: the Direxion AMZN Defined Income Boost ETF (AMIB), Direxion AAPL Defined Income Boost ETF (AAIB), and Direxion MSFT Defined Income Boost ETF (MSIB). Like the six funds that launched in July, each seeks income by writing call options on a single large-cap stock.",
+      "context_en": "📰 Source: MSFT · Yahoo · English original",
+      "context_zh": "📰 来源: MSFT · Yahoo · 英文原文(未翻译)",
+      "source": "MSFT · Yahoo",
+      "url": "https://finnhub.io/api/news?id=41f3a89cab0317f379f4353f6a07ebaa22831d7e7827e61a7bcd398cf82b486f",
+      "sectors": [
+        "space",
         "tech"
       ]
     },
@@ -190,21 +205,6 @@
       ]
     },
     {
-      "time": "12-16 13:32",
-      "title_en": "Seagate Technology vs. Unity: Why Stanley Druckenmiller Just Tripled One Bet and 5x’d the Other",
-      "title_zh": "Seagate Technology vs. Unity: Why Stanley Druckenmiller Just Tripled One Bet and 5x’d the Other",
-      "summary_en": "One company sold every hard drive it could build. The other turned an AI ad engine into its first public-market profit. Stanley Druckenmiller piled into both, but only one stock looks like the cleaner path into 2027.",
-      "summary_zh": "One company sold every hard drive it could build. The other turned an AI ad engine into its first public-market profit. Stanley Druckenmiller piled into both, but only one stock looks like the cleaner path into 2027.",
-      "context_en": "📰 Source: AVGO · Yahoo · English original",
-      "context_zh": "📰 来源: AVGO · Yahoo · 英文原文(未翻译)",
-      "source": "AVGO · Yahoo",
-      "url": "https://finnhub.io/api/news?id=023e38395fcce9c75091e242ef4f77550243cb946bc0358a0618db8b20e6740a",
-      "sectors": [
-        "ai",
-        "tech"
-      ]
-    },
-    {
       "time": "12-16 13:17",
       "title_en": "Broadcom, Micron and 3 Other Chip Stocks Make BofA's Top 2027 Picks",
       "title_zh": "Broadcom, Micron and 3 Other Chip Stocks Make BofA's Top 2027 Picks",
@@ -217,21 +217,6 @@
       "sectors": [
         "finance",
         "tech"
-      ]
-    },
-    {
-      "time": "12-16 13:41",
-      "title_en": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
-      "title_zh": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
-      "summary_en": "Embattled Nvidia isn't the tech company former Cisco CEO John Chambers is worried about.",
-      "summary_zh": "Embattled Nvidia isn't the tech company former Cisco CEO John Chambers is worried about.",
-      "context_en": "📰 Source: CSCO · Yahoo · English original",
-      "context_zh": "📰 来源: CSCO · Yahoo · 英文原文(未翻译)",
-      "source": "CSCO · Yahoo",
-      "url": "https://finnhub.io/api/news?id=55b5b28df82af2cc7bc20d447a9f6b4890dff75f004aa99234ef228e89e65d0a",
-      "sectors": [
-        "ai",
-        "comm"
       ]
     },
     {
@@ -367,6 +352,21 @@
       ]
     },
     {
+      "time": "12-16 13:30",
+      "title_en": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell",
+      "title_zh": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Energy Giants You Never Sell",
+      "summary_en": "A former Bear Stearns and Lehman broker watched Wall Street firms collapse, then built a dividend test that no oil crash could break. Which five energy payers passed, and which one cut its payout before?",
+      "summary_zh": "A former Bear Stearns and Lehman broker watched Wall Street firms collapse, then built a dividend test that no oil crash could break. Which five energy payers passed, and which one cut its payout before?",
+      "context_en": "📰 Source: XOM · Yahoo · English original",
+      "context_zh": "📰 来源: XOM · Yahoo · 英文原文(未翻译)",
+      "source": "XOM · Yahoo",
+      "url": "https://finnhub.io/api/news?id=7b94bb5667041b44cab89850a3cf43cc7ee9973422683d5313262a62c8e05920",
+      "sectors": [
+        "energy",
+        "finance"
+      ]
+    },
+    {
       "time": "12-16 07:06",
       "title_en": "Why Is ExxonMobil Stock So Cheap For Its Cash?",
       "title_zh": "Why Is ExxonMobil Stock So Cheap For Its Cash?",
@@ -381,44 +381,15 @@
       ]
     },
     {
-      "time": "12-15 21:45",
-      "title_en": "WEEI Vs. AMZA: Two Income ETFs With Different Oil Exposure",
-      "title_zh": "WEEI Vs. AMZA: Two Income ETFs With Different Oil Exposure",
-      "summary_en": "I prefer InfraCap MLP ETF over Westwood Salient Enhanced Energy Income ETF for 2027: pipeline earnings depend more on volumes than oil prices.",
-      "summary_zh": "I prefer InfraCap MLP ETF over Westwood Salient Enhanced Energy Income ETF for 2027: pipeline earnings depend more on volumes than oil prices.",
-      "context_en": "📰 Source: XOM · SeekingAlpha · English original",
-      "context_zh": "📰 来源: XOM · SeekingAlpha · 英文原文(未翻译)",
-      "source": "XOM · SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=558e7b4124ebe2900f856301024c50d5d17ae43998d60df7fd3c298219005ff6",
-      "sectors": [
-        "energy"
-      ]
-    },
-    {
-      "time": "12-16 11:10",
-      "title_en": "Is Iridium Communications (IRDM) Still Cheap With 2027 Cash Questions?",
-      "title_zh": "Is Iridium Communications (IRDM) Still Cheap With 2027 Cash Questions?",
-      "summary_en": "Iridium Communications has seen its stock price climb sharply over the past year, so the obvious question is whether the current US$48.09 level can be supported by the cash flows the business is expected to generate. With a Discounted Cash Flow (DCF) estimate available, the focus turns to how the market story lines up with the underlying money the company can produce over time. The share price is up 189.6% over the past year, which puts a lot of weight on whether Iridium Communications' cash...",
-      "summary_zh": "Iridium Communications has seen its stock price climb sharply over the past year, so the obvious question is whether the current US$48.09 level can be supported by the cash flows the business is expected to generate. With a Discounted Cash Flow (DCF) estimate available, the focus turns to how the market story lines up with the underlying money the company can produce over time. The share price is up 189.6% over the past year, which puts a lot of weight on whether Iridium Communications' cash...",
+      "time": "12-16 13:25",
+      "title_en": "Rocket Lab Lands a $591 Million Satellite Deal—Can It Turn the Stock Around?",
+      "title_zh": "Rocket Lab Lands a $591 Million Satellite Deal—Can It Turn the Stock Around?",
+      "summary_en": "Rocket Lab won a $591 million Viasat contract for 160 satellite buses, validating its Flatellite platform, though Neutron rocket delays continue to weigh on the stock's outlook.",
+      "summary_zh": "Rocket Lab won a $591 million Viasat contract for 160 satellite buses, validating its Flatellite platform, though Neutron rocket delays continue to weigh on the stock's outlook.",
       "context_en": "📰 Source: RKLB · Yahoo · English original",
       "context_zh": "📰 来源: RKLB · Yahoo · 英文原文(未翻译)",
       "source": "RKLB · Yahoo",
-      "url": "https://finnhub.io/api/news?id=f80d2ffe583b688d2899a7063731fc1d88bf8a5fd8869fc3b30d4e608e8b18d3",
-      "sectors": [
-        "bio",
-        "space"
-      ]
-    },
-    {
-      "time": "12-16 10:37",
-      "title_en": "Rocket Lab’s $8 Billion Iridium Deal Clears Its Final Regulatory Hurdle",
-      "title_zh": "Rocket Lab’s $8 Billion Iridium Deal Clears Its Final Regulatory Hurdle",
-      "summary_en": "Regulators cleared the path months early, yet Rocket Lab's stock barely moved while Iridium's jumped. The real story sits in a bridge loan with a 364-day clock and what it could mean for anyone holding RKLB.",
-      "summary_zh": "Regulators cleared the path months early, yet Rocket Lab's stock barely moved while Iridium's jumped. The real story sits in a bridge loan with a 364-day clock and what it could mean for anyone holding RKLB.",
-      "context_en": "📰 Source: RKLB · Yahoo · English original",
-      "context_zh": "📰 来源: RKLB · Yahoo · 英文原文(未翻译)",
-      "source": "RKLB · Yahoo",
-      "url": "https://finnhub.io/api/news?id=cf1b009ca25d3bde348b95798720d02dddc45c4f828ea66a222f19d92bac1584",
+      "url": "https://finnhub.io/api/news?id=b5ae39a1685248140139d01db85e9ab1b0955f4f8bb14f0c405d49f19a71e7d8",
       "sectors": [
         "space"
       ]
@@ -438,58 +409,73 @@
       ]
     },
     {
-      "time": "12-16 11:18",
-      "title_en": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views",
-      "title_zh": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views",
-      "summary_en": "Morgan Stanley cuts defense targets, hits General Dynamics with double downgrade as 2027 requires more careful stock selection.",
-      "summary_zh": "Morgan Stanley cuts defense targets, hits General Dynamics with double downgrade as 2027 requires more careful stock selection.",
+      "time": "12-16 11:57",
+      "title_en": "General Dynamics, Boeing, Northrop Among Aero-Defense Companies With Favorable Backdrop, Morgan Stanley Says",
+      "title_zh": "General Dynamics, Boeing, Northrop Among Aero-Defense Companies With Favorable Backdrop, Morgan Stanley Says",
+      "summary_en": "General Dynamics (GD), Boeing (BA), Northrop Grumman (NOC), and Lockheed Martin (LMT) are among comp",
+      "summary_zh": "General Dynamics (GD), Boeing (BA), Northrop Grumman (NOC), and Lockheed Martin (LMT) are among comp",
       "context_en": "📰 Source: LMT · Yahoo · English original",
       "context_zh": "📰 来源: LMT · Yahoo · 英文原文(未翻译)",
       "source": "LMT · Yahoo",
-      "url": "https://finnhub.io/api/news?id=106998a68f40ef8d1a2b07f8e18d6b0a11acf5c746f567b11a833eee0370a483",
+      "url": "https://finnhub.io/api/news?id=a31138d2855b9d592578ddfa5a87483806017ef574f3c7d5cf85044acb279cd7",
       "sectors": [
         "bio",
         "space"
       ]
     },
     {
-      "time": "12-16 10:51",
-      "title_en": "Airborne Surveillance - Capitalize on the $9 Billion Global Market by 2032 Against Airbus, Boeing, Lockheed Martin and Northrop Grumman",
-      "title_zh": "Airborne Surveillance - Capitalize on the $9 Billion Global Market by 2032 Against Airbus, Boeing, Lockheed Martin and Northrop Grumman",
-      "summary_en": "Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Airborne Surveillance - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global airborne surveillance market was valued at US$6.4 billion in 2025 and is projected to reach US$9 billion by 2032, expanding at a compound annual growth rate (CAGR) of 5% during the forecast period. Growth is being supported by defense modernization, increased deployment of unmanned aerial vehicles (UAVs), advances in intelligenc",
-      "summary_zh": "Dublin, Dec. 16, 2026 (GLOBE NEWSWIRE) -- \"Airborne Surveillance - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global airborne surveillance market was valued at US$6.4 billion in 2025 and is projected to reach US$9 billion by 2032, expanding at a compound annual growth rate (CAGR) of 5% during the forecast period. Growth is being supported by defense modernization, increased deployment of unmanned aerial vehicles (UAVs), advances in intelligenc",
+      "time": "12-16 11:40",
+      "title_en": "LMT vs. HWM: Which Stock Is the Better Value Option?",
+      "title_zh": "LMT vs. HWM: Which Stock Is the Better Value Option?",
+      "summary_en": "LMT vs. HWM: Which Stock Is the Better Value Option?",
+      "summary_zh": "LMT vs. HWM: Which Stock Is the Better Value Option?",
       "context_en": "📰 Source: LMT · Yahoo · English original",
       "context_zh": "📰 来源: LMT · Yahoo · 英文原文(未翻译)",
       "source": "LMT · Yahoo",
-      "url": "https://finnhub.io/api/news?id=4a42d80e004565c1a702d97d3a3aa8513aea1561bac7d6096b8850bc9ff8d9fa",
+      "url": "https://finnhub.io/api/news?id=e1d7cbe1d39fa14272c0ccdd551fde8e13f2c2bcde972cdee0a7d0bb65143b9f",
       "sectors": [
         "space"
       ]
     },
     {
-      "time": "12-16 08:05",
-      "title_en": "Should You Sell Some Of Your Moderna Stock Now?",
-      "title_zh": "Should You Sell Some Of Your Moderna Stock Now?",
-      "summary_en": "If you sell your Moderna stock now, you could be walking away before its cancer vaccine, which did well in a large trial, ever goes on sale. If you hold, you're trusting that vaccine to become a real business, because COVID shots brought in nearly all of Moderna's sales in 2025. After a gain of more than 600% over the past year, that's a lot of money resting on trust. So what has Moderna actually proved so far.",
-      "summary_zh": "If you sell your Moderna stock now, you could be walking away before its cancer vaccine, which did well in a large trial, ever goes on sale. If you hold, you're trusting that vaccine to become a real business, because COVID shots brought in nearly all of Moderna's sales in 2025. After a gain of more than 600% over the past year, that's a lot of money resting on trust. So what has Moderna actually proved so far.",
+      "time": "12-16 12:13",
+      "title_en": "BioCryst Pharmaceuticals Reports Promising Early Data for Rare Skin Disease Drug",
+      "title_zh": "BioCryst Pharmaceuticals Reports Promising Early Data for Rare Skin Disease Drug",
+      "summary_en": "BioCryst Pharmaceuticals (NASDAQ:BCRX) reported early clinical data showing improvements in skin symptoms among patients with Netherton syndrome who received its experimental drug BCX17725, and said it plans to continue developing the treatment. Among nine participants who completed 12 weeks of tre",
+      "summary_zh": "BioCryst Pharmaceuticals (NASDAQ:BCRX) reported early clinical data showing improvements in skin symptoms among patients with Netherton syndrome who received its experimental drug BCX17725, and said it plans to continue developing the treatment. Among nine participants who completed 12 weeks of tre",
       "context_en": "📰 Source: MRNA · Yahoo · English original",
       "context_zh": "📰 来源: MRNA · Yahoo · 英文原文(未翻译)",
       "source": "MRNA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=cd2f064286e7e2b9d4d2adf260e37989769d12c4437cfcc2591320cd6a5e3928",
+      "url": "https://finnhub.io/api/news?id=845511cc7ca0d7d3fd27d036508f524fdd49dab739bc90c26f17609a3270a590",
       "sectors": [
         "bio"
       ]
     },
     {
-      "time": "12-15 17:21",
-      "title_en": "Pfizer stock drops nearly 5% on 2027 warning, dragging healthcare sector down",
-      "title_zh": "Pfizer stock drops nearly 5% on 2027 warning, dragging healthcare sector down",
-      "summary_en": "Patent expirations on several bestselling drugs will cost Pfizer and rivals billions.",
-      "summary_zh": "Patent expirations on several bestselling drugs will cost Pfizer and rivals billions.",
+      "time": "12-16 11:39",
+      "title_en": "Can Moderna's Flu Shot Become a Meaningful Growth Driver?",
+      "title_zh": "Can Moderna's Flu Shot Become a Meaningful Growth Driver?",
+      "summary_en": "MRNA's flu vaccine gains early traction, with a full contracting cycle and potential European launch ahead.",
+      "summary_zh": "MRNA's flu vaccine gains early traction, with a full contracting cycle and potential European launch ahead.",
       "context_en": "📰 Source: MRNA · Yahoo · English original",
       "context_zh": "📰 来源: MRNA · Yahoo · 英文原文(未翻译)",
       "source": "MRNA · Yahoo",
-      "url": "https://finnhub.io/api/news?id=f67d8b00730d9d7c902549d3363e4ad9b6a2438f44c5fd1a82427848731a13bb",
+      "url": "https://finnhub.io/api/news?id=f83b9c3eb804a286a76ccaab3ea172b9f78ade7bd070fa1be38208cee233d54d",
+      "sectors": [
+        "bio",
+        "space"
+      ]
+    },
+    {
+      "time": "12-16 13:56",
+      "title_en": "Regeneron's Multiple Myeloma Treatments Could Gain Ground on Potential Safety Benefits, UBS Says",
+      "title_zh": "Regeneron's Multiple Myeloma Treatments Could Gain Ground on Potential Safety Benefits, UBS Says",
+      "summary_en": "Regeneron Pharmaceuticals (REGN) could gain market share in treatments for multiple myeloma, a type",
+      "summary_zh": "Regeneron Pharmaceuticals (REGN) could gain market share in treatments for multiple myeloma, a type",
+      "context_en": "📰 Source: REGN · Yahoo · English original",
+      "context_zh": "📰 来源: REGN · Yahoo · 英文原文(未翻译)",
+      "source": "REGN · Yahoo",
+      "url": "https://finnhub.io/api/news?id=5fafd7aa2376734879a682e9f04eeef0a787c93dddf88195267298f0aade4e0f",
       "sectors": [
         "bio"
       ]
@@ -504,20 +490,6 @@
       "context_zh": "📰 来源: REGN · Yahoo · 英文原文(未翻译)",
       "source": "REGN · Yahoo",
       "url": "https://finnhub.io/api/news?id=ebca7d65bfe1d761ece2b8474659396fb41da54efef9b145dd643940cce78281",
-      "sectors": [
-        "bio"
-      ]
-    },
-    {
-      "time": "12-15 10:08",
-      "title_en": "Which 3 ETFs Give You Regeneron While Softening Single Stock Risk?",
-      "title_zh": "Which 3 ETFs Give You Regeneron While Softening Single Stock Risk?",
-      "summary_en": "You can own Regeneron Pharmaceuticals directly, or you can hold it inside a fund and let other holdings share the risk. Owning the stock alone means you carry company specific issues yourself, including what Simply Wall St flags as significant insider selling in recent months and fresh competition in eye drugs that could affect long term EYLEA pricing power and segment revenue. Right now the spotlight is on new cancer research. Regeneron reported that roughly three fourths of patients...",
-      "summary_zh": "You can own Regeneron Pharmaceuticals directly, or you can hold it inside a fund and let other holdings share the risk. Owning the stock alone means you carry company specific issues yourself, including what Simply Wall St flags as significant insider selling in recent months and fresh competition in eye drugs that could affect long term EYLEA pricing power and segment revenue. Right now the spotlight is on new cancer research. Regeneron reported that roughly three fourths of patients...",
-      "context_en": "📰 Source: REGN · Yahoo · English original",
-      "context_zh": "📰 来源: REGN · Yahoo · 英文原文(未翻译)",
-      "source": "REGN · Yahoo",
-      "url": "https://finnhub.io/api/news?id=cc191a2c442d61da6c84621d50c280a8cc826a360068fbc7eb65dde87d612682",
       "sectors": [
         "bio"
       ]
@@ -550,6 +522,20 @@
       "sectors": [
         "bio",
         "finance"
+      ]
+    },
+    {
+      "time": "12-16 13:31",
+      "title_en": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient - Reuters",
+      "title_zh": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient - Reuters",
+      "summary_en": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient  Reuters",
+      "summary_zh": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
+      "sectors": [
+        "consumer"
       ]
     },
     {
@@ -595,20 +581,6 @@
       ]
     },
     {
-      "time": "12-16 11:51",
-      "title_en": "Lower gasoline prices curb US retail sales in November, but other spending strong - Reuters",
-      "title_zh": "Lower gasoline prices curb US retail sales in November, but other spending strong - Reuters",
-      "summary_en": "Lower gasoline prices curb US retail sales in November, but other spending strong  Reuters",
-      "summary_zh": "Lower gasoline prices curb US retail sales in November, but other spending strong  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
-      "sectors": [
-        "consumer"
-      ]
-    },
-    {
       "time": "12-16 11:33",
       "title_en": "Saudi wealth fund PIF combines EA, Savvy to create video game giant - Reuters",
       "title_zh": "Saudi wealth fund PIF combines EA, Savvy to create video game giant - Reuters",
@@ -635,6 +607,20 @@
       "sectors": [
         "tech",
         "industry"
+      ]
+    },
+    {
+      "time": "12-16 09:59",
+      "title_en": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+      "title_zh": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+      "summary_en": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say  Reuters",
+      "summary_zh": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+      "sectors": [
+        "energy"
       ]
     },
     {
@@ -682,20 +668,6 @@
       ]
     },
     {
-      "time": "12-16 08:00",
-      "title_en": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-      "title_zh": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-      "summary_en": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-      "summary_zh": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-      "sectors": [
-        "space"
-      ]
-    },
-    {
       "time": "12-16 13:58",
       "title_en": "We're buying more of this high-quality stock as its sell-off continues",
       "title_zh": "We're buying more of this high-quality stock as its sell-off continues",
@@ -705,6 +677,18 @@
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
       "url": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
+      "sectors": []
+    },
+    {
+      "time": "12-16 13:05",
+      "title_en": "Defuse a tense work conversation in just 5 words, says expert: It makes people ‘less defensive’",
+      "title_zh": "Defuse a tense work conversation in just 5 words, says expert: It makes people ‘less defensive’",
+      "summary_en": "Successful communicators approach conflict by putting themselves and the other person on the same side of the table against the problem, says Melody Wilding.",
+      "summary_zh": "Successful communicators approach conflict by putting themselves and the other person on the same side of the table against the problem, says Melody Wilding.",
+      "context_en": "📰 Source: Finnhub / CNBC · English original",
+      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
+      "source": "Finnhub / CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/12/16/phrase-tense-conversations-at-work.html",
       "sectors": []
     },
     {
@@ -801,18 +785,6 @@
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
       "url": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
-      "sectors": []
-    },
-    {
-      "time": "12-16 08:00",
-      "title_en": "The mortgage market is 'frozen,' says MBA economist",
-      "title_zh": "The mortgage market is 'frozen,' says MBA economist",
-      "summary_en": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
-      "summary_zh": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
       "sectors": []
     }
   ],
