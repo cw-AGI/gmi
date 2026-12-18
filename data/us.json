@@ -1,27 +1,27 @@
 {
   "market": "us",
-  "updated_at": "2026-12-18T10:21:07-04:00",
+  "updated_at": "2026-12-18T10:51:49-04:00",
   "indices": [
     {
       "name_zh": "标普500",
       "name_en": "S&P 500",
       "value": 719.14,
-      "change": 22.99,
-      "change_pct": 3.3024
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "name_zh": "纳斯达克100",
       "name_en": "Nasdaq 100",
-      "value": 667.39,
-      "change": 28.45,
-      "change_pct": 4.4527
+      "value": 668.69,
+      "change": 1.3,
+      "change_pct": 0.1948
     },
     {
       "name_zh": "道琼斯",
       "name_en": "Dow Jones",
-      "value": 490.23,
-      "change": 10.8,
-      "change_pct": 2.2527
+      "value": 491.7,
+      "change": 1.47,
+      "change_pct": 0.2999
     }
   ],
   "news": [
@@ -357,17 +357,16 @@
       ]
     },
     {
-      "time": "12-18 04:41",
-      "title_en": "Jim Cramer: This Health Care Stock Is ‘Very Speculative’, Prefers Monster Beverage Over Celsius",
-      "title_zh": "Jim Cramer: This Health Care Stock Is ‘Very Speculative’, Prefers Monster Beverage Over Celsius",
-      "summary_en": "Cramer called Kodiak speculative, favored Starbucks and EPD, preferred Monster over Celsius, cautiously backed Bausch, and warned against Voyager.",
-      "summary_zh": "Cramer called Kodiak speculative, favored Starbucks and EPD, preferred Monster over Celsius, cautiously backed Bausch, and warned against Voyager.",
+      "time": "12-18 06:24",
+      "title_en": "Rocket Lab's Iridium Takeover Could Nearly Double Revenue — And Its Stock Price, Analyst Says",
+      "title_zh": "Rocket Lab's Iridium Takeover Could Nearly Double Revenue — And Its Stock Price, Analyst Says",
+      "summary_en": "Rocket Lab closes its Iridium deal, adding 66 satellites and recurring revenue. Cantor sees the buyout nearly doubling sales.",
+      "summary_zh": "Rocket Lab closes its Iridium deal, adding 66 satellites and recurring revenue. Cantor sees the buyout nearly doubling sales.",
       "context_en": "📰 Source: RKLB · Benzinga · English original",
       "context_zh": "📰 来源: RKLB · Benzinga · 英文原文(未翻译)",
       "source": "RKLB · Benzinga",
-      "url": "https://finnhub.io/api/news?id=cef32de5d1c887c23c01445ead08c6591eee60579c5b6b8283b177b0616c37aa",
+      "url": "https://finnhub.io/api/news?id=4f7f8158220b397e825c36ef242615931c8b74d730c88b51a545accbd37acb0e",
       "sectors": [
-        "consumer",
         "space"
       ]
     },
@@ -515,6 +514,48 @@
       ]
     },
     {
+      "time": "12-18 10:32",
+      "title_en": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "title_zh": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "summary_en": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "summary_zh": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "context_en": "📰 Source: Finnhub / CNBC · English original",
+      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
+      "source": "Finnhub / CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "sectors": [
+        "ai"
+      ]
+    },
+    {
+      "time": "12-18 10:21",
+      "title_en": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+      "title_zh": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+      "summary_en": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "summary_zh": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "context_en": "📰 Source: Finnhub / CNBC · English original",
+      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
+      "source": "Finnhub / CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "sectors": [
+        "finance"
+      ]
+    },
+    {
+      "time": "12-18 10:16",
+      "title_en": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "title_zh": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "summary_en": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+      "summary_zh": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+      "context_en": "📰 Source: Finnhub / CNBC · English original",
+      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
+      "source": "Finnhub / CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "sectors": [
+        "ai"
+      ]
+    },
+    {
       "time": "12-18 09:21",
       "title_en": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
       "title_zh": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
@@ -527,6 +568,20 @@
       "sectors": [
         "ai",
         "tech"
+      ]
+    },
+    {
+      "time": "12-18 08:44",
+      "title_en": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
+      "title_zh": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
+      "summary_en": "Oil prices pull back after gains on Middle East tanker attacks  Reuters",
+      "summary_zh": "Oil prices pull back after gains on Middle East tanker attacks  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+      "sectors": [
+        "energy"
       ]
     },
     {
@@ -544,20 +599,6 @@
       ]
     },
     {
-      "time": "12-18 06:10",
-      "title_en": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
-      "title_zh": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
-      "summary_en": "Oil prices pull back after gains on Middle East tanker attacks  Reuters",
-      "summary_zh": "Oil prices pull back after gains on Middle East tanker attacks  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-      "sectors": [
-        "energy"
-      ]
-    },
-    {
       "time": "12-18 04:08",
       "title_en": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts - Reuters",
       "title_zh": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts - Reuters",
@@ -572,32 +613,16 @@
       ]
     },
     {
-      "time": "12-17 17:38",
-      "title_en": "US in early talks to send oil to China for refining, energy secretary says - Reuters",
-      "title_zh": "US in early talks to send oil to China for refining, energy secretary says - Reuters",
-      "summary_en": "US in early talks to send oil to China for refining, energy secretary says  Reuters",
-      "summary_zh": "US in early talks to send oil to China for refining, energy secretary says  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0hCM3FCR0VCbkdvWTBDbkNqUkVJMURLM1JSTU5peGt2ZjR0MXUtZWJyZHVaQW5VTE9uLWdNNGc0S1ZZQkVRel9pSnFQYkdnSkZUSjdYS3lfSUt1d1NObnIxQVU0X3dRMDAwa2tFMHJxVFctSjl4b1UyQkxwQ1dTbjM2NzNPVnZsZnN1Y3pBR3hhcy14aDhmcWtjb3hDY2hZLVlqbm1admJUNTFlRk1WbFF3?oc=5",
-      "sectors": [
-        "energy"
-      ]
-    },
-    {
-      "time": "12-17 17:12",
-      "title_en": "Micron beats on earnings as revenue more than quadruples",
-      "title_zh": "Micron beats on earnings as revenue more than quadruples",
-      "summary_en": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "summary_zh": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "time": "12-18 10:38",
+      "title_en": "CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting",
+      "title_zh": "CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting",
+      "summary_en": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
+      "summary_zh": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
       "context_en": "📰 Source: Finnhub / CNBC · English original",
       "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
       "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "sectors": [
-        "ai"
-      ]
+      "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "sectors": []
     },
     {
       "time": "12-18 10:02",
@@ -645,6 +670,18 @@
       "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
       "source": "Finnhub / Reuters",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
+      "sectors": []
+    },
+    {
+      "time": "12-18 07:20",
+      "title_en": "In Lebanon, Hezbollah unrest casts shadow over festive season - Reuters",
+      "title_zh": "In Lebanon, Hezbollah unrest casts shadow over festive season - Reuters",
+      "summary_en": "In Lebanon, Hezbollah unrest casts shadow over festive season  Reuters",
+      "summary_zh": "In Lebanon, Hezbollah unrest casts shadow over festive season  Reuters",
+      "context_en": "📰 Source: Finnhub / Reuters · English original",
+      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
+      "source": "Finnhub / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUtMN2pHTVotYVRUOVlWM19WaG12TkNvUTZjeE9oRFBlSDRuV0diR1dKOWtxYWtzVjJGU0tQc1JEaEJsNk93dE9OZWN0VjNFajNPdGlGZ1BDQ3FJbU5Ec1VPNjBhR2IxWGZxOFJWOWJSQ0RhU1lTbEpsRGxtd3pzc1gyTE0zZElyMFk4dFdENWl1T1BUMVl2S2JWZUxfVG95bnI4YlRwZUtqbXBoaHdiMg?oc=5",
       "sectors": []
     },
     {
@@ -729,42 +766,6 @@
       "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
       "source": "Finnhub / Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
-      "sectors": []
-    },
-    {
-      "time": "12-17 17:35",
-      "title_en": "DOJ threatens to challenge Epstein files law, backing Trump - Reuters",
-      "title_zh": "DOJ threatens to challenge Epstein files law, backing Trump - Reuters",
-      "summary_en": "DOJ threatens to challenge Epstein files law, backing Trump  Reuters",
-      "summary_zh": "DOJ threatens to challenge Epstein files law, backing Trump  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5",
-      "sectors": []
-    },
-    {
-      "time": "12-17 16:37",
-      "title_en": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
-      "title_zh": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
-      "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "summary_zh": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "context_en": "📰 Source: Finnhub / CNBC · English original",
-      "context_zh": "📰 来源: Finnhub / CNBC · 英文原文(未翻译)",
-      "source": "Finnhub / CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
-      "sectors": []
-    },
-    {
-      "time": "12-17 16:23",
-      "title_en": "Iran says no serious negotiation process with US underway - Reuters",
-      "title_zh": "Iran says no serious negotiation process with US underway - Reuters",
-      "summary_en": "Iran says no serious negotiation process with US underway  Reuters",
-      "summary_zh": "Iran says no serious negotiation process with US underway  Reuters",
-      "context_en": "📰 Source: Finnhub / Reuters · English original",
-      "context_zh": "📰 来源: Finnhub / Reuters · 英文原文(未翻译)",
-      "source": "Finnhub / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnBrZ0pFV2ZPbWlYNkxlRklBMkdJc0NaX1JObFo2VVlhUzdUY2Z2cG5jTl82NzhKYW1HaThNV0xXdEpqcVZHTTZtOFJleDRDTGtYaGFDZFhCT0NQbGFIbnFWZDNsaXM1Z2RIeHE1NUdqYUp5eENSTVpTQ294VXFkd1RGOXo5cm9SbUIxeXVWOXpfVERhMGUyNUNHUUZsWkhROGFkbl96UzhoQXJRaExkdA?oc=5",
       "sectors": []
     }
   ],
